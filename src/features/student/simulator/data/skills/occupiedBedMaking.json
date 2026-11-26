@@ -1,0 +1,182 @@
+{
+  "id": "occupiedBedMaking",
+  "stationId": 2,
+  "title": "Occupied Bed Making",
+  "source": "Occupied Bed Making.pdf",
+  "overview": "Objective/Explanation:\nTo replace soiled bed linens with clean ones while the client remains in bed. The goal is to maintain a clean, dry\nenvironment to prevent skin breakdown (pressure sores), ensure client comfort, and adhere to strict infection\ncontrol protocols to prevent the spread of microorganisms.\nRole Classification: Independent\nWhile a caregiver can perform this alone for many clients, it requires high proficiency in body mechanics and\npositioning. If a client is heavy or unstable, it becomes Interdependent, requiring two caregivers to prevent\ninjury.",
+  "sections": [
+    {
+      "title": "PRE-PROCEDURE",
+      "steps": [
+        {
+          "id": "occupiedBedMaking-1-1",
+          "number": "1",
+          "text": "Verify Care Plan: Confirm the client’s mobility status, any specific positioning restrictions (e.g., spinal\nprecautions), and if the client is prone to incontinence.\nSafety & Clinical Continuity: Ensures the caregiver is prepared for the physical demands of the task\nand adheres to medical restrictions.",
+          "label": "Verify Care Plan"
+        },
+        {
+          "id": "occupiedBedMaking-1-2",
+          "number": "2",
+          "text": "Hand Hygiene: Wash hands thoroughly and don clean gloves.\nInfection Control: Protects both the caregiver and the client from cross-contamination, especially if\nlinens are soiled with body fluids.",
+          "label": "Hand Hygiene"
+        },
+        {
+          "id": "occupiedBedMaking-1-3",
+          "number": "3",
+          "text": "Prepare Materials: Gather clean linens\n☐ Mattress pad (optional)​​\n​\n☐ Bath Blanket  and bath towel\n☐ Bottom sheet​ ​\n​\n​\n☐ Bedspread (optional, refer to facility policy)\n☐ Rubber Sheet or water proof pad​\n​\n☐ Mask (optional)​\n​\n☐ Draw Sheet ​ ​\n​\n​\n☐ Gloves\n☐ Top sheet ​\n​\n​\n​\n☐ Incontenince Pad (optional, refer to facility policy).\n☐ Blanket​\n​\n​\n​\n☐ Fresh Pillow (optional, refer to facility policy)​\n☐ Pillowcase​\n​\n​\n​\n☐ Laundry hamper/bag​\nPlace clean linens on a clean surface in the order of use.\nEfficiency: Organizing materials prevents the caregiver from leaving the client mid-procedure.",
+          "label": "Prepare Materials"
+        },
+        {
+          "id": "occupiedBedMaking-1-4",
+          "number": "4",
+          "text": "Introduce Self: “Hello [Client Name], I am [Your Name], your caregiver for today.”\nRapport: Promotes a therapeutic relationship and reduces client anxiety.",
+          "label": "Introduce Self"
+        },
+        {
+          "id": "occupiedBedMaking-1-5",
+          "number": "5",
+          "text": "Confirm Client: Confirm the client’s identity using two identifiers. “Can you please state your full name\nand birthdate for me?”\nPatient Safety & Rights: Prevents errors and respects client autonomy.",
+          "label": "Confirm Client"
+        },
+        {
+          "id": "occupiedBedMaking-1-6",
+          "number": "6",
+          "text": "Explain the Procedure: State the reason for the procedure and what you plan to do.​\n“This is to maintain a clean, dry environment to prevent skin breakdown (pressure sores), ensure your\ncomfort. I will be moving you from side to side to change the linens.”\nCooperation: Reducing client anxiety promotes muscle relaxation, which makes the move safer and\neasier.",
+          "label": "Explain the Procedure"
+        },
+        {
+          "id": "occupiedBedMaking-1-7",
+          "number": "7",
+          "text": "Consent: “I might be touching some parts of your body during the procedure. Is that okay with you?”\nAutonomy: Respects the client’s right to participate in or refuse care, fulfilling legal and ethical\nrequirements for informed consent.",
+          "label": "Consent"
+        },
+        {
+          "id": "occupiedBedMaking-1-8",
+          "number": "8",
+          "text": "Area Preparation: Provide privacy (close curtains). Lock bed wheels and raise the bed to a comfortable\nworking height. Lower the head of the bed as much as the client can tolerate. Remove the call bell. Place\nor position the laundry bag/hamper near the bed. Raise the bed to a comfortable working height. Raise\nboth side rails.\nPrivacy & Ergonomics: Protects client dignity and prevents caregiver back strain.",
+          "label": "Area Preparation"
+        }
+      ]
+    },
+    {
+      "title": "PROCEDURE",
+      "steps": [
+        {
+          "id": "occupiedBedMaking-2-1",
+          "number": "9",
+          "text": "Initial Prep: Put on clean gloves. Lower side rails on the side you will be working on. Loosen all top\nlinens at the foot of the bed. Remove the bedspread and blanket separately (if clean, fold and set aside;\nif soiled, place in hamper). Leave the top sheet on the client.\nInfection control and economy. Protect from cross contamination. Reusing unsoiled linens saves cost.",
+          "label": "Initial Prep"
+        },
+        {
+          "id": "occupiedBedMaking-2-2",
+          "number": "10",
+          "text": "Cover the client with a bath blanket and remove the top sheet from underneath it.\nDignity & Warmth: The bath blanket provides privacy and warmth while the sheets are being changed.",
+          "label": "Cover the client with a bath blanket and remove the top sheet from underneath it."
+        },
+        {
+          "id": "occupiedBedMaking-2-3",
+          "number": "11",
+          "text": "Log-Roll Client: Ensure the side rail on the \"far\" side is UP. Instruct the client to grasp the side rail\nand move the client to the edge of the bed and roll them onto their side facing away from you. Ensure\nhalf of the bed and the center of the bed is exposed. Adjust the pillow towards the far side.\nSafety: Prevents the client from falling out of bed while the caregiver works on the opposite side.",
+          "label": "Log-Roll Client"
+        },
+        {
+          "id": "occupiedBedMaking-2-4",
+          "number": "11A",
+          "text": "Incontinence Pad:If an incontinence pad is used and heavily soiled, roll it tightly to contain the soiling.\nCleanse the client’s buttock and genital area if necessary. Place a clean incontinence pad over the soiled\none. Fan-fold towards the client, preventing further contact between the soiled incontinence pad and the\nclient’s skin.(SKIP if not used)\nIf the client is left to lie on a soiled incontinence pad, skin breakdown can occur.",
+          "label": "Incontinence Pad"
+        },
+        {
+          "id": "occupiedBedMaking-2-5",
+          "number": "12",
+          "text": "Remove Soiled Linens: Loosen bottom linens from the head of the bed to the foot of the bed. Fan-fold\nthe soiled linens one at a time, draw sheet, rubber sheet and bottom sheet, toward the client’s back\n(tucking them under the client). Fan fold bottom sheet over the pillow. Disinfect exposed mattress\nsurface.\nHygiene: Keeps the soiled surface away from the clean linens that will be placed next. Fan folding one\nat a time provides an opportunity to inspect for blood or discharges.",
+          "label": "Remove Soiled Linens"
+        },
+        {
+          "id": "occupiedBedMaking-2-6",
+          "number": "12A",
+          "text": "Mattress Pad: If used, fan fold mattress pad tucking them under the client. Apply fresh mattress pad\nwith the center fold at the center of the bed. Fan fold top half of the mattress pad towards the client with\nthe edge flap covering the folds.and tucked under the soiled linens. (SKIP if not used)\nHygiene: Keeps the soiled surface away from the clean linens that will be placed next. Aligning the\ncenter fold to the center of the bed ensures symmetry, ensuring even sides of linens to be tucked.",
+          "label": "Mattress Pad"
+        },
+        {
+          "id": "occupiedBedMaking-2-7",
+          "number": "13",
+          "text": "Apply Clean Linens:\n●​ Remove and discard gloves. Perform hand hygiene.\n●​ Place clean bottom sheet from the foot of the bed aligning the edge of the bottom sheet even\nwith the edge of the mattress maintaining the center fold at the center of the bed.\n●​ Unfold from the foot of the bed to the head head of the bed with the wider hem at the head of\nthe bed.\n●​ Fan-fold the remaining half of the clean sheet toward the client’s back starting from the head of\nthe bed going down to the foot of the bed with the edge flap covering the folds.and tucked under\nthe soiled linens.\n●​ Repeat with the rubber sheet and draw sheet/pad.\n●​ Tuck excess linens and make a mitered corner at the head of the bed,\n●​ Tuck the excess linens on the side of the bed from head to foot.\n●​ Place a second clean pillow with a pillow case over the clean half side.\nEfficiency: Prepares the clean side so that once the client rolls over, the linens can be easily pulled\nthrough. Aligning the bottom sheet on the mattress edge at the foot of the bed ensures sufficient linen\nare tucked at the head of the bed which prevent the exposure of surface of the mattress to the skin of\nclient when the client is put in Fowler’s position",
+          "label": "Apply Clean Linens"
+        },
+        {
+          "id": "occupiedBedMaking-2-8",
+          "number": "13A",
+          "text": "If only a pillowcase is available with no second pillow, always place a barrier (like the clean bath towel)\ndown on the clean side before moving the head/pillow, or change the pillowcase before rolling the client\nto the clean side. Tell the client that you will be changing the pillowcase. Gently remove the pillow and\nfold the bath towel to support the head of the client. With the pillowcase inside out, insert your hand in\nthe pillowcase and grasp the middle edge of the pillow. Turn over the pillowcase without touching the\npillow. Carefully fix and lock the pillow. Replace the bath towel with the pillow\nPull the clean incontinence pad towards you over the clean linens  (SKIP if not used)\nPrevents Pillow Bridge (Cross-Contamination) when moving the soiled pillow onto the clean side of the\nbed.",
+          "label": "If only a pillowcase is available with no second pillow, always place a barrier (like the clean bath towel)"
+        },
+        {
+          "id": "occupiedBedMaking-2-9",
+          "number": "14",
+          "text": "Roll Over: Adjust bath blanket to ensure the client is covered when rolled over. Instruct the client ,“On\nthe count of three, I am going to help you roll over this 'hump' of linens toward me.” Assist the client to\nroll over the folded linens onto the clean side, ensuring safety and using your body to prevent fall. Raise\nthe side rail.\nSafety & Coordination: Uses the \"hump\" as a transition point while ensuring the client is always\nsupported.",
+          "label": "Roll Over"
+        },
+        {
+          "id": "occupiedBedMaking-2-10",
+          "number": "15",
+          "text": "Complete Bottom Change: Move to the other side of the bed. Put on new clean gloves. Remove the\npillow. Loosen and soiled linens one at a time and place each piece in the appropriate container following\nfacility policy.\n●​ Pillow:  follow facility policy\n●​ Incontinence pad (if used): appropriate trash bin or follow facility policy\n●​ Draw sheet: Laundry hamper/bag\n●​ Rubber sheet: under the laundry hamper or follow facility policy\n●​ Linens and blankets:  Laundry hamper\nDisinfect exposed mattress surface. Remove and discard gloves. Perform hand hygiene.\nStraighten and smooth the mattress pad (if used)\nIndividually pull the clean linens through, removing all wrinkles by tugging sides and corners. Move to the\nhead of the bed, firmly tuck the excess linen, make a mitered corner and tuck the side firmly under the\nmattress moving from head to  foot.\nTightly pull and straighten the incontinence pad (if used).\nInstruct the client and place in supine position at the center of the bed.\nAdjust the pillow as you position the client.\nSkin Integrity: Wrinkles in the bottom sheet create pressure points that can lead to bedsores.",
+          "label": "Complete Bottom Change"
+        },
+        {
+          "id": "occupiedBedMaking-2-11",
+          "number": "16",
+          "text": "Top Linens Change:\n●​ Unfold clean top sheet lengthwise over the bath blanket with the hem stitching outside (wrong\nside up).\n●​ Ensure centerfold is at the center of the bed with the wider hem edge even with the edge of the\nmattress. Slightly adjust the linen so as not to cover the face of the client.\n●​ Unfold blanket lengthwise over the topsheet. Ensure the centerfold is at the center of the bed\nwith the wider hem edge approximately 15-20 inches from the edge of the mattress (or at neck\nlevel of the client).\n●​ Place the bedspread (if used) over the blanket following the procedure for the top sheet.\n●​ Raise the side rails and move to the other side.\n●​ Lower the side rails and gently pull and straighten the top sheet, blanket and bedspread (if\nused) ensuring the position of the centerfold is maintained.\n●​ Turn the top hem of the bedspread (if used) under the blanket to make a cuff.\n●​ Turn the top hem of the top sheet over the blanket to make a cuff.\n●​ Ask the client to hold on to the clean top linens so that you can remove the bath blanket from\nbeneath. If the client is unable to help, tuck the top linens under the client’s shoulder.\n●​ Raise the side rails, move to the foot of the bed and gently pull and roll the bath blanket to its\nunderside and put it to the laundry hamper.\nDignity: Ensures the client is never fully exposed during the transition.",
+          "label": "Top Linens Change"
+        },
+        {
+          "id": "occupiedBedMaking-2-12",
+          "number": "17",
+          "text": "Miter Corners: While still at the foot of the bed, make a 2 inches toe pleat across the foot of the bed at\nthe level of the client’s foot or 6-8 inches from the foot of the bed. Move to one side of the bed, lower side\nrails and miter the bottom corner of the top linens. Tuck excess side lines moving from foot to head of the\nbed. Raise side rails and move to the other side of the bed. Lower side rails, straighten and smooth top\nlinens. Repeat mitering and tucking linens.(Optionally, you may ask the client’s preference to tuck the\nother side). Raise the side rails\nComfort: A toe pleat prevents the weight of the covers from forcing the client's feet into \"foot drop\" or\ncausing discomfort.",
+          "label": "Miter Corners"
+        }
+      ]
+    },
+    {
+      "title": "POST-PROCEDURE",
+      "steps": [
+        {
+          "id": "occupiedBedMaking-3-1",
+          "number": "18",
+          "text": "Client Comfort: Adjust the bed height and head elevation to the client's preference. “Are you feeling\ncomfortable in your clean bed?”\nEvaluation: Confirms the client is satisfied and safe.",
+          "label": "Client Comfort"
+        },
+        {
+          "id": "occupiedBedMaking-3-2",
+          "number": "19",
+          "text": "Safety Check: Ensure call bell is in reach, wheels are locked, and bed is in the preferred position or as\nindicated in the care plan.\nInjury Prevention: Standard safety wrap-up.",
+          "label": "Safety Check"
+        },
+        {
+          "id": "occupiedBedMaking-3-3",
+          "number": "20",
+          "text": "After-Care: Dispose of laundry in the designated area or follow facility plociy. Clean and disinfect any\nused surfaces.\nEnvironmental Health: Maintains a sanitary healthcare setting.",
+          "label": "After-Care"
+        },
+        {
+          "id": "occupiedBedMaking-3-4",
+          "number": "21",
+          "text": "Final Hygiene: Remove gloves and wash hands thoroughly.\nInfection Control: Final step in breaking the chain of infection.",
+          "label": "Final Hygiene"
+        },
+        {
+          "id": "occupiedBedMaking-3-5",
+          "number": "22",
+          "text": "Documentation: Record the time, linen change, client's skin condition (check for redness over bony\nprominences), and client tolerance.\nLegal Record: Documents skin assessment which is critical for pressure ulcer prevention.",
+          "label": "Documentation"
+        }
+      ]
+    }
+  ],
+  "supplementary": "SUPPLEMENTARY GUIDE: Advanced Infection Control & Tips for Occupied Bed Making\nCommon Errors (The \"Critical Fail\" Points)\n1.​ The Pillow Bridge (Cross-Contamination): Moving the soiled pillow onto the clean side of the\nbed.\n○​ Correction: Always place a barrier (like the clean bath blanket) down before moving the\nhead/pillow, or change the pillowcase before rolling the client to the clean side.\n2.​ Shaking Linens: Shaking the pillow or sheets to \"straighten\" them.\n○​ Result: Aerosolizes microorganisms and pathogens, increasing the risk of respiratory\ncross-infection.\n3.​ The \"Hump\" Contamination: Allowing the soiled fan-folded linens to touch the clean fan-folded\nlinens tucked under the client.\n○​ Correction: Ensure the edge flap of the clean linens completely covers the clean folds to\nact as a sterile barrier against the soiled bundle.\n4.​ Improper Toe Pleat: Making the top covers too tight over the feet.\n○​ Correction: Must provide a 2-inch toe pleat (or 6-8 inches from the foot of the bed) to\nprevent \"Foot Drop\" and skin friction on the toes.\n5.​ Skipping Mattress Disinfection: Placing clean linens directly on a mattress that was just exposed\nto soiled sheets.\n○​ Correction: Mandatory Step: Wipe the exposed mattress surface with disinfectant before\nlaying clean linens.\nCaregiving Tips\n●​ Linen Orientation: Always ensure the wider hem is at the head of the bed and the hem stitching\nof the top sheet is facing outside (wrong side out). This ensures that the smooth side of the hem\ntouches the client’s skin when the \"cuff\" is folded over.\n●​ The \"Clean Hand/Dirty Hand\" Logic: When removing soiled linens, that hand is \"contaminated.\"\nPerform hand hygiene and change gloves before handling the final clean top linens to maintain the\n\"Chain of Asepsis.\"\n●​ Pillowcase Technique: Turn the clean pillowcase inside out and grasp the center of the pillow\nthrough the case. Pull the case down over the pillow. This prevents the pillow from touching your\nuniform (a common source of cross-contamination).\n●​ Center Fold Symmetry: Always align the center fold of every layer (Mattress pad, Bottom sheet,\nRubber sheet, Draw sheet) with the center of the mattress. This ensures enough material is\navailable for deep, secure tucking on both sides, preventing wrinkles.\n●​ Mattress Disinfection: The mattress acts as a reservoir for pathogens. Even without visible\nsoiling, microscopic perspiration and skin cells permeate through linens. Disinfecting the mattress\nbetween \"soiled out\" and \"clean in\" is the only way to ensure a truly sanitary environment.",
+  "sourcePages": [
+    "TASK SHEET: Occupied Bed Making \nObjective/Explanation: \nTo replace soiled bed linens with clean ones while the client remains in bed. The goal is to maintain a clean, dry \nenvironment to prevent skin breakdown (pressure sores), ensure client comfort, and adhere to strict infection \ncontrol protocols to prevent the spread of microorganisms. \nRole Classification: Independent  \nWhile a caregiver can perform this alone for many clients, it requires high proficiency in body mechanics and \npositioning. If a client is heavy or unstable, it becomes Interdependent, requiring two caregivers to prevent \ninjury. \nPRE-PROCEDURE \n1 \nVerify Care Plan: Confirm the client’s mobility status, any specific positioning restrictions (e.g., spinal \nprecautions), and if the client is prone to incontinence. \nSafety & Clinical Continuity: Ensures the caregiver is prepared for the physical demands of the task \nand adheres to medical restrictions. \n2 \nHand Hygiene: Wash hands thoroughly and don clean gloves. \nInfection Control: Protects both the caregiver and the client from cross-contamination, especially if \nlinens are soiled with body fluids. \n3 \nPrepare Materials: Gather clean linens \n☐ Mattress pad (optional)​​\n​\n☐ Bath Blanket  and bath towel \n☐ Bottom sheet​ ​\n​\n​\n☐ Bedspread (optional, refer to facility policy) \n☐ Rubber Sheet or water proof pad​\n​\n☐ Mask (optional)​\n​\n \n☐ Draw Sheet ​ ​\n​\n​\n☐ Gloves \n☐ Top sheet ​\n​\n​\n​\n☐ Incontenince Pad (optional, refer to facility policy).  \n☐ Blanket​\n​\n​\n​\n☐ Fresh Pillow (optional, refer to facility policy)​\n☐ Pillowcase​\n​\n​\n​\n☐ Laundry hamper/bag​  \nPlace clean linens on a clean surface in the order of use. \nEfficiency: Organizing materials prevents the caregiver from leaving the client mid-procedure. \n4 \nIntroduce Self: “Hello [Client Name], I am [Your Name], your caregiver for today.” \nRapport: Promotes a therapeutic relationship and reduces client anxiety. \n5 \nConfirm Client: Confirm the client’s identity using two identifiers. “Can you please state your full name \nand birthdate for me?” \nPatient Safety & Rights: Prevents errors and respects client autonomy. \n6 \nExplain the Procedure: State the reason for the procedure and what you plan to do.​\n“This is to maintain a clean, dry environment to prevent skin breakdown (pressure sores), ensure your \ncomfort. I will be moving you from side to side to change the linens.” \nCooperation: Reducing client anxiety promotes muscle relaxation, which makes the move safer and \neasier. \n7 \nConsent: “I might be touching some parts of your body during the procedure. Is that okay with you?” \nAutonomy: Respects the client’s right to participate in or refuse care, fulfilling legal and ethical \nrequirements for informed consent.",
+    "TASK SHEET: Occupied Bed Making \n8 \nArea Preparation: Provide privacy (close curtains). Lock bed wheels and raise the bed to a comfortable \nworking height. Lower the head of the bed as much as the client can tolerate. Remove the call bell. Place \nor position the laundry bag/hamper near the bed. Raise the bed to a comfortable working height. Raise \nboth side rails. \nPrivacy & Ergonomics: Protects client dignity and prevents caregiver back strain. \nPROCEDURE \n9. \nInitial Prep: Put on clean gloves. Lower side rails on the side you will be working on. Loosen all top \nlinens at the foot of the bed. Remove the bedspread and blanket separately (if clean, fold and set aside; \nif soiled, place in hamper). Leave the top sheet on the client.  \nInfection control and economy. Protect from cross contamination. Reusing unsoiled linens saves cost. \n10 \nCover the client with a bath blanket and remove the top sheet from underneath it. \nDignity & Warmth: The bath blanket provides privacy and warmth while the sheets are being changed. \n11 \nLog-Roll Client: Ensure the side rail on the \"far\" side is UP. Instruct the client to grasp the side rail \nand move the client to the edge of the bed and roll them onto their side facing away from you. Ensure \nhalf of the bed and the center of the bed is exposed. Adjust the pillow towards the far side.  \nSafety: Prevents the client from falling out of bed while the caregiver works on the opposite side. \n11A \nIncontinence Pad:If an incontinence pad is used and heavily soiled, roll it tightly to contain the soiling. \nCleanse the client’s buttock and genital area if necessary. Place a clean incontinence pad over the soiled \none. Fan-fold towards the client, preventing further contact between the soiled incontinence pad and the \nclient’s skin.(SKIP if not used) \nIf the client is left to lie on a soiled incontinence pad, skin breakdown can occur. \n12 \nRemove Soiled Linens: Loosen bottom linens from the head of the bed to the foot of the bed. Fan-fold \nthe soiled linens one at a time, draw sheet, rubber sheet and bottom sheet, toward the client’s back \n(tucking them under the client). Fan fold bottom sheet over the pillow. Disinfect exposed mattress \nsurface. \nHygiene: Keeps the soiled surface away from the clean linens that will be placed next. Fan folding one \nat a time provides an opportunity to inspect for blood or discharges. \n12A \nMattress Pad: If used, fan fold mattress pad tucking them under the client. Apply fresh mattress pad \nwith the center fold at the center of the bed. Fan fold top half of the mattress pad towards the client with \nthe edge flap covering the folds.and tucked under the soiled linens. (SKIP if not used) \nHygiene: Keeps the soiled surface away from the clean linens that will be placed next. Aligning the \ncenter fold to the center of the bed ensures symmetry, ensuring even sides of linens to be tucked. \n13 \nApply Clean Linens:  \n●​ Remove and discard gloves. Perform hand hygiene. \n●​ Place clean bottom sheet from the foot of the bed aligning the edge of the bottom sheet even \nwith the edge of the mattress maintaining the center fold at the center of the bed.  \n●​ Unfold from the foot of the bed to the head head of the bed with the wider hem at the head of \nthe bed.  \n●​ Fan-fold the remaining half of the clean sheet toward the client’s back starting from the head of \nthe bed going down to the foot of the bed with the edge flap covering the folds.and tucked under \nthe soiled linens.",
+    "TASK SHEET: Occupied Bed Making \n●​ Repeat with the rubber sheet and draw sheet/pad. \n●​ Tuck excess linens and make a mitered corner at the head of the bed,  \n●​ Tuck the excess linens on the side of the bed from head to foot. \n●​ Place a second clean pillow with a pillow case over the clean half side. \nEfficiency: Prepares the clean side so that once the client rolls over, the linens can be easily pulled \nthrough. Aligning the bottom sheet on the mattress edge at the foot of the bed ensures sufficient linen \nare tucked at the head of the bed which prevent the exposure of surface of the mattress to the skin of \nclient when the client is put in Fowler’s position \n13A \nIf only a pillowcase is available with no second pillow, always place a barrier (like the clean bath towel) \ndown on the clean side before moving the head/pillow, or change the pillowcase before rolling the client \nto the clean side. Tell the client that you will be changing the pillowcase. Gently remove the pillow and \nfold the bath towel to support the head of the client. With the pillowcase inside out, insert your hand in \nthe pillowcase and grasp the middle edge of the pillow. Turn over the pillowcase without touching the \npillow. Carefully fix and lock the pillow. Replace the bath towel with the pillow \nPull the clean incontinence pad towards you over the clean linens  (SKIP if not used) \nPrevents Pillow Bridge (Cross-Contamination) when moving the soiled pillow onto the clean side of the \nbed. \n14 \nRoll Over: Adjust bath blanket to ensure the client is covered when rolled over. Instruct the client ,“On \nthe count of three, I am going to help you roll over this 'hump' of linens toward me.” Assist the client to \nroll over the folded linens onto the clean side, ensuring safety and using your body to prevent fall. Raise \nthe side rail. \nSafety & Coordination: Uses the \"hump\" as a transition point while ensuring the client is always \nsupported. \n15 \nComplete Bottom Change: Move to the other side of the bed. Put on new clean gloves. Remove the \npillow. Loosen and soiled linens one at a time and place each piece in the appropriate container following \nfacility policy. \n●​ Pillow:  follow facility policy \n●​ Incontinence pad (if used): appropriate trash bin or follow facility policy \n●​ Draw sheet: Laundry hamper/bag \n●​ Rubber sheet: under the laundry hamper or follow facility policy \n●​ Linens and blankets:  Laundry hamper \nDisinfect exposed mattress surface. Remove and discard gloves. Perform hand hygiene. \nStraighten and smooth the mattress pad (if used) \nIndividually pull the clean linens through, removing all wrinkles by tugging sides and corners. Move to the \nhead of the bed, firmly tuck the excess linen, make a mitered corner and tuck the side firmly under the \nmattress moving from head to  foot. \nTightly pull and straighten the incontinence pad (if used). \nInstruct the client and place in supine position at the center of the bed.  \nAdjust the pillow as you position the client. \nSkin Integrity: Wrinkles in the bottom sheet create pressure points that can lead to bedsores. \n16 \nTop Linens Change:  \n●​ Unfold clean top sheet lengthwise over the bath blanket with the hem stitching outside (wrong \nside up).",
+    "TASK SHEET: Occupied Bed Making \n●​ Ensure centerfold is at the center of the bed with the wider hem edge even with the edge of the \nmattress. Slightly adjust the linen so as not to cover the face of the client. \n●​ Unfold blanket lengthwise over the topsheet. Ensure the centerfold is at the center of the bed \nwith the wider hem edge approximately 15-20 inches from the edge of the mattress (or at neck \nlevel of the client).  \n●​ Place the bedspread (if used) over the blanket following the procedure for the top sheet. \n●​ Raise the side rails and move to the other side. \n●​ Lower the side rails and gently pull and straighten the top sheet, blanket and bedspread (if \nused) ensuring the position of the centerfold is maintained. \n●​ Turn the top hem of the bedspread (if used) under the blanket to make a cuff. \n●​ Turn the top hem of the top sheet over the blanket to make a cuff. \n●​ Ask the client to hold on to the clean top linens so that you can remove the bath blanket from \nbeneath. If the client is unable to help, tuck the top linens under the client’s shoulder.  \n●​ Raise the side rails, move to the foot of the bed and gently pull and roll the bath blanket to its \nunderside and put it to the laundry hamper. \nDignity: Ensures the client is never fully exposed during the transition. \n17 \nMiter Corners: While still at the foot of the bed, make a 2 inches toe pleat across the foot of the bed at \nthe level of the client’s foot or 6-8 inches from the foot of the bed. Move to one side of the bed, lower side \nrails and miter the bottom corner of the top linens. Tuck excess side lines moving from foot to head of the \nbed. Raise side rails and move to the other side of the bed. Lower side rails, straighten and smooth top \nlinens. Repeat mitering and tucking linens.(Optionally, you may ask the client’s preference to tuck the \nother side). Raise the side rails \nComfort: A toe pleat prevents the weight of the covers from forcing the client's feet into \"foot drop\" or \ncausing discomfort. \nPOST-PROCEDURE \n18 \nClient Comfort: Adjust the bed height and head elevation to the client's preference. “Are you feeling \ncomfortable in your clean bed?” \nEvaluation: Confirms the client is satisfied and safe. \n19 \nSafety Check: Ensure call bell is in reach, wheels are locked, and bed is in the preferred position or as \nindicated in the care plan. \nInjury Prevention: Standard safety wrap-up. \n20 \nAfter-Care: Dispose of laundry in the designated area or follow facility plociy. Clean and disinfect any \nused surfaces. \nEnvironmental Health: Maintains a sanitary healthcare setting. \n21 \nFinal Hygiene: Remove gloves and wash hands thoroughly. \nInfection Control: Final step in breaking the chain of infection. \n22 \nDocumentation: Record the time, linen change, client's skin condition (check for redness over bony \nprominences), and client tolerance. \nLegal Record: Documents skin assessment which is critical for pressure ulcer prevention. \n \nSUPPLEMENTARY GUIDE: Advanced Infection Control & Tips for Occupied Bed Making",
+    "Common Errors (The \"Critical Fail\" Points) \n1.​ The Pillow Bridge (Cross-Contamination): Moving the soiled pillow onto the clean side of the \nbed. \n○​ Correction: Always place a barrier (like the clean bath blanket) down before moving the \nhead/pillow, or change the pillowcase before rolling the client to the clean side. \n2.​ Shaking Linens: Shaking the pillow or sheets to \"straighten\" them. \n○​ Result: Aerosolizes microorganisms and pathogens, increasing the risk of respiratory \ncross-infection. \n3.​ The \"Hump\" Contamination: Allowing the soiled fan-folded linens to touch the clean fan-folded \nlinens tucked under the client. \n○​ Correction: Ensure the edge flap of the clean linens completely covers the clean folds to \nact as a sterile barrier against the soiled bundle. \n4.​ Improper Toe Pleat: Making the top covers too tight over the feet. \n○​ Correction: Must provide a 2-inch toe pleat (or 6-8 inches from the foot of the bed) to \nprevent \"Foot Drop\" and skin friction on the toes. \n5.​ Skipping Mattress Disinfection: Placing clean linens directly on a mattress that was just exposed \nto soiled sheets. \n○​ Correction: Mandatory Step: Wipe the exposed mattress surface with disinfectant before \nlaying clean linens. \n \nCaregiving Tips \n●​ Linen Orientation: Always ensure the wider hem is at the head of the bed and the hem stitching \nof the top sheet is facing outside (wrong side out). This ensures that the smooth side of the hem \ntouches the client’s skin when the \"cuff\" is folded over. \n●​ The \"Clean Hand/Dirty Hand\" Logic: When removing soiled linens, that hand is \"contaminated.\" \nPerform hand hygiene and change gloves before handling the final clean top linens to maintain the \n\"Chain of Asepsis.\" \n●​ Pillowcase Technique: Turn the clean pillowcase inside out and grasp the center of the pillow \nthrough the case. Pull the case down over the pillow. This prevents the pillow from touching your \nuniform (a common source of cross-contamination). \n●​ Center Fold Symmetry: Always align the center fold of every layer (Mattress pad, Bottom sheet, \nRubber sheet, Draw sheet) with the center of the mattress. This ensures enough material is \navailable for deep, secure tucking on both sides, preventing wrinkles. \n●​ Mattress Disinfection: The mattress acts as a reservoir for pathogens. Even without visible \nsoiling, microscopic perspiration and skin cells permeate through linens. Disinfecting the mattress \nbetween \"soiled out\" and \"clean in\" is the only way to ensure a truly sanitary environment."
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "id": "malePerinealCare",
+  "stationId": 3,
+  "title": "Male Perineal Care",
+  "source": "Male Perineal Care.pdf",
+  "overview": "Objective/Explanation: To provide cleanliness to the male genital and anal area. This procedure\nprevents infections (specifically UTIs), promotes skin integrity, removes odors, and provides an\nopportunity for the caregiver to assess the skin for any abnormalities or signs of breakdown.\nRole Classification: Independent\nPerineal care is an independent caregiving task. If there is post-surgical hardware or severe infection, it\nbecomes Interdependent.",
+  "sections": [
+    {
+      "title": "PRE-PROCEDURE",
+      "steps": [
+        {
+          "id": "malePerinealCare-1-1",
+          "number": "1",
+          "text": "Verify Care Plan: Review the Client Care Plan to confirm the frequency of care, any skin allergies to soaps,\nand whether the client has an indwelling catheter.\nRATIONALE: Accountability & Safety: Ensures the caregiver follows specific medical orders and identifies\nif specialized catheter care is required alongside perineal care.",
+          "label": "Verify Care Plan"
+        },
+        {
+          "id": "malePerinealCare-1-2",
+          "number": "2",
+          "text": "Hand Hygiene: Perform proper hand washing or use an alcohol-based hand rub.\nRATIONALE: Infection Control: Reduces the transmission of microorganisms and adheres to standard\nprecautions before performing intimate care.",
+          "label": "Hand Hygiene"
+        },
+        {
+          "id": "malePerinealCare-1-3",
+          "number": "3",
+          "text": "Prepare Materials: Gather the following:​\n☐ Apron ​\n​\n​\n​\n☐ A Basin Of Warm Water\n☐ Liquid Soap/Cleanser ​ ​\n​\n☐ Waterproof Pad (Chux).\n☐ 3–4 Washcloths,​\n​\n​\n☐ Drape or 2 Bath Towels\n☐ Disposable Gloves​\n​\n​\n☐ Paper Towels​\nBring supplies and materials to the client’s room.​\n​\nRATIONALE: Efficiency: Having all items ready prevents leaving the client exposed while searching for\nsupplies, maintaining warmth and dignity.",
+          "label": "Prepare Materials"
+        },
+        {
+          "id": "malePerinealCare-1-4",
+          "number": "4",
+          "text": "Introduce Self: “Hi [Client Name], I am [Your Name], your caregiver for today.”\nRATIONALE: Rapport: Establishes a therapeutic relationship, which is vital for reducing embarrassment\nduring intimate procedures.",
+          "label": "Introduce Self"
+        },
+        {
+          "id": "malePerinealCare-1-5",
+          "number": "5",
+          "text": "Confirm Client: Confirm the client’s identity using two identifiers. “Can you please state your full name and\nbirthdate for me?”\nRATIONALE: Patient Safety: Prevents \"wrong patient\" errors, ensuring care is provided to the correct\nindividual.",
+          "label": "Confirm Client"
+        },
+        {
+          "id": "malePerinealCare-1-6",
+          "number": "6",
+          "text": "Explain the Procedure: State the procedure and the plan. “I am here to help you with your personal\ncleaning in the private area. This is to keep you fresh, prevent infection, and keep your skin healthy.”\nRATIONALE: Cooperation: Reducing client anxiety promotes relaxation and makes the procedure less\nstressful for the client.",
+          "label": "Explain the Procedure"
+        },
+        {
+          "id": "malePerinealCare-1-7",
+          "number": "7",
+          "text": "Consent: “I will need to touch your private area and move your legs to clean you properly. Is that okay with\nyou?”\nRATIONALE: Autonomy: Respects the client’s right to participate or refuse, ensuring informed consent for\nintimate contact.",
+          "label": "Consent"
+        },
+        {
+          "id": "malePerinealCare-1-8",
+          "number": "8",
+          "text": "Area Preparation: Provide privacy (close curtains/doors). *Test water temperature (37°C–40°C). Raise the\nbed to a working height and lower the side rail on your side. Place the basin of warm water on the overbed or\non the bed with a waterproof pad.\nRATIONALE: Safety & Ergonomics: Warm water prevents chilling and burns. Privacy protects the client’s\ndignity during exposure.",
+          "label": "Area Preparation"
+        }
+      ]
+    },
+    {
+      "title": "PROCEDURE",
+      "steps": [
+        {
+          "id": "malePerinealCare-2-1",
+          "number": "9",
+          "text": "Drape the Client: Lower the side rail near you. Cover the client with\na bath blanket. Position the bath blanket in the shape of a diamond,\nonce corner at the neck, one corner is at each side, and one corner\nis between the client’s leg. Fan fold top linens to the foot of the bed.\nPlace a waterproof pad under the client’s buttocks. Remove\ngarments from waist down.\nRATIONALE: Access & Protection: Proper positioning allows for\nthorough cleaning; the pad protects bed linens from moisture.",
+          "label": "Drape the Client"
+        },
+        {
+          "id": "malePerinealCare-2-2",
+          "number": "10",
+          "text": "Positioning: Position the client on his back with knees flexed and\nlegs apart (Dorsal Recumbent). Wrap the corner on either side of the\nclient around the closest leg by bringing the corner under the leg and\nwrapping the remaining corner around the leg. Leave enough tip of\nthe corner to tuck under the hips.\nPrivacy: Privacy protects the client’s dignity during exposure.",
+          "label": "Positioning"
+        },
+        {
+          "id": "malePerinealCare-2-3",
+          "number": "11",
+          "text": "Clean the Penis: Put on gloves. Fold the corner of the bath blanket between the client's leg onto the client’s\nabdomen. Wet wash cloth, squeeze out excess water and apply soap. Periwash does not require rinsing if\nused. *If uncircumcised, retract the foreskin. Wash the meatus (tip) in a circular motion, moving outward.\nWash the shaft using downward strokes toward the pubic area. Repeat steps as necessary using the clean\narea of the wash cloth each time. Rinse the area with another wash cloth and pat dry. Cover with a drape\ncorner when changing the washcloth.\nRATIONALE: Asepsis: Cleaning from the meatus (cleanest) outward prevents the introduction of bacteria\ninto the urethra.",
+          "label": "Clean the Penis"
+        },
+        {
+          "id": "malePerinealCare-2-4",
+          "number": "12",
+          "text": "Clean the Scrotum: Gently lift the scrotum and wash the underside and skin folds. Rinse and pat dry\nthoroughly.\nRATIONALE: Skin Integrity: Moisture trapped in scrotal folds can lead to fungal infections and maceration.",
+          "label": "Clean the Scrotum"
+        },
+        {
+          "id": "malePerinealCare-2-5",
+          "number": "13",
+          "text": "Foreskin Replacement: *If the foreskin was retracted, return it to its natural position immediately after\ncleaning and drying.\nRATIONALE: Safety: Failure to replace the foreskin can cause paraphimosis (painful swelling and tissue\ndamage).",
+          "label": "Foreskin Replacement"
+        },
+        {
+          "id": "malePerinealCare-2-6",
+          "number": "13",
+          "text": "Anal Area: Assist the client to lower the legs and turn onto his side away from you. Wash from the scrotum\ntoward the anus (front-to-back). Rinse and pat dry.\nRATIONALE: Infection Control: Moving toward the anus prevents fecal contamination of the urinary tract.",
+          "label": "Anal Area"
+        }
+      ]
+    },
+    {
+      "title": "POST-PROCEDURE",
+      "steps": [
+        {
+          "id": "malePerinealCare-3-1",
+          "number": "14",
+          "text": "Comfort & Feedback: Set aside used materials. Position the client on his back. Remove the waterproof\npad. Pull up the garment and top linens before removing the drape. Remove gloves and discard. “We are all\nfinished. Are you feeling comfortable?”\nRATIONALE: Evaluation: Ensures the client is satisfied and physically at ease.",
+          "label": "Comfort & Feedback"
+        },
+        {
+          "id": "malePerinealCare-3-2",
+          "number": "15",
+          "text": "Environmental Sanitation: Dispose of soiled wipes/water. Clean the basin and store equipment. Dispose of\ngloves.\nRATIONALE: Sanitation: Maintains a tidy and hygienic care environment.",
+          "label": "Environmental Sanitation"
+        },
+        {
+          "id": "malePerinealCare-3-3",
+          "number": "16",
+          "text": "Safety Check: Lower the bed, lock wheels, and place the call bell in reach.\nRATIONALE: Injury Prevention: Standard safety wrap-up to prevent falls.",
+          "label": "Safety Check"
+        },
+        {
+          "id": "malePerinealCare-3-4",
+          "number": "17",
+          "text": "Final Hygiene: Wash hands thoroughly.\nRATIONALE: Standard Precautions: Final step in breaking the chain of infection.",
+          "label": "Final Hygiene"
+        },
+        {
+          "id": "malePerinealCare-3-5",
+          "number": "18",
+          "text": "Documentation: Record the procedure, time, skin condition (redness/discharge), and client’s tolerance.\nRATIONALE: Legal Record: Documents compliance with hygiene care and identifies potential medical\nissues.",
+          "label": "Documentation"
+        }
+      ]
+    }
+  ],
+  "supplementary": "SUPPLEMENTARY GUIDE: Male Perineal Care Tips\nCommon Errors (What to Avoid)\n1.​ Forgetting to Replace the Foreskin: Failing to return the foreskin to its natural position after\ncleaning an uncircumcised client.\n○​ Result: Paraphimosis. This is a medical emergency where the retracted foreskin acts as a\ntourniquet, cutting off blood flow to the tip of the penis.\n2.​ The \"Back-and-Forth\" Scrub: Using a scrubbing motion or moving the washcloth from the base\nof the penis toward the tip.\n○​ Result: This pushes bacteria toward the urinary opening (meatus), significantly increasing\nthe risk of a Urinary Tract Infection (UTI).\n3.​ Using the Same Cloth Surface: Cleaning the scrotum and then using the same spot on the\nwashcloth to clean the meatus.\n○​ Result: Cross-contamination. Always use a clean section of the washcloth for every\nstroke.\n4.​ Neglecting the Underside of the Scrotum: Failing to lift and clean the area between the scrotum\nand the anus.\n○​ Result: Accumulation of sweat and bacteria (smegma), leading to foul odors and skin\nbreakdown/rashes.\n5.​ Water Temperature Negligence: Using water that is \"lukewarm\" to the touch of your palm but\nactually too hot for sensitive perineal skin.\n○​ Result: Thermal injury. Perineal tissue is much thinner and more sensitive than the skin on\nyour hands.\nCaregiving Tips\n●​ The \"Leaf\" Method: Fold your washcloth into quarters (a \"mitt\"). Use one \"leaf\" or flap for the\nmeatus, flip to a clean flap for the shaft, and a new flap for each side of the scrotum.\n●​ Circular to Linear: Always remember the pattern: Circular at the tip (meatus) moving outward,\nthen Linear (straight strokes) down the shaft.\n●​ The \"Dignity Shield\": While cleaning, keep the client's chest and upper legs covered with a bath\nblanket. Only expose the specific area being cleaned to reduce the client's sense of vulnerability.\n●​ Smegma Awareness: In uncircumcised males, look for a cheesy, white substance (smegma)\nunder the foreskin. This must be gently but thoroughly removed to prevent infection and odor.\n●​ Pat, Don't Rub: Because the skin in the groin is often moist, it is prone to \"maceration\" (softening).\nRubbing can peel the skin off. Always pat dry completely.\nRed Flags\nReport these immediately during your documentation:\n●​ Discharge: Any green, yellow, or bloody discharge from the meatus.\n●​ Phimosis: If the foreskin is so tight it cannot be retracted for cleaning.\n●​ Lesions: Any warts, sores, or red bumps on the shaft or scrotum.\n●​ Swelling: Abnormal enlargement or \"heaviness\" of the scrotum.",
+  "sourcePages": [
+    "TASK SHEET: Male Perineal Care \nObjective/Explanation: To provide cleanliness to the male genital and anal area. This procedure \nprevents infections (specifically UTIs), promotes skin integrity, removes odors, and provides an \nopportunity for the caregiver to assess the skin for any abnormalities or signs of breakdown. \nRole Classification: Independent  \nPerineal care is an independent caregiving task. If there is post-surgical hardware or severe infection, it \nbecomes Interdependent. \nPRE-PROCEDURE \n1 \nVerify Care Plan: Review the Client Care Plan to confirm the frequency of care, any skin allergies to soaps, \nand whether the client has an indwelling catheter. \nRATIONALE: Accountability & Safety: Ensures the caregiver follows specific medical orders and identifies \nif specialized catheter care is required alongside perineal care. \n2 \nHand Hygiene: Perform proper hand washing or use an alcohol-based hand rub. \nRATIONALE: Infection Control: Reduces the transmission of microorganisms and adheres to standard \nprecautions before performing intimate care. \n3 \nPrepare Materials: Gather the following:​\n☐ Apron ​\n​\n​\n​\n☐ A Basin Of Warm Water \n☐ Liquid Soap/Cleanser ​ ​\n​\n☐ Waterproof Pad (Chux). \n☐ 3–4 Washcloths,​\n​\n​\n☐ Drape or 2 Bath Towels \n☐ Disposable Gloves​\n​\n​\n☐ Paper Towels​ \nBring supplies and materials to the client’s room.​\n​\n \nRATIONALE: Efficiency: Having all items ready prevents leaving the client exposed while searching for \nsupplies, maintaining warmth and dignity. \n4 \nIntroduce Self: “Hi [Client Name], I am [Your Name], your caregiver for today.” \nRATIONALE: Rapport: Establishes a therapeutic relationship, which is vital for reducing embarrassment \nduring intimate procedures. \n5 \nConfirm Client: Confirm the client’s identity using two identifiers. “Can you please state your full name and \nbirthdate for me?” \nRATIONALE: Patient Safety: Prevents \"wrong patient\" errors, ensuring care is provided to the correct \nindividual. \n6 \nExplain the Procedure: State the procedure and the plan. “I am here to help you with your personal \ncleaning in the private area. This is to keep you fresh, prevent infection, and keep your skin healthy.” \nRATIONALE: Cooperation: Reducing client anxiety promotes relaxation and makes the procedure less \nstressful for the client. \n7 \nConsent: “I will need to touch your private area and move your legs to clean you properly. Is that okay with \nyou?” \nRATIONALE: Autonomy: Respects the client’s right to participate or refuse, ensuring informed consent for \nintimate contact.",
+    "TASK SHEET: Male Perineal Care \n8 \nArea Preparation: Provide privacy (close curtains/doors). *Test water temperature (37°C–40°C). Raise the \nbed to a working height and lower the side rail on your side. Place the basin of warm water on the overbed or \non the bed with a waterproof pad. \nRATIONALE: Safety & Ergonomics: Warm water prevents chilling and burns. Privacy protects the client’s \ndignity during exposure. \nPROCEDURE \n9 \nDrape the Client: Lower the side rail near you. Cover the client with \na bath blanket. Position the bath blanket in the shape of a diamond, \nonce corner at the neck, one corner is at each side, and one corner \nis between the client’s leg. Fan fold top linens to the foot of the bed. \nPlace a waterproof pad under the client’s buttocks. Remove \ngarments from waist down.  \nRATIONALE: Access & Protection: Proper positioning allows for \nthorough cleaning; the pad protects bed linens from moisture. \n10 \nPositioning: Position the client on his back with knees flexed and \nlegs apart (Dorsal Recumbent). Wrap the corner on either side of the \nclient around the closest leg by bringing the corner under the leg and \nwrapping the remaining corner around the leg. Leave enough tip of \nthe corner to tuck under the hips. \n \nPrivacy: Privacy protects the client’s dignity during exposure. \n11 \nClean the Penis: Put on gloves. Fold the corner of the bath blanket between the client's leg onto the client’s \nabdomen. Wet wash cloth, squeeze out excess water and apply soap. Periwash does not require rinsing if \nused. *If uncircumcised, retract the foreskin. Wash the meatus (tip) in a circular motion, moving outward. \nWash the shaft using downward strokes toward the pubic area. Repeat steps as necessary using the clean \narea of the wash cloth each time. Rinse the area with another wash cloth and pat dry. Cover with a drape \ncorner when changing the washcloth. \nRATIONALE: Asepsis: Cleaning from the meatus (cleanest) outward prevents the introduction of bacteria \ninto the urethra. \n12 \nClean the Scrotum: Gently lift the scrotum and wash the underside and skin folds. Rinse and pat dry \nthoroughly. \nRATIONALE: Skin Integrity: Moisture trapped in scrotal folds can lead to fungal infections and maceration. \n13 \nForeskin Replacement: *If the foreskin was retracted, return it to its natural position immediately after \ncleaning and drying. \nRATIONALE: Safety: Failure to replace the foreskin can cause paraphimosis (painful swelling and tissue \ndamage). \n13 \nAnal Area: Assist the client to lower the legs and turn onto his side away from you. Wash from the scrotum \ntoward the anus (front-to-back). Rinse and pat dry. \nRATIONALE: Infection Control: Moving toward the anus prevents fecal contamination of the urinary tract. \nPOST-PROCEDURE",
+    "TASK SHEET: Male Perineal Care \n14 \nComfort & Feedback: Set aside used materials. Position the client on his back. Remove the waterproof \npad. Pull up the garment and top linens before removing the drape. Remove gloves and discard. “We are all \nfinished. Are you feeling comfortable?” \nRATIONALE: Evaluation: Ensures the client is satisfied and physically at ease. \n15 \nEnvironmental Sanitation: Dispose of soiled wipes/water. Clean the basin and store equipment. Dispose of \ngloves. \nRATIONALE: Sanitation: Maintains a tidy and hygienic care environment. \n16 \nSafety Check: Lower the bed, lock wheels, and place the call bell in reach. \nRATIONALE: Injury Prevention: Standard safety wrap-up to prevent falls. \n17 \nFinal Hygiene: Wash hands thoroughly. \nRATIONALE: Standard Precautions: Final step in breaking the chain of infection. \n18 \nDocumentation: Record the procedure, time, skin condition (redness/discharge), and client’s tolerance. \nRATIONALE: Legal Record: Documents compliance with hygiene care and identifies potential medical \nissues. \n \nSUPPLEMENTARY GUIDE: Male Perineal Care Tips \nCommon Errors (What to Avoid) \n1.​ Forgetting to Replace the Foreskin: Failing to return the foreskin to its natural position after \ncleaning an uncircumcised client. \n○​ Result: Paraphimosis. This is a medical emergency where the retracted foreskin acts as a \ntourniquet, cutting off blood flow to the tip of the penis. \n2.​ The \"Back-and-Forth\" Scrub: Using a scrubbing motion or moving the washcloth from the base \nof the penis toward the tip. \n○​ Result: This pushes bacteria toward the urinary opening (meatus), significantly increasing \nthe risk of a Urinary Tract Infection (UTI). \n3.​ Using the Same Cloth Surface: Cleaning the scrotum and then using the same spot on the \nwashcloth to clean the meatus. \n○​ Result: Cross-contamination. Always use a clean section of the washcloth for every \nstroke. \n4.​ Neglecting the Underside of the Scrotum: Failing to lift and clean the area between the scrotum \nand the anus. \n○​ Result: Accumulation of sweat and bacteria (smegma), leading to foul odors and skin \nbreakdown/rashes. \n5.​ Water Temperature Negligence: Using water that is \"lukewarm\" to the touch of your palm but \nactually too hot for sensitive perineal skin. \n○​ Result: Thermal injury. Perineal tissue is much thinner and more sensitive than the skin on \nyour hands. \n \nCaregiving Tips \n●​ The \"Leaf\" Method: Fold your washcloth into quarters (a \"mitt\"). Use one \"leaf\" or flap for the \nmeatus, flip to a clean flap for the shaft, and a new flap for each side of the scrotum.",
+    "●​ Circular to Linear: Always remember the pattern: Circular at the tip (meatus) moving outward, \nthen Linear (straight strokes) down the shaft. \n●​ The \"Dignity Shield\": While cleaning, keep the client's chest and upper legs covered with a bath \nblanket. Only expose the specific area being cleaned to reduce the client's sense of vulnerability. \n●​ Smegma Awareness: In uncircumcised males, look for a cheesy, white substance (smegma) \nunder the foreskin. This must be gently but thoroughly removed to prevent infection and odor. \n●​ Pat, Don't Rub: Because the skin in the groin is often moist, it is prone to \"maceration\" (softening). \nRubbing can peel the skin off. Always pat dry completely. \n \nRed Flags \nReport these immediately during your documentation: \n●​ Discharge: Any green, yellow, or bloody discharge from the meatus. \n●​ Phimosis: If the foreskin is so tight it cannot be retracted for cleaning. \n●​ Lesions: Any warts, sores, or red bumps on the shaft or scrotum. \n●​ Swelling: Abnormal enlargement or \"heaviness\" of the scrotum."
+  ]
+}

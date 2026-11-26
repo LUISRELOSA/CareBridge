@@ -1,0 +1,183 @@
+{
+  "id": "unoccupiedBedMaking",
+  "stationId": 2,
+  "title": "Unoccupied Bed Making",
+  "source": "Unoccupied bedmaking.pdf",
+  "overview": "Objective/Explanation: To provide a clean, dry, and wrinkle-free environment for the client, which promotes\ncomfort, prevents skin breakdown (pressure ulcers), and maintains the aesthetic order of the client’s unit. An\nunoccupied bed is made when the client is out of the bed (e.g., in a chair or shower).\nRole Classification: Independent\nBed making is a fundamental environmental and hygiene task that falls under the independent scope of a\ncaregiver. It does not require a medical order and is performed as part of routine daily maintenance of the client’s\nliving space.",
+  "sections": [
+    {
+      "title": "PRE-PROCEDURE",
+      "steps": [
+        {
+          "id": "unoccupiedBedMaking-1-1",
+          "number": "1",
+          "text": "Verify Care Plan: Confirm the client’s ability to get out of bed and any specific linen requirements (e.g.,\nuse of a draw sheet).\nSafety: Ensures it is safe for the client to be out of bed during the procedure.",
+          "label": "Verify Care Plan"
+        },
+        {
+          "id": "unoccupiedBedMaking-1-2",
+          "number": "2",
+          "text": "Hand Hygiene: Perform thorough hand washing.\nInfection Control: Prevents the transfer of microorganisms to clean linens.",
+          "label": "Hand Hygiene"
+        },
+        {
+          "id": "unoccupiedBedMaking-1-3",
+          "number": "3",
+          "text": "Prepare Materials: Gather clean linens\n☐ Mattress pad (optional)​​\n​\n☐ Blanket​\n☐ Bottom sheet​ ​\n​\n​\n☐ Pillowcase\n☐ Rubber Sheet or water proof pad​\n​\n☐ Fresh Pillow (optional, refer to facility policy)\n​\n☐ Draw Sheet ​ ​\n​\n​\n☐ Bedspread (optional, refer to facility policy)​\n☐ Top sheet ​\n​\n​\n​\n☐ Laundry hamper/bag\nPlace clean linens on a clean surface in the order of use.\nEfficiency: Arranging linens in the reverse order of application (bottom sheet on top of the stack) saves\ntime and energy.",
+          "label": "Prepare Materials"
+        },
+        {
+          "id": "unoccupiedBedMaking-1-4",
+          "number": "4",
+          "text": "Introduce Self: “Hello [Client Name], I am [Your Name], your caregiver for today.”\nRapport: Maintains a professional relationship even though the client isn't physically in the bed.",
+          "label": "Introduce Self"
+        },
+        {
+          "id": "unoccupiedBedMaking-1-5",
+          "number": "5",
+          "text": "Confirm Client: Confirm the client’s identity using two identifiers. “Can you please state your full name and\nbirthdate for me?”\nPatient Safety & Rights: Prevents errors and respects client autonomy.",
+          "label": "Confirm Client"
+        },
+        {
+          "id": "unoccupiedBedMaking-1-6",
+          "number": "6",
+          "text": "Explanation of the procedure: “Hello [Client Name], I’ll be making your bed so it’s fresh and comfortable\nfor you when you return.\nCommunication: Provides opportunity for client interaction",
+          "label": "Explanation of the procedure"
+        },
+        {
+          "id": "unoccupiedBedMaking-1-7",
+          "number": "7",
+          "text": "Consent:I will now change your linen while you are sitting in your chair, Is that alright?”\nAutonomy: Respects the client’s right to participate in or refuse care",
+          "label": "Consent"
+        },
+        {
+          "id": "unoccupiedBedMaking-1-8",
+          "number": "8",
+          "text": "Area Prep: Place clean linens on a clean surface (e.g., a bedside chair). Adjust the bed to a comfortable\nworking height. Disinfect working table and overbed table. Arrange materials and tables for use. Place the\nlaundry bag near the bed.\nErgonomics: Prevents back strain for the caregiver and keeps clean linens away from contaminated floor\nsurfaces.",
+          "label": "Area Prep"
+        }
+      ]
+    },
+    {
+      "title": "PROCEDURE",
+      "steps": [
+        {
+          "id": "unoccupiedBedMaking-2-1",
+          "number": "9",
+          "text": "Don Gloves: Wear clean gloves if linens are soiled with body fluids.\nStandard Precautions: Protects the caregiver from potential pathogens.",
+          "label": "Don Gloves"
+        },
+        {
+          "id": "unoccupiedBedMaking-2-2",
+          "number": "10",
+          "text": "Remove Soiled Linens: Roll soiled linens individually inward (dirty side in) away from your uniform. Place\nin the laundry hamper immediately following facility policy.\n●​ Pillow:  follow facility policy\n●​ Incontinence pad (if used): appropriate trash bin or follow facility policy\n●​ Draw sheet: Laundry hamper/bag\n●​ Rubber sheet: under the laundry hamper or follow facility policy\n●​ Linens and blankets:  Laundry hamper\nInfection Control: Rolling inward prevents the spread of airborne microorganisms and lint.",
+          "label": "Remove Soiled Linens"
+        },
+        {
+          "id": "unoccupiedBedMaking-2-3",
+          "number": "11",
+          "text": "Inspect Mattress: Disinfect bed frame and bed. Wipe the mattress with disinfectant if soiled. Ensure the\nmattress is centered.\nSanitation: Provides a clean foundation for the new linens.",
+          "label": "Inspect Mattress"
+        },
+        {
+          "id": "unoccupiedBedMaking-2-4",
+          "number": "12",
+          "text": "Apply Bottom Sheet: Remove and discard gloves. Put a mattress pad\nwith the edge even with the edge of the mattress (if used).\nUnfold bottom sheet lengthwise on the mattress\n●​ Centerfold is in the center of the bed\n●​ Edge of the bottom sheet even with the edge of the mattress at\nthe foot of the bed.\n●​ Wide hem at the top, narrow hem at the bottom with hem\nstitching downward. (right side out)\n●​ Fan fold towards the center of the bed\n●​ Tuck the top of the bottom sheet under the mattress at the head of the bed\nFoundation: Provides the base layer; centering ensures even coverage on both sides.",
+          "label": "Apply Bottom Sheet"
+        },
+        {
+          "id": "unoccupiedBedMaking-2-5",
+          "number": "14",
+          "text": "Miter Corners: Create a mitered (hospital) corner at the head of the bed. Tuck excess linen on the side of\nthe bed from head to foot. Place the rubber sheet over the middle third of the bed.\nStability: Keeps the sheet tight and prevents it from loosening when the client moves.",
+          "label": "Miter Corners"
+        },
+        {
+          "id": "unoccupiedBedMaking-2-6",
+          "number": "15",
+          "text": "Apply Draw Sheet:\n●​ Place the draw sheet over the middle third of the bed (shoulder to mid-thigh)\n●​ The draw sheet must cover the entire rubber sheet with hem stitching downward (right side out).\n●​ Fan fold towards the center of the bed\n●​ Tuck securely on one side.\nSkin Integrity: Assists in moving the client later and protects the bottom sheet from soilage.",
+          "label": "Apply Draw Sheet"
+        },
+        {
+          "id": "unoccupiedBedMaking-2-7",
+          "number": "16",
+          "text": "Bottom linens Opposite Side:\n●​ Move to the other side of the bed\n●​ Unfold by pulling the flap of the fan folded bottom sheet, rubber sheet and draw sheet.\n●​ Straighten out wrinkles by firmly tugging the edge of the bottom sheet and draw sheet.\n●​ Tuck the top of the bottom sheet under the mattress at the head of the bed\n●​ Create a mitered (hospital) corner at the head of the bed. Tuck excess linens on the side of the\nbed from head to foot.",
+          "label": "Bottom linens Opposite Side"
+        },
+        {
+          "id": "unoccupiedBedMaking-2-8",
+          "number": "17",
+          "text": "Apply Top Sheet: Unfold top sheet lengthwise on the mattress\n●​ Centerfold is in the center of the bed\n●​ Edge of the top sheet even with the edge of the mattress at the head of the bed.\n●​ Wide hem at the top, narrow hem at the bottom with hem stitching upward. (wrong side up)\n●​ Fan fold towards the center of the bed",
+          "label": "Apply Top Sheet"
+        },
+        {
+          "id": "unoccupiedBedMaking-2-9",
+          "number": "18",
+          "text": "Apply Blanket: Place the blanket over the top sheet (right side up)\n●​ Centerfold is in the center of the bed\n●​ Edge of the top sheet even with the edge of the mattress at the head of the bed.\n●​ Wide hem at the top, narrow hem at the bottom with hem stitching upward. (wrong side up)\n●​ Fan fold towards the center of the bed\n●​ Edge of blanket approximately 15-20 inches from the edge of the mattress (or at neck level of the\nclient).\n●​ Turn the top sheet down over the blanket to make a cuff\nComfort: Placing the \"wrong side\" up ensures the smooth side is against the client's skin when the cuff is\nfolded over.",
+          "label": "Apply Blanket"
+        },
+        {
+          "id": "unoccupiedBedMaking-2-10",
+          "number": "19",
+          "text": "Miter Foot of Bed:\n●​ Tuck the bottom of the top sheet and blanket under the mattress at the foot of the bed.\n●​ Create a toe pleat and miter the bottom corners of the top sheet and blanket together.\n●​ Tuck excess side linens under the mattress.\nSafety: A toe pleat prevents \"foot drop\" and discomfort caused by tight linens pressing on the toes.",
+          "label": "Miter Foot of Bed"
+        },
+        {
+          "id": "unoccupiedBedMaking-2-11",
+          "number": "20",
+          "text": "Top linens Opposite Side: Move to the other side of the bed. Pull top linens tight and repeat\ntucking/mitering. Ensure a smooth and snug fit. Fan fold top linen corner in a triangular shape for an open\nbed for easy access of the client\n●​ Tuck on this side for a closed bed\nErgonomics: Avoids reaching across the bed, which can cause back injury.",
+          "label": "Top linens Opposite Side"
+        },
+        {
+          "id": "unoccupiedBedMaking-2-12",
+          "number": "21",
+          "text": "Pillowcase:\n●​ Turn the pillowcase inside out.\n●​ Grasp the pillow corners through the case and pull the case over.\n●​ Place the pillow on the bed.\n●​ Ensure the open end faces away from the door.\nAesthetics & Hygiene: Prevents the entry of dust and looks professional.",
+          "label": "Pillowcase"
+        }
+      ]
+    },
+    {
+      "title": "POST-PROCEDURE",
+      "steps": [
+        {
+          "id": "unoccupiedBedMaking-3-1",
+          "number": "16",
+          "text": "Client Comfort: Attach the bell to the bed. The wheel is locked. Help the client back into bed if\nthey are ready. “Your bed is ready, [Client Name]. Would you like to lie down now or stay in your\nchair a bit longer?”\nDignity: Ensures the client is satisfied with the environment.",
+          "label": "Client Comfort"
+        },
+        {
+          "id": "unoccupiedBedMaking-3-2",
+          "number": "17",
+          "text": "Safety Check: Lower the bed to its lowest position. Ensure call light is accessible.\nInjury Prevention: Essential for preventing falls when the client returns to bed.",
+          "label": "Safety Check"
+        },
+        {
+          "id": "unoccupiedBedMaking-3-3",
+          "number": "18",
+          "text": "Environmental Maintenance: Dispose of laundry; return the bedside chair to its place.\nOrderliness: Maintains a safe and tidy unit.",
+          "label": "Environmental Maintenance"
+        },
+        {
+          "id": "unoccupiedBedMaking-3-4",
+          "number": "19",
+          "text": "Final Hygiene: Remove gloves and wash hands.\nInfection Control: Final step to ensure the caregiver is clean.",
+          "label": "Final Hygiene"
+        },
+        {
+          "id": "unoccupiedBedMaking-3-5",
+          "number": "20",
+          "text": "Documentation: Note that the bed was changed and any observations regarding the client's skin\nor mobility.\nAccountability: Serves as a record of completed ADL care.",
+          "label": "Documentation"
+        }
+      ]
+    }
+  ],
+  "supplementary": "SUPPLEMENTARY GUIDE: Unoccupied Bed Making Tips & Common Errors\n1. Common Errors: What to Avoid\n●​ Shaking the Linens: NEVER shake clean or dirty linens. Shaking spreads dust and\nmicroorganisms into the air, which can be inhaled by the client or settle on clean surfaces.\n●​ Holding Linens Against the Uniform: Do not \"hug\" soiled or clean linens against your scrubs.\nYour uniform is a vehicle for cross-contamination. Always hold linens away from your body.\n●​ Placing Linens on the Floor: Even if linens are in a plastic bag, never place them on the floor.\nUse a clean bedside chair or a dedicated linen trolley.\n●​ Failing to Miter Corners: Loose bottom sheets create \"bunches\" or wrinkles. These wrinkles\nincrease friction and shear against the client's skin, leading to Stage 1 pressure ulcers.\n●​ Leaving the Bed High: Forgetting to lower the bed after the procedure is a major safety violation.\nA high bed is a fall hazard when the client attempts to sit or lie down.\n2. Real-Life Caregiving Tips\n●​ The \"One-Side\" Rule: To save time and energy, complete one entire side of the bed (from bottom\nsheet to bedspread) before moving to the opposite side. This reduces the number of trips around\nthe bed.\n●​ Pillow Placement: Always point the open end of the pillowcase away from the room's entrance.\nThis provides a neater appearance and prevents dust from the hallway from entering the\npillowcase.\n●​ Toe Pleats: After tucking the top sheet and blanket, grasp the fabric over the client's toes and pull\nup slightly to create a 2-inch fold. This prevents the weight of the blankets from forcing the feet into\n\"plantar flexion\" (foot drop).\n●​ Rough Edges: Ensure the \"hem\" or rough edge of the sheet faces away from the client's skin to\nprevent irritation.\n3. Safety & Ergonomic Considerations\n●​ Wide Base of Support: Stand with your feet shoulder-width apart and one foot slightly in front of\nthe other to maintain balance.\n●​ Work at Waist Height: Always raise the bed to your waist level before starting. Working on a low\nbed leads to chronic lower back pain and musculoskeletal disorders (MSDs).\n●​ Use Your Legs: When tucking linens under the mattress, bend at your knees and hips (squat), not\nat your waist. Shift your weight from one foot to the other instead of reaching.\n●​ Environmental Awareness: Ensure the wheels of the bed are locked before you begin. A moving\nbed can cause the caregiver to lose balance and fall.\n4. Summary of Linen Order (Stacking)\nTo be efficient, stack your linens in the reverse order of use:\n1.​ Pillowcase (Bottom of stack)\n2.​ Blanket / Bedspread\n3.​ Top Sheet\n4.​ Draw Sheet\n5.​ Rubber Sheet\n6.​ Bottom Sheet (Top of stack)\nPERFORMANCE CRITERIA CHECKLIST\nUnoccupied Bed Making\nInstructions: Check (✔) \"YES\" or \"NO\" to indicate if the trainee demonstrated the\nfollowing criteria during the role-play.\nCritical steps marked with (*) are mandatory safety/clinical requirements; failure in any of these steps results in an automatic \"Not\nSatisfactory\" mark for the task.\nCRITERIA / PERFORMANCE INDICATORS\nYES\nNO\n1. Verified the client’s care plan and ability to be out of bed.\n2. Performed hand hygiene before handling clean linens.\n3. Gathered all linens and stacked them in reverse order of use.\n4. Adjusted the bed to a comfortable working height (waist level).\n5. Placed clean linens on a clean surface, never on the floor.\n6. Removed soiled linens by rolling them inward away from the uniform.\n7. Placed soiled linens immediately in the hamper (never on the floor).\n8. Avoided shaking linens at any point during the procedure.\n9. Positioned the bottom sheet correctly and mitered the head corners.\n10. Applied the draw sheet smoothly over the center of the bed.\n11. Applied the top sheet and blanket, ensuring they were centered.\n12. Created a \"toe pleat\" at the foot of the bed to prevent foot drop.\n13. Mitered the bottom corners of the top sheet and blanket together.\n14. Completed one side of the bed before moving to the other side.\n15. Applied the pillowcase without touching the pillow to the uniform.\n16. Positioned the pillow with the open end facing away from the door.\n17. Maintained proper body mechanics (legs bent, wide base, no back bending).\n18. Lowered the bed to the lowest position and locked the wheels.\n19. Performed hand hygiene after disposing of soiled linens/gloves.\n20. Documented the task and any observations regarding the client.",
+  "sourcePages": [
+    "TASK SHEET: Unoccupied Bed Making \nObjective/Explanation: To provide a clean, dry, and wrinkle-free environment for the client, which promotes \ncomfort, prevents skin breakdown (pressure ulcers), and maintains the aesthetic order of the client’s unit. An \nunoccupied bed is made when the client is out of the bed (e.g., in a chair or shower). \nRole Classification: Independent \nBed making is a fundamental environmental and hygiene task that falls under the independent scope of a \ncaregiver. It does not require a medical order and is performed as part of routine daily maintenance of the client’s \nliving space. \nPRE-PROCEDURE \n1 \nVerify Care Plan: Confirm the client’s ability to get out of bed and any specific linen requirements (e.g., \nuse of a draw sheet). \nSafety: Ensures it is safe for the client to be out of bed during the procedure. \n2 \nHand Hygiene: Perform thorough hand washing. \nInfection Control: Prevents the transfer of microorganisms to clean linens. \n3 \nPrepare Materials: Gather clean linens \n☐ Mattress pad (optional)​​\n​\n☐ Blanket​\n \n☐ Bottom sheet​ ​\n​\n​\n☐ Pillowcase \n☐ Rubber Sheet or water proof pad​\n​\n☐ Fresh Pillow (optional, refer to facility policy)\n​\n \n☐ Draw Sheet ​ ​\n​\n​\n☐ Bedspread (optional, refer to facility policy)​\n \n☐ Top sheet ​\n​\n​\n​\n☐ Laundry hamper/bag \nPlace clean linens on a clean surface in the order of use. \nEfficiency: Arranging linens in the reverse order of application (bottom sheet on top of the stack) saves \ntime and energy. \n4 \nIntroduce Self: “Hello [Client Name], I am [Your Name], your caregiver for today.” \nRapport: Maintains a professional relationship even though the client isn't physically in the bed. \n5 \nConfirm Client: Confirm the client’s identity using two identifiers. “Can you please state your full name and \nbirthdate for me?” \nPatient Safety & Rights: Prevents errors and respects client autonomy. \n6 \n \nExplanation of the procedure: “Hello [Client Name], I’ll be making your bed so it’s fresh and comfortable \nfor you when you return.  \nCommunication: Provides opportunity for client interaction \n7 \nConsent:I will now change your linen while you are sitting in your chair, Is that alright?” \nAutonomy: Respects the client’s right to participate in or refuse care \n8 \nArea Prep: Place clean linens on a clean surface (e.g., a bedside chair). Adjust the bed to a comfortable \nworking height. Disinfect working table and overbed table. Arrange materials and tables for use. Place the \nlaundry bag near the bed. \nErgonomics: Prevents back strain for the caregiver and keeps clean linens away from contaminated floor \nsurfaces.",
+    "TASK SHEET: Unoccupied Bed Making \nPROCEDURE \n9 \nDon Gloves: Wear clean gloves if linens are soiled with body fluids. \nStandard Precautions: Protects the caregiver from potential pathogens. \n10 \nRemove Soiled Linens: Roll soiled linens individually inward (dirty side in) away from your uniform. Place \nin the laundry hamper immediately following facility policy. \n●​ Pillow:  follow facility policy \n●​ Incontinence pad (if used): appropriate trash bin or follow facility policy \n●​ Draw sheet: Laundry hamper/bag \n●​ Rubber sheet: under the laundry hamper or follow facility policy \n●​ Linens and blankets:  Laundry hamper \nInfection Control: Rolling inward prevents the spread of airborne microorganisms and lint. \n11 \nInspect Mattress: Disinfect bed frame and bed. Wipe the mattress with disinfectant if soiled. Ensure the \nmattress is centered. \nSanitation: Provides a clean foundation for the new linens. \n12 \nApply Bottom Sheet: Remove and discard gloves. Put a mattress pad \nwith the edge even with the edge of the mattress (if used).  \nUnfold bottom sheet lengthwise on the mattress  \n●​ Centerfold is in the center of the bed  \n●​ Edge of the bottom sheet even with the edge of the mattress at \nthe foot of the bed. \n●​ Wide hem at the top, narrow hem at the bottom with hem \nstitching downward. (right side out) \n●​ Fan fold towards the center of the bed \n●​ Tuck the top of the bottom sheet under the mattress at the head of the bed \nFoundation: Provides the base layer; centering ensures even coverage on both sides. \n14 \nMiter Corners: Create a mitered (hospital) corner at the head of the bed. Tuck excess linen on the side of \nthe bed from head to foot. Place the rubber sheet over the middle third of the bed. \nStability: Keeps the sheet tight and prevents it from loosening when the client moves. \n15 \nApply Draw Sheet:  \n●​ Place the draw sheet over the middle third of the bed (shoulder to mid-thigh) \n●​ The draw sheet must cover the entire rubber sheet with hem stitching downward (right side out). \n●​ Fan fold towards the center of the bed \n●​ Tuck securely on one side. \nSkin Integrity: Assists in moving the client later and protects the bottom sheet from soilage. \n16 \nBottom linens Opposite Side:  \n●​ Move to the other side of the bed \n●​ Unfold by pulling the flap of the fan folded bottom sheet, rubber sheet and draw sheet. \n●​ Straighten out wrinkles by firmly tugging the edge of the bottom sheet and draw sheet. \n●​ Tuck the top of the bottom sheet under the mattress at the head of the bed \n●​ Create a mitered (hospital) corner at the head of the bed. Tuck excess linens on the side of the \nbed from head to foot.",
+    "TASK SHEET: Unoccupied Bed Making \n17 \nApply Top Sheet: Unfold top sheet lengthwise on the mattress  \n●​ Centerfold is in the center of the bed  \n●​ Edge of the top sheet even with the edge of the mattress at the head of the bed. \n●​ Wide hem at the top, narrow hem at the bottom with hem stitching upward. (wrong side up) \n●​ Fan fold towards the center of the bed \n18 \nApply Blanket: Place the blanket over the top sheet (right side up) \n●​ Centerfold is in the center of the bed  \n●​ Edge of the top sheet even with the edge of the mattress at the head of the bed. \n●​ Wide hem at the top, narrow hem at the bottom with hem stitching upward. (wrong side up) \n●​ Fan fold towards the center of the bed \n●​ Edge of blanket approximately 15-20 inches from the edge of the mattress (or at neck level of the \nclient).  \n●​ Turn the top sheet down over the blanket to make a cuff \nComfort: Placing the \"wrong side\" up ensures the smooth side is against the client's skin when the cuff is \nfolded over. \n19 \nMiter Foot of Bed:  \n●​ Tuck the bottom of the top sheet and blanket under the mattress at the foot of the bed.  \n●​ Create a toe pleat and miter the bottom corners of the top sheet and blanket together.  \n●​ Tuck excess side linens under the mattress. \nSafety: A toe pleat prevents \"foot drop\" and discomfort caused by tight linens pressing on the toes. \n20 \nTop linens Opposite Side: Move to the other side of the bed. Pull top linens tight and repeat \ntucking/mitering. Ensure a smooth and snug fit. Fan fold top linen corner in a triangular shape for an open \nbed for easy access of the client \n●​ Tuck on this side for a closed bed \nErgonomics: Avoids reaching across the bed, which can cause back injury. \n21 \nPillowcase:  \n●​ Turn the pillowcase inside out.  \n●​ Grasp the pillow corners through the case and pull the case over.  \n●​ Place the pillow on the bed. \n●​ Ensure the open end faces away from the door. \nAesthetics & Hygiene: Prevents the entry of dust and looks professional. \nPOST-PROCEDURE \n16 \nClient Comfort: Attach the bell to the bed. The wheel is locked. Help the client back into bed if \nthey are ready. “Your bed is ready, [Client Name]. Would you like to lie down now or stay in your \nchair a bit longer?” \nDignity: Ensures the client is satisfied with the environment. \n17 \nSafety Check: Lower the bed to its lowest position. Ensure call light is accessible. \nInjury Prevention: Essential for preventing falls when the client returns to bed. \n18 \nEnvironmental Maintenance: Dispose of laundry; return the bedside chair to its place. \nOrderliness: Maintains a safe and tidy unit.",
+    "TASK SHEET: Unoccupied Bed Making \n19 \nFinal Hygiene: Remove gloves and wash hands. \nInfection Control: Final step to ensure the caregiver is clean. \n20 \nDocumentation: Note that the bed was changed and any observations regarding the client's skin \nor mobility. \nAccountability: Serves as a record of completed ADL care. \n \nSUPPLEMENTARY GUIDE: Unoccupied Bed Making Tips & Common Errors \n \n1. Common Errors: What to Avoid \n●​ Shaking the Linens: NEVER shake clean or dirty linens. Shaking spreads dust and \nmicroorganisms into the air, which can be inhaled by the client or settle on clean surfaces. \n●​ Holding Linens Against the Uniform: Do not \"hug\" soiled or clean linens against your scrubs. \nYour uniform is a vehicle for cross-contamination. Always hold linens away from your body. \n●​ Placing Linens on the Floor: Even if linens are in a plastic bag, never place them on the floor. \nUse a clean bedside chair or a dedicated linen trolley. \n●​ Failing to Miter Corners: Loose bottom sheets create \"bunches\" or wrinkles. These wrinkles \nincrease friction and shear against the client's skin, leading to Stage 1 pressure ulcers. \n●​ Leaving the Bed High: Forgetting to lower the bed after the procedure is a major safety violation. \nA high bed is a fall hazard when the client attempts to sit or lie down. \n \n2. Real-Life Caregiving Tips \n●​ The \"One-Side\" Rule: To save time and energy, complete one entire side of the bed (from bottom \nsheet to bedspread) before moving to the opposite side. This reduces the number of trips around \nthe bed. \n●​ Pillow Placement: Always point the open end of the pillowcase away from the room's entrance. \nThis provides a neater appearance and prevents dust from the hallway from entering the \npillowcase. \n●​ Toe Pleats: After tucking the top sheet and blanket, grasp the fabric over the client's toes and pull \nup slightly to create a 2-inch fold. This prevents the weight of the blankets from forcing the feet into \n\"plantar flexion\" (foot drop). \n●​ Rough Edges: Ensure the \"hem\" or rough edge of the sheet faces away from the client's skin to \nprevent irritation. \n \n3. Safety & Ergonomic Considerations \n●​ Wide Base of Support: Stand with your feet shoulder-width apart and one foot slightly in front of \nthe other to maintain balance. \n●​ Work at Waist Height: Always raise the bed to your waist level before starting. Working on a low \nbed leads to chronic lower back pain and musculoskeletal disorders (MSDs). \n●​ Use Your Legs: When tucking linens under the mattress, bend at your knees and hips (squat), not \nat your waist. Shift your weight from one foot to the other instead of reaching. \n●​ Environmental Awareness: Ensure the wheels of the bed are locked before you begin. A moving \nbed can cause the caregiver to lose balance and fall.",
+    "4. Summary of Linen Order (Stacking) \nTo be efficient, stack your linens in the reverse order of use: \n1.​ Pillowcase (Bottom of stack) \n2.​ Blanket / Bedspread \n3.​ Top Sheet \n4.​ Draw Sheet \n5.​ Rubber Sheet \n6.​ Bottom Sheet (Top of stack)",
+    "PERFORMANCE CRITERIA CHECKLIST  \nUnoccupied Bed Making \nInstructions: Check (✔) \"YES\" or \"NO\" to indicate if the trainee demonstrated the \nfollowing criteria during the role-play. \n \nCritical steps marked with (*) are mandatory safety/clinical requirements; failure in any of these steps results in an automatic \"Not \nSatisfactory\" mark for the task. \nCRITERIA / PERFORMANCE INDICATORS \nYES \nNO \n1. Verified the client’s care plan and ability to be out of bed. \n \n \n2. Performed hand hygiene before handling clean linens. \n \n \n3. Gathered all linens and stacked them in reverse order of use. \n \n \n4. Adjusted the bed to a comfortable working height (waist level). \n \n \n5. Placed clean linens on a clean surface, never on the floor. \n \n \n6. Removed soiled linens by rolling them inward away from the uniform. \n \n \n7. Placed soiled linens immediately in the hamper (never on the floor). \n \n \n8. Avoided shaking linens at any point during the procedure. \n \n \n9. Positioned the bottom sheet correctly and mitered the head corners. \n \n \n10. Applied the draw sheet smoothly over the center of the bed. \n \n \n11. Applied the top sheet and blanket, ensuring they were centered. \n \n \n12. Created a \"toe pleat\" at the foot of the bed to prevent foot drop. \n \n \n13. Mitered the bottom corners of the top sheet and blanket together. \n \n \n14. Completed one side of the bed before moving to the other side. \n \n \n15. Applied the pillowcase without touching the pillow to the uniform. \n \n \n16. Positioned the pillow with the open end facing away from the door. \n \n \n17. Maintained proper body mechanics (legs bent, wide base, no back bending). \n \n \n18. Lowered the bed to the lowest position and locked the wheels. \n \n \n19. Performed hand hygiene after disposing of soiled linens/gloves. \n \n \n20. Documented the task and any observations regarding the client."
+  ]
+}

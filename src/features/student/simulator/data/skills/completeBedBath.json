@@ -1,0 +1,146 @@
+{
+  "id": "completeBedBath",
+  "stationId": 3,
+  "title": "Complete Bed Bath",
+  "source": "Complete Bed Bath.pdf",
+  "overview": "Objective:\nTo cleanse the skin, remove transient microorganisms, stimulate circulation, and promote client comfort\nand relaxation. This procedure also provides an opportunity to assess skin integrity, range of motion, and\ngeneral physical condition for clients who are dependent and unable to bathe themselves.",
+  "sections": [
+    {
+      "title": "PRE-PROCEDURE",
+      "steps": [
+        {
+          "id": "completeBedBath-1-1",
+          "number": "1",
+          "text": "Verify Care Plan: Review the client’s Care Plan for specific hygiene orders, mobility restrictions, or skin\nprecautions (e.g., allergies to specific soaps, presence of IV lines).\nClinical Safety: Ensures the procedure is safe and tailored to the client's specific medical status. Checks for\ncontraindications like positioning restrictions due to recent surgery.",
+          "label": "Verify Care Plan"
+        },
+        {
+          "id": "completeBedBath-1-2",
+          "number": "2",
+          "text": "Hand Hygiene: Perform thorough hand washing.\nInfection Control: Adheres to the WHO \"5 Moments for Hand Hygiene\" (Moment 1: Before touching a\npatient) to prevent the transmission of microorganisms to the client’s vulnerable skin.",
+          "label": "Hand Hygiene"
+        },
+        {
+          "id": "completeBedBath-1-3",
+          "number": "3",
+          "text": "Prepare Materials: Gather the following:​\n☐ Apron ​\n​\n​\n​\n☐ 2 Basins (one for soapy water, one for rinsing)\n☐ Liquid Soap/Cleanser ​ ​\n​\n☐ Laundry Hamper\n☐ 2 Washcloths ​​\n​\n​\n☐ 3 Bath Towels and 2 face towels\n☐ Lotion​\n​\n​\n​\n☐ Clean gown or client’s choice of clothing\n☐ Powder​\n​\n​\n​\n☐ Orange stick, nail file, or soft nail brush​\n☐ Deodorant/antiperspirant​\n​\n☐ Brush or comb\n☐ Disposable Gloves​\n​\n​\n​\nBring supplies and materials to the client’s room.\nEfficiency & Safety: Preparation prevents leaving the client unattended during the procedure, which is a fall\nrisk.",
+          "label": "Prepare Materials"
+        },
+        {
+          "id": "completeBedBath-1-4",
+          "number": "4",
+          "text": "Self-Introduction: Approach the client and introduce yourself clearly.\n\"Good morning, [Client Name]. I am [Your Name], your caregiver for today.\"\nProfessionalism: Builds rapport and establishes the professional nature of the interaction.",
+          "label": "Self-Introduction"
+        },
+        {
+          "id": "completeBedBath-1-5",
+          "number": "5",
+          "text": "Confirm Client: Verify the identity of the client using two identifiers (e.g., Name and Wristband/Birthday).\n\"May I check your wristband to confirm your name and birthday?\"\nPatient Safety Standard: Prevents errors by ensuring the right care is given to the right client.",
+          "label": "Confirm Client"
+        },
+        {
+          "id": "completeBedBath-1-6",
+          "number": "6",
+          "text": "Explanation: Explain the procedure clearly to the client.\n\"I would like to give you a complete bed bath today to help you feel fresh and clean.\"\nAnxiety Reduction: Knowing what to expect reduces fear and encourages cooperation.",
+          "label": "Explanation"
+        },
+        {
+          "id": "completeBedBath-1-7",
+          "number": "7",
+          "text": "Consent: Ask for permission to proceed.\n\"Is this a good time for you? Is that okay?\"\nClient Autonomy: Respects the client’s right to refuse or delay care.",
+          "label": "Consent"
+        },
+        {
+          "id": "completeBedBath-1-8",
+          "number": "8",
+          "text": "Area Preparation: Close windows/doors to prevent drafts. Pull curtains for privacy. Adjust bed to a\ncomfortable working height. Disinfect working table and overbed table. Remove the call bell. Ensure side\nrails are up. Assemble items in the working table. Fill basins with warm water and ensure a safe comfortable\ntemperature.\nDignity & Thermoregulation: Maintains privacy and prevents chilling (hypothermia). Raising the bed\nprevents caregiver back strain (ergonomics).",
+          "label": "Area Preparation"
+        }
+      ]
+    },
+    {
+      "title": "PROCEDURE",
+      "steps": [
+        {
+          "id": "completeBedBath-2-1",
+          "number": "9",
+          "text": "Initial Prep: Lower side rails on the side you will be working on. Loosen all top linens at the foot of the bed.\nHelp the client to move to the side near you.\nInfection control and economy. Protect from cross contamination. Reusing unsoiled linens saves cost.\nApply Bath Blanket: Remove the bedspread and blanket separately (if clean, fold and set aside; if soiled,\nplace in hamper). Leave the top sheet on the client. Cover the client with a bath blanket and remove the top\nsheet from underneath it.\nDignity & Warmth: The bath blanket provides privacy and warmth while the sheets are being changed.\nFace and Eyes: Put on gloves. Place a bath towel over the client’s chest. With a wet\nwashcloth (no soap), make a mitt and wash the eyes from the inner canthus (near nose) to\nthe outer canthus. Use a different corner of the cloth for each eye. Wash face, ears, and\nneck. Rinse and pat dry with the towel that is on the chest.\n\"I’m going to wipe your eyes gently. Let me know if the water is too warm.\"\nInfection Control: Washing inner-to-outer prevents debris from entering the nasolacrimal\nduct. Using separate corners prevents cross-contamination between eyes.\nUndress the client:  Remove the client’s garment, but take care not to expose the client. Use the bath towel\nacross the chest as additional covering. Keep the client’s body covered the entire time, exposing only the\npart you are working on.\nDignity: Undressing until it is necessary helps the client feel less exposed and more comfortable with the\nbath.",
+          "label": "Initial Prep"
+        },
+        {
+          "id": "completeBedBath-2-2",
+          "number": "10",
+          "text": "Arms and Hands: Fold the bath towel from the chest lengthwise and place it\nunderneath the far arm. Support the arm, with your palm under the client’s elbow and\nthe client’s forearm resting on your forearm. Wash with long, firm strokes from the\nwrist (distal) toward the shoulder (proximal). Clean axilla (armpit) thoroughly. Place\nthe basin on the towel (if allowed, follow facility policy), soak and wash the client’s\nhand. Wash each finger and clean fingernails with an orange stick. Remove the basin,\npat dry the hand with the towel underneath. Remove the towel and cover with bath\nblanket. Use the reverse side of the towel and repeat the procedure on the near arm. Raise side rails and\nreplace water in the basin if cooled, too soapy, or soiled. Discard the used towel to the laundry hamper.\n\"I will wash your arm now. I'm using long strokes to help your circulation.\"\nCirculation Promotion: Washing from distal to proximal facilitates venous blood return to the heart.",
+          "label": "Arms and Hands"
+        },
+        {
+          "id": "completeBedBath-2-3",
+          "number": "11",
+          "text": "Chest and Abdomen: Place a new bath towel across the client’s chest. Hold the\ntowel in place and pull the bath blanket from underneath to the waist. Lift the towel\nslightly.  Wash, rinse, and pat dry thoroughly, paying attention to skin folds (under\nbreasts) and skin condition. Carefully turn the towel lengthwise over the chest and\nabdomen. Pull the bath blanket from underneath to the pubic area. Lift the towel\nslightly.  Wash, rinse, and pat dry thoroughly, ensuring the client is not exposed. Pull the bath blanket up to\nthe shoulder covering both arms and remove the towel.\n\"I am going to clean your chest and stomach while keeping you covered to stay warm.\"\nSkin Integrity: Drying skin folds prevents maceration and fungal infections (e.g., candidiasis). Keeping\ncovered maintains dignity.",
+          "label": "Chest and Abdomen"
+        },
+        {
+          "id": "completeBedBath-2-4",
+          "number": "12",
+          "text": "Legs and Feet: Expose one leg at a time. Fold and place the towel lengthwise under the far leg. Bend the\nknees if comfortable for the client. Support the leg with your arm. Wash from ankle to thigh (distal to\nproximal) with long strokes. Rinse and pat dry using the towel underneath. Place the basin on the towel (if\nallowed, follow facility policy), soak and wash the client’s feet and between toes. Clean toenails with an\norange stick. Remove the basin, pat dry the feet with the towel underneath. Remove the towel and cover\nwith bath blanket. Use the reverse side of the towel and repeat the procedure on the near leg. Raise side\nrails and replace water in the basin if cooled, too soapy, or soiled. Discard the used towel to the laundry\nhamper.\n\"Now I will wash your legs and feet. Does this pressure feel okay?\"\nCirculation & Thrombosis Prevention: Promotes venous return. Note: If the client has a history of DVT\n(blood clots), use light strokes to avoid dislodging a clot.",
+          "label": "Legs and Feet"
+        },
+        {
+          "id": "completeBedBath-2-5",
+          "number": "13",
+          "text": "Back and Buttocks: Ensure opposite side rail is up. Adjust the bathblanket and assist the client to turn to a\nside-lying position facing away from you keeping the client covered with the bath blanket. Place a new towel\nalong the back. Uncover back and buttocks.  Wash from the back of the neck to the lower end of the\nbuttocks using a long, firm, continuous stroke. Rinse, and dry the back and buttocks. Give back a massage if\nindicated or requested.\n\"Please turn to your side so I can wash your back. Hold onto the rail for support.\"\nAssessment Opportunity: This is the best time to assess the sacral area for pressure ulcers (bedsores).",
+          "label": "Back and Buttocks"
+        },
+        {
+          "id": "completeBedBath-2-6",
+          "number": "14",
+          "text": "Perineal Care: Turn the client onto their back covered with a bath blanket. Raise side rails and replace\nwater in the basin if cooled, too soapy, or soiled. Allow and instruct the client to wash genital area, if the\nclient is able. Otherwise put on gloves and provide perineal care for the client. (see procedure for perineal\ncare)\n\"Let’s finish by cleaning your private area to make sure you are completely fresh. Can you do it yourself or\ndo you want me to do it for you?\"\nInfection Prevention: Cleaning front to back prevents the transfer of rectal bacteria (E. coli) to the urethra,\nreducing risk of Urinary Tract Infections (UTIs).",
+          "label": "Perineal Care"
+        }
+      ]
+    },
+    {
+      "title": "POST-PROCEDURE",
+      "steps": [
+        {
+          "id": "completeBedBath-3-1",
+          "number": "15",
+          "text": "Comfort & Feedback: Apply deodorant and lotion as directed by the care plan or by the client. Assist in\nputting on clean garments. Comb and brush hair.  Replace bed linens (see occupied bed making procedure).\nLower the bed to the lowest position.\n\"All done. Here is a fresh gown. How do you feel? Are you warm enough?\"\nClient-Centered Care: Restores dignity and ensures the client is comfortable after the exertion of the bath.",
+          "label": "Comfort & Feedback"
+        },
+        {
+          "id": "completeBedBath-3-2",
+          "number": "16",
+          "text": "Safety Check: Ensure side rails are up (as per plan) and call light is within reach.\n\"Here is your call button. Press it if you need anything.\"\nFall Prevention: Ensures the client can summon help safely.",
+          "label": "Safety Check"
+        },
+        {
+          "id": "completeBedBath-3-3",
+          "number": "17",
+          "text": "Environmental Maintenance: Empty, clean, and dry basins. Dispose of soiled linens in the hamper.\nRemove gloves. Disinfect table and overbed. Return supplies in their proper places. Follow facility policy\nInfection Control: \"Clean, Safe, and Healthy Environment.\" Prevents the growth of pathogens in moist\nequipment.",
+          "label": "Environmental Maintenance"
+        },
+        {
+          "id": "completeBedBath-3-4",
+          "number": "18",
+          "text": "Final Hygiene: Perform hand hygiene.\nStandard Precautions: WHO Moment 4 (After touching a patient) and Moment 5 (After touching patient\nsurroundings).",
+          "label": "Final Hygiene"
+        },
+        {
+          "id": "completeBedBath-3-5",
+          "number": "19",
+          "text": "Documentation: Record the procedure, skin condition (redness, sores), and client's tolerance in the Client\nCare Plan.\nLegal & Clinical Record: Provides a baseline for skin integrity. If skin issues are not documented, they\ncannot be tracked or treated.",
+          "label": "Documentation"
+        }
+      ]
+    }
+  ],
+  "supplementary": "SUPPLEMENTARY GUIDE: Complete Bed Bath\n1. Critical \"Red Flag\" Errors\nThe Error\nWhy it is Dangerous (Rationale)\nCorrect Action\nLeaving the\nbedside with rails\ndown\nFall Risk: This is the #1 cause of patient injury\nduring hygiene care. Even if turning away for\nseconds to grab soap, a client can roll off.\nAlways raise the side rail on the\nopposite side of where you are\nworking. Never leave the bedside with\nrails down.\nWashing \"Dirty to\nClean\"\nInfection Control: Moving from the anal area to\nthe genitals, or from the armpit to the wrist,\nspreads bacteria to cleaner areas.\nAlways wash from Clean to Dirty.\n(e.g., Wrist to Armpit; Front to Back).\nUsing cool or\nscalding water\nClient Safety: Hot water causes burns\n(especially in diabetics with poor sensation); cold\nwater causes chilling and shock.\nTest water temperature on your inner\nwrist or elbow. It should be warm\n(approx. 43°C - 46°C), not hot.\nScrubbing the legs\nof a DVT patient\nEmbolism Risk: If a client has a history of Deep\nVein Thrombosis (blood clots), hard scrubbing\ncan dislodge a clot to the lungs/heart.\nUse gentle, patting motions on legs if\nthere is any history of clotting or leg\nswelling.\n2. Common Technique Faults & Fixes\nSoap Residue\n●​ Fault: Failing to rinse the skin thoroughly, leaving a film of soap.\n●​ Fix: Soap dries out skin and changes the pH, leading to itching and breakdown. Always rinse until\nthe skin feels smooth, not \"tacky.\"\nThe \"Exposure\" Error\n●​ Fault: Uncovering the client entirely to \"save time.\"\n●​ Fix: Practice \"Draping.\" Only uncover the specific limb or area you are currently washing. As soon\nas you dry it, cover it back up. This preserves dignity and body heat.\nCaregiving Tips\n●​ Change the Water: Students often forget to change water after washing the feet/legs before\nmoving to the perineal area (if doing a full sequence) or the back. Rule of Thumb: If the water is\nsoapy, cold, or cloudy, change it.\n●​ Body Mechanics: Do not reach over the patient. Move to the other side of the bed. If you stretch\nyour back during the exam, you may lose points for \"Occupational Health and Safety.\"\n●​ Elderly Clients: Their skin is thin and fragile. Avoid harsh scrubbing. Use less soap or specific\nmoisturizing cleansers to prevent tearing (skin tears).\n●​ Unconscious Clients: You must still explain what you are doing. Hearing is often the last sense to\nleave. Talk to them as if they are awake.\n●​ Infants/Children: Never leave them unattended near water. Heat loss is rapid; keep the room\nwarmer than usual.\n●​ Bed Height: Always raise the bed to your waist level before starting.\n●​ Stance: Keep feet shoulder-width apart. Shift your weight from one foot to the other as you wash\nlong strokes; do not twist your spine.\n●​ Lowering: Remember to lower the bed back to the lowest position before you leave the room.",
+  "sourcePages": [
+    "TASK SHEET: Complete Bed Bath \nObjective: \nTo cleanse the skin, remove transient microorganisms, stimulate circulation, and promote client comfort \nand relaxation. This procedure also provides an opportunity to assess skin integrity, range of motion, and \ngeneral physical condition for clients who are dependent and unable to bathe themselves. \nPRE-PROCEDURE \n1 \nVerify Care Plan: Review the client’s Care Plan for specific hygiene orders, mobility restrictions, or skin \nprecautions (e.g., allergies to specific soaps, presence of IV lines). \nClinical Safety: Ensures the procedure is safe and tailored to the client's specific medical status. Checks for \ncontraindications like positioning restrictions due to recent surgery. \n2 \nHand Hygiene: Perform thorough hand washing. \nInfection Control: Adheres to the WHO \"5 Moments for Hand Hygiene\" (Moment 1: Before touching a \npatient) to prevent the transmission of microorganisms to the client’s vulnerable skin. \n3 \nPrepare Materials: Gather the following:​\n☐ Apron ​\n​\n​\n​\n☐ 2 Basins (one for soapy water, one for rinsing) \n☐ Liquid Soap/Cleanser ​ ​\n​\n☐ Laundry Hamper \n☐ 2 Washcloths ​​\n​\n​\n☐ 3 Bath Towels and 2 face towels \n☐ Lotion​\n​\n​\n​\n☐ Clean gown or client’s choice of clothing \n☐ Powder​\n​\n​\n​\n☐ Orange stick, nail file, or soft nail brush​  \n☐ Deodorant/antiperspirant​\n​\n☐ Brush or comb \n☐ Disposable Gloves​\n​\n​\n​\n \nBring supplies and materials to the client’s room. \nEfficiency & Safety: Preparation prevents leaving the client unattended during the procedure, which is a fall \nrisk. \n4 \nSelf-Introduction: Approach the client and introduce yourself clearly. \n\"Good morning, [Client Name]. I am [Your Name], your caregiver for today.\" \nProfessionalism: Builds rapport and establishes the professional nature of the interaction. \n5 \nConfirm Client: Verify the identity of the client using two identifiers (e.g., Name and Wristband/Birthday). \n\"May I check your wristband to confirm your name and birthday?\" \nPatient Safety Standard: Prevents errors by ensuring the right care is given to the right client. \n6 \nExplanation: Explain the procedure clearly to the client. \n\"I would like to give you a complete bed bath today to help you feel fresh and clean.\" \nAnxiety Reduction: Knowing what to expect reduces fear and encourages cooperation. \n7 \nConsent: Ask for permission to proceed. \n\"Is this a good time for you? Is that okay?\" \nClient Autonomy: Respects the client’s right to refuse or delay care.",
+    "TASK SHEET: Complete Bed Bath \n8 \nArea Preparation: Close windows/doors to prevent drafts. Pull curtains for privacy. Adjust bed to a \ncomfortable working height. Disinfect working table and overbed table. Remove the call bell. Ensure side \nrails are up. Assemble items in the working table. Fill basins with warm water and ensure a safe comfortable \ntemperature. \nDignity & Thermoregulation: Maintains privacy and prevents chilling (hypothermia). Raising the bed \nprevents caregiver back strain (ergonomics). \nPROCEDURE \n9 \nInitial Prep: Lower side rails on the side you will be working on. Loosen all top linens at the foot of the bed. \nHelp the client to move to the side near you.  \nInfection control and economy. Protect from cross contamination. Reusing unsoiled linens saves cost. \n \nApply Bath Blanket: Remove the bedspread and blanket separately (if clean, fold and set aside; if soiled, \nplace in hamper). Leave the top sheet on the client. Cover the client with a bath blanket and remove the top \nsheet from underneath it. \nDignity & Warmth: The bath blanket provides privacy and warmth while the sheets are being changed. \n \nFace and Eyes: Put on gloves. Place a bath towel over the client’s chest. With a wet \nwashcloth (no soap), make a mitt and wash the eyes from the inner canthus (near nose) to \nthe outer canthus. Use a different corner of the cloth for each eye. Wash face, ears, and \nneck. Rinse and pat dry with the towel that is on the chest. \n\"I’m going to wipe your eyes gently. Let me know if the water is too warm.\" \nInfection Control: Washing inner-to-outer prevents debris from entering the nasolacrimal \nduct. Using separate corners prevents cross-contamination between eyes. \n \nUndress the client:  Remove the client’s garment, but take care not to expose the client. Use the bath towel \nacross the chest as additional covering. Keep the client’s body covered the entire time, exposing only the \npart you are working on.  \nDignity: Undressing until it is necessary helps the client feel less exposed and more comfortable with the \nbath. \n10 \nArms and Hands: Fold the bath towel from the chest lengthwise and place it \nunderneath the far arm. Support the arm, with your palm under the client’s elbow and \nthe client’s forearm resting on your forearm. Wash with long, firm strokes from the \nwrist (distal) toward the shoulder (proximal). Clean axilla (armpit) thoroughly. Place \nthe basin on the towel (if allowed, follow facility policy), soak and wash the client’s \nhand. Wash each finger and clean fingernails with an orange stick. Remove the basin, \npat dry the hand with the towel underneath. Remove the towel and cover with bath \nblanket. Use the reverse side of the towel and repeat the procedure on the near arm. Raise side rails and \nreplace water in the basin if cooled, too soapy, or soiled. Discard the used towel to the laundry hamper. \n\"I will wash your arm now. I'm using long strokes to help your circulation.\" \nCirculation Promotion: Washing from distal to proximal facilitates venous blood return to the heart. \n11 \nChest and Abdomen: Place a new bath towel across the client’s chest. Hold the \ntowel in place and pull the bath blanket from underneath to the waist. Lift the towel \nslightly.  Wash, rinse, and pat dry thoroughly, paying attention to skin folds (under \nbreasts) and skin condition. Carefully turn the towel lengthwise over the chest and \nabdomen. Pull the bath blanket from underneath to the pubic area. Lift the towel",
+    "TASK SHEET: Complete Bed Bath \nslightly.  Wash, rinse, and pat dry thoroughly, ensuring the client is not exposed. Pull the bath blanket up to \nthe shoulder covering both arms and remove the towel. \n\"I am going to clean your chest and stomach while keeping you covered to stay warm.\" \nSkin Integrity: Drying skin folds prevents maceration and fungal infections (e.g., candidiasis). Keeping \ncovered maintains dignity. \n12 \nLegs and Feet: Expose one leg at a time. Fold and place the towel lengthwise under the far leg. Bend the \nknees if comfortable for the client. Support the leg with your arm. Wash from ankle to thigh (distal to \nproximal) with long strokes. Rinse and pat dry using the towel underneath. Place the basin on the towel (if \nallowed, follow facility policy), soak and wash the client’s feet and between toes. Clean toenails with an \norange stick. Remove the basin, pat dry the feet with the towel underneath. Remove the towel and cover \nwith bath blanket. Use the reverse side of the towel and repeat the procedure on the near leg. Raise side \nrails and replace water in the basin if cooled, too soapy, or soiled. Discard the used towel to the laundry \nhamper. \n\"Now I will wash your legs and feet. Does this pressure feel okay?\" \nCirculation & Thrombosis Prevention: Promotes venous return. Note: If the client has a history of DVT \n(blood clots), use light strokes to avoid dislodging a clot. \n13 \nBack and Buttocks: Ensure opposite side rail is up. Adjust the bathblanket and assist the client to turn to a \nside-lying position facing away from you keeping the client covered with the bath blanket. Place a new towel \nalong the back. Uncover back and buttocks.  Wash from the back of the neck to the lower end of the \nbuttocks using a long, firm, continuous stroke. Rinse, and dry the back and buttocks. Give back a massage if \nindicated or requested. \n\"Please turn to your side so I can wash your back. Hold onto the rail for support.\" \nAssessment Opportunity: This is the best time to assess the sacral area for pressure ulcers (bedsores). \n14 \nPerineal Care: Turn the client onto their back covered with a bath blanket. Raise side rails and replace \nwater in the basin if cooled, too soapy, or soiled. Allow and instruct the client to wash genital area, if the \nclient is able. Otherwise put on gloves and provide perineal care for the client. (see procedure for perineal \ncare) \n\"Let’s finish by cleaning your private area to make sure you are completely fresh. Can you do it yourself or \ndo you want me to do it for you?\" \nInfection Prevention: Cleaning front to back prevents the transfer of rectal bacteria (E. coli) to the urethra, \nreducing risk of Urinary Tract Infections (UTIs). \nPOST-PROCEDURE \n15 \nComfort & Feedback: Apply deodorant and lotion as directed by the care plan or by the client. Assist in \nputting on clean garments. Comb and brush hair.  Replace bed linens (see occupied bed making procedure). \nLower the bed to the lowest position. \n\"All done. Here is a fresh gown. How do you feel? Are you warm enough?\" \nClient-Centered Care: Restores dignity and ensures the client is comfortable after the exertion of the bath. \n16 \nSafety Check: Ensure side rails are up (as per plan) and call light is within reach. \n\"Here is your call button. Press it if you need anything.\" \nFall Prevention: Ensures the client can summon help safely. \n17 \nEnvironmental Maintenance: Empty, clean, and dry basins. Dispose of soiled linens in the hamper. \nRemove gloves. Disinfect table and overbed. Return supplies in their proper places. Follow facility policy",
+    "TASK SHEET: Complete Bed Bath \nInfection Control: \"Clean, Safe, and Healthy Environment.\" Prevents the growth of pathogens in moist \nequipment. \n18 \nFinal Hygiene: Perform hand hygiene. \nStandard Precautions: WHO Moment 4 (After touching a patient) and Moment 5 (After touching patient \nsurroundings). \n19 \nDocumentation: Record the procedure, skin condition (redness, sores), and client's tolerance in the Client \nCare Plan. \nLegal & Clinical Record: Provides a baseline for skin integrity. If skin issues are not documented, they \ncannot be tracked or treated. \n \nSUPPLEMENTARY GUIDE: Complete Bed Bath \n1. Critical \"Red Flag\" Errors \nThe Error \nWhy it is Dangerous (Rationale) \nCorrect Action \nLeaving the \nbedside with rails \ndown \nFall Risk: This is the #1 cause of patient injury \nduring hygiene care. Even if turning away for \nseconds to grab soap, a client can roll off. \nAlways raise the side rail on the \nopposite side of where you are \nworking. Never leave the bedside with \nrails down. \nWashing \"Dirty to \nClean\" \nInfection Control: Moving from the anal area to \nthe genitals, or from the armpit to the wrist, \nspreads bacteria to cleaner areas. \nAlways wash from Clean to Dirty. \n(e.g., Wrist to Armpit; Front to Back). \nUsing cool or \nscalding water \nClient Safety: Hot water causes burns \n(especially in diabetics with poor sensation); cold \nwater causes chilling and shock. \nTest water temperature on your inner \nwrist or elbow. It should be warm \n(approx. 43°C - 46°C), not hot. \nScrubbing the legs \nof a DVT patient \nEmbolism Risk: If a client has a history of Deep \nVein Thrombosis (blood clots), hard scrubbing \ncan dislodge a clot to the lungs/heart. \nUse gentle, patting motions on legs if \nthere is any history of clotting or leg \nswelling. \n2. Common Technique Faults & Fixes \nSoap Residue \n●​ Fault: Failing to rinse the skin thoroughly, leaving a film of soap. \n●​ Fix: Soap dries out skin and changes the pH, leading to itching and breakdown. Always rinse until \nthe skin feels smooth, not \"tacky.\" \nThe \"Exposure\" Error \n●​ Fault: Uncovering the client entirely to \"save time.\" \n●​ Fix: Practice \"Draping.\" Only uncover the specific limb or area you are currently washing. As soon \nas you dry it, cover it back up. This preserves dignity and body heat. \n \nCaregiving Tips",
+    "●​ Change the Water: Students often forget to change water after washing the feet/legs before \nmoving to the perineal area (if doing a full sequence) or the back. Rule of Thumb: If the water is \nsoapy, cold, or cloudy, change it. \n●​ Body Mechanics: Do not reach over the patient. Move to the other side of the bed. If you stretch \nyour back during the exam, you may lose points for \"Occupational Health and Safety.\" \n●​ Elderly Clients: Their skin is thin and fragile. Avoid harsh scrubbing. Use less soap or specific \nmoisturizing cleansers to prevent tearing (skin tears). \n●​ Unconscious Clients: You must still explain what you are doing. Hearing is often the last sense to \nleave. Talk to them as if they are awake. \n●​ Infants/Children: Never leave them unattended near water. Heat loss is rapid; keep the room \nwarmer than usual. \n●​ Bed Height: Always raise the bed to your waist level before starting. \n●​ Stance: Keep feet shoulder-width apart. Shift your weight from one foot to the other as you wash \nlong strokes; do not twist your spine. \n●​ Lowering: Remember to lower the bed back to the lowest position before you leave the room."
+  ]
+}

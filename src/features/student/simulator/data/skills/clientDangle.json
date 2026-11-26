@@ -1,0 +1,157 @@
+{
+  "id": "clientDangle",
+  "stationId": 2,
+  "title": "Assisting a Client to Dangle (Sitting on the Side of the Bed)",
+  "source": "Assisting a Client to Dangle.pdf",
+  "overview": "Objective/Explanation: To gradually acclimatize the client’s circulatory system to an upright position, preventing\northostatic hypotension (dizziness/fainting upon standing). It serves as an intermediary step before ambulation or\ntransfer, while also encouraging lung expansion and providing a change of perspective for the client.\nRole Classification: Independent (with Interdependent components)\nAssisting with ADLs like sitting up is an independent caregiver function. However, if the client is post-operative or\nhas specific cardiac/orthopedic restrictions, the caregiver must follow the Dependent orders of the physician\nregarding the timing and extent of mobilization.",
+  "sections": [
+    {
+      "title": "PRE-PROCEDURE",
+      "steps": [
+        {
+          "id": "clientDangle-1-1",
+          "number": "1",
+          "text": "Verify Care Plan: Confirm the client’s activity level, mobility restrictions, and whether they experience\nvertigo or low blood pressure. Verify which side to use.\nSafety: Identifies potential risks for falls or fainting during the position change.",
+          "label": "Verify Care Plan"
+        },
+        {
+          "id": "clientDangle-1-2",
+          "number": "2",
+          "text": "Hand Hygiene: Perform thorough hand washing.\nInfection Control: Minimizes the risk of cross-contamination during physical contact.",
+          "label": "Hand Hygiene"
+        },
+        {
+          "id": "clientDangle-1-3",
+          "number": "3",
+          "text": "Prepare Materials: Ensure the client has non-skid footwear (slippers or socks) and a robe if necessary.\nSafety: Non-skid footwear prevents slipping when the feet touch the floor.",
+          "label": "Prepare Materials"
+        },
+        {
+          "id": "clientDangle-1-4",
+          "number": "4",
+          "text": "Self-Introduction: “Hi! I am [Your Name]. Your assigned caregiver for today “\nRapport & Assessment: Establishes trust and allows the caregiver to assess the client's baseline mental\nand physical status.",
+          "label": "Self-Introduction"
+        },
+        {
+          "id": "clientDangle-1-5",
+          "number": "5",
+          "text": "Confirm Client: Identify the client using standard identifiers. “Can you please tell me your name and your\nbirthdate? “\nAccountability: Ensures the procedure is performed on the correct individual.",
+          "label": "Confirm Client"
+        },
+        {
+          "id": "clientDangle-1-6",
+          "number": "6",
+          "text": "Explain the procedure: “I’m going to help you sit on the side of the bed for a few minutes to help your\ncirculation before we try to move. How are you feeling?”\nAnxiety Reduction: Knowing what to expect reduces fear and encourages cooperation.",
+          "label": "Explain the procedure"
+        },
+        {
+          "id": "clientDangle-1-7",
+          "number": "7",
+          "text": "Consent: Ask for permission to proceed.\n\"Is this a good time for you? Is that okay?\"\nClient Autonomy: Respects the client’s right to refuse or delay care.",
+          "label": "Consent"
+        },
+        {
+          "id": "clientDangle-1-8",
+          "number": "8",
+          "text": "Area Prep (Safety): Lock the bed wheels. Lower the bed to the lowest position so the client’s feet can\nreach the floor. Clear work area to provide space. Provide privacy.\nInjury Prevention: A stable, low bed prevents the client from sliding off or swinging their legs without\nsupport.",
+          "label": "Area Prep (Safety)"
+        }
+      ]
+    },
+    {
+      "title": "PROCEDURE",
+      "steps": [
+        {
+          "id": "clientDangle-2-1",
+          "number": "9",
+          "text": "Initial Positioning: Lower bed rails. Assist the client to a side-lying position facing you and the edge of the\nbed where they will sit.\nBody Mechanics: Side-lying is the safest starting point to pivot into a sitting position without straining the\nback.",
+          "label": "Initial Positioning"
+        },
+        {
+          "id": "clientDangle-2-2",
+          "number": "10",
+          "text": "Raise Head of Bed: Gradually elevate the head of the bed to a sitting position (if the bed is adjustable) or\nuse pillows. Stand near the client’s waist on the side of the bed which the client will be sitting on.\nCirculatory Adaptation: Allows the body to begin adjusting to an upright posture slowly.",
+          "label": "Raise Head of Bed"
+        },
+        {
+          "id": "clientDangle-2-3",
+          "number": "11",
+          "text": "The Pivot Move: Face the client and stand with a wide base of support. Place one arm under the client's\nneck and shoulders. Grasp the far shoulder and place the other over the knees. On the count of three,\npivot the client's legs over the side of the bed while shifting their trunk upright. The client’s upper body and\nlegs should be moved in unison.\nBody Mechanics: Uses the weight of the legs as a lever to help pull the torso up, minimizing the physical\nlift required by the caregiver.",
+          "label": "The Pivot Move"
+        },
+        {
+          "id": "clientDangle-2-4",
+          "number": "12",
+          "text": "Supportive Stance: Stand directly in front of the client with a wide base of support. Help the client sit\nupright. Only the client’s knees should be at the edge of the bed, not the thighs or buttocks. Do not pull the\nclient too close to the edge of the bed. “I’ve got you right here. Just take some deep breaths.”\nSafety: Provides physical and psychological security; the caregiver acts as a \"human barrier\" in case the\nclient leans forward.",
+          "label": "Supportive Stance"
+        },
+        {
+          "id": "clientDangle-2-5",
+          "number": "13",
+          "text": "Provide support: Ask the client to hold on to the edge of the mattress. Help the client put on non-skid\nslippers while they are sitting. Allow the client to have the feet touch the floor. Remain in front of the client\nand do not leave the client alone. Place both hands on the clients shoulders to provide support if\nnecessary.\nSafety: Prepares the client for potential standing and prevents feet from getting cold or slipping on the\nfloor.",
+          "label": "Provide support"
+        },
+        {
+          "id": "clientDangle-2-6",
+          "number": "14",
+          "text": "Assess for orthostatic hyphotension: Encourage the client to dangle for 2–5 minutes.\n●​ Ask how the client feels: “Do you feel dizzy or lightheaded? Please let me know immediately if\nyou do.”\n●​ Assess pulse and respiration. Monitor for signs of distress (difficulty of breathing, pallor, sweating,\nor dizziness).\nMonitoring: Monitors for orthostatic hypotension. If the client becomes dizzy, they must be assisted back\nto a supine position immediately.",
+          "label": "Assess for orthostatic hyphotension"
+        },
+        {
+          "id": "clientDangle-2-7",
+          "number": "15",
+          "text": "Leg Exercises: Encourage the client to move their feet back and forth or perform ankle circles. If the client\nfeels dizzy or weak, help the lie client back down.\nCirculation: Promotes venous return to the heart. Immediate action prevents injury if the client is\nintolerant of the position.",
+          "label": "Leg Exercises"
+        },
+        {
+          "id": "clientDangle-2-8",
+          "number": "16",
+          "text": "Final Decision: Based on the client's tolerance, either proceed to transfer/ambulation or assist back into\nbed. “You did great. Would you like to sit here for another minute, or are you ready to lie back down?”\nClient-Centered Care: Respects the client’s comfort and physical limits.",
+          "label": "Final Decision"
+        }
+      ]
+    },
+    {
+      "title": "POST-PROCEDURE",
+      "steps": [
+        {
+          "id": "clientDangle-3-1",
+          "number": "17",
+          "text": "Comfort & Feedback: If back in bed, provide for safety and comfort. Help the client move to the center of\nthe bed. Position the client in good body alignment or perform next procedure according to careplan\n\"All done! HerHow do you feel?\"\nClient-Centered Care: Restores comfort and ensures the client is safe after the exertion of the position\nchange.",
+          "label": "Comfort & Feedback"
+        },
+        {
+          "id": "clientDangle-3-2",
+          "number": "18",
+          "text": "Safety Check: Ensure the client is stable. If staying in a chair or on the bed, ensure the call light is within\nreach.\nInjury Prevention: Standard safety wrap-up.",
+          "label": "Safety Check"
+        },
+        {
+          "id": "clientDangle-3-3",
+          "number": "19",
+          "text": "Environmental Maintenance: Return any equipment used to its proper place.\nOrderliness: Keeps the unit clean and safe.",
+          "label": "Environmental Maintenance"
+        },
+        {
+          "id": "clientDangle-3-4",
+          "number": "20",
+          "text": "Final Hygiene: Perform hand hygiene after contact.\nInfection Control: Prevents the spread of germs.",
+          "label": "Final Hygiene"
+        },
+        {
+          "id": "clientDangle-3-5",
+          "number": "21",
+          "text": "Documentation: Record the duration of dangling, the client’s pulse/respiration (if taken), and their\ntolerance of the procedure.\nAccountability: Provides clinical data for the nursing team to evaluate mobilization progress.",
+          "label": "Documentation"
+        }
+      ]
+    }
+  ],
+  "supplementary": "SUPPLEMENTARY GUIDE: Dangling Tips & Common Errors\n1. Common Errors: What to Avoid\n●​ The \"Fast Pivot\": Moving the client too quickly from a lying to a sitting position. Rapid changes in\nposition can cause a sudden drop in blood pressure (Orthostatic Hypotension), leading to syncope\n(fainting).\n●​ Leaving the Client Unattended: Never walk away from a dangling client, even to grab slippers or a\nrobe. A client who feels stable one moment may become dizzy the next.\n●​ Ignoring Non-Verbal Cues: Relying only on the client saying \"I'm fine.\" Watch for pale skin (pallor),\nsudden sweating (diaphoresis), or a vacant stare, which indicate the client is not tolerating the\nposition.\n●​ Allowing Feet to Swing: Letting the client’s feet hang without support. If the feet don't reach the\nfloor, use a footstool. Swinging feet can cause a loss of balance and decrease the sense of\nsecurity.\n2. Real-Life Caregiving Tips\n●​ The \"Count of Three\" Technique: Always use a synchronized count when pivoting. This ensures\nboth you and the client move in unison, reducing the risk of jerky movements that cause dizziness.\n●​ Deep Breathing: Encourage the client to take slow, deep breaths during the transition. This helps\nstabilize blood pressure and oxygenates the blood.\n●​ Pillow Support: If the client feels slightly unsteady but not dizzy, you can place a pillow behind them\nor at their sides to provide a sense of \"boundary\" and security while they sit.\n●​ Monitor the \"Golden 60 Seconds\": Most fainting or dizziness occurs within the first minute of sitting\nup. Stay extra vigilant during this window.\n3. Safety & Monitoring: Orthostatic Hypotension\nIf the client reports dizziness, lightheadedness, or \"seeing spots\":\n1.​ Immediate Action: Do not wait. Help them lie back down immediately.\n2.​ Elevate Legs: Once they are lying down, slightly elevate their legs to help blood return to the brain.\n3.​ Check Vital Signs: Measure their pulse and blood pressure. A significant drop (usually 20 mmHg\nsystolic or 10 mmHg diastolic) confirms orthostatic hypotension.\n4.​ Report: Notify the nurse or supervisor, as this may require a medical review of their medications or\nhydration status.\n4. Ergonomic Considerations for the Caregiver\n●​ Pivot, Don't Lift: Use the client’s legs as a counterweight. As the legs swing down, the momentum\nhelps the torso come up.\n●​ Wide Stance: Stand with your knees slightly bent and feet apart. If the client starts to fall, you are in\na stable position to support their weight and gently lower them to a safe surface.",
+  "sourcePages": [
+    "TASK SHEET: Assisting a Client to Dangle (Sitting on the Side of the Bed) \nObjective/Explanation: To gradually acclimatize the client’s circulatory system to an upright position, preventing \northostatic hypotension (dizziness/fainting upon standing). It serves as an intermediary step before ambulation or \ntransfer, while also encouraging lung expansion and providing a change of perspective for the client. \nRole Classification: Independent (with Interdependent components) \nAssisting with ADLs like sitting up is an independent caregiver function. However, if the client is post-operative or \nhas specific cardiac/orthopedic restrictions, the caregiver must follow the Dependent orders of the physician \nregarding the timing and extent of mobilization. \nPRE-PROCEDURE \n1 \nVerify Care Plan: Confirm the client’s activity level, mobility restrictions, and whether they experience \nvertigo or low blood pressure. Verify which side to use. \nSafety: Identifies potential risks for falls or fainting during the position change. \n2 \nHand Hygiene: Perform thorough hand washing. \nInfection Control: Minimizes the risk of cross-contamination during physical contact. \n3 \nPrepare Materials: Ensure the client has non-skid footwear (slippers or socks) and a robe if necessary. \nSafety: Non-skid footwear prevents slipping when the feet touch the floor. \n4 \nSelf-Introduction: “Hi! I am [Your Name]. Your assigned caregiver for today “ \nRapport & Assessment: Establishes trust and allows the caregiver to assess the client's baseline mental \nand physical status. \n5 \nConfirm Client: Identify the client using standard identifiers. “Can you please tell me your name and your \nbirthdate? “ \nAccountability: Ensures the procedure is performed on the correct individual. \n6 \nExplain the procedure: “I’m going to help you sit on the side of the bed for a few minutes to help your \ncirculation before we try to move. How are you feeling?” \nAnxiety Reduction: Knowing what to expect reduces fear and encourages cooperation. \n7 \nConsent: Ask for permission to proceed. \n\"Is this a good time for you? Is that okay?\" \nClient Autonomy: Respects the client’s right to refuse or delay care. \n8 \nArea Prep (Safety): Lock the bed wheels. Lower the bed to the lowest position so the client’s feet can \nreach the floor. Clear work area to provide space. Provide privacy. \nInjury Prevention: A stable, low bed prevents the client from sliding off or swinging their legs without \nsupport. \nPROCEDURE \n9 \nInitial Positioning: Lower bed rails. Assist the client to a side-lying position facing you and the edge of the \nbed where they will sit.",
+    "TASK SHEET: Assisting a Client to Dangle (Sitting on the Side of the Bed) \nBody Mechanics: Side-lying is the safest starting point to pivot into a sitting position without straining the \nback. \n10 \nRaise Head of Bed: Gradually elevate the head of the bed to a sitting position (if the bed is adjustable) or \nuse pillows. Stand near the client’s waist on the side of the bed which the client will be sitting on. \nCirculatory Adaptation: Allows the body to begin adjusting to an upright posture slowly. \n11 \nThe Pivot Move: Face the client and stand with a wide base of support. Place one arm under the client's \nneck and shoulders. Grasp the far shoulder and place the other over the knees. On the count of three, \npivot the client's legs over the side of the bed while shifting their trunk upright. The client’s upper body and \nlegs should be moved in unison. \nBody Mechanics: Uses the weight of the legs as a lever to help pull the torso up, minimizing the physical \nlift required by the caregiver. \n12 \nSupportive Stance: Stand directly in front of the client with a wide base of support. Help the client sit \nupright. Only the client’s knees should be at the edge of the bed, not the thighs or buttocks. Do not pull the \nclient too close to the edge of the bed. “I’ve got you right here. Just take some deep breaths.” \nSafety: Provides physical and psychological security; the caregiver acts as a \"human barrier\" in case the \nclient leans forward. \n13 \nProvide support: Ask the client to hold on to the edge of the mattress. Help the client put on non-skid \nslippers while they are sitting. Allow the client to have the feet touch the floor. Remain in front of the client \nand do not leave the client alone. Place both hands on the clients shoulders to provide support if \nnecessary. \nSafety: Prepares the client for potential standing and prevents feet from getting cold or slipping on the \nfloor. \n14 \nAssess for orthostatic hyphotension: Encourage the client to dangle for 2–5 minutes.  \n●​ Ask how the client feels: “Do you feel dizzy or lightheaded? Please let me know immediately if \nyou do.” \n●​ Assess pulse and respiration. Monitor for signs of distress (difficulty of breathing, pallor, sweating, \nor dizziness).  \nMonitoring: Monitors for orthostatic hypotension. If the client becomes dizzy, they must be assisted back \nto a supine position immediately. \n15 \nLeg Exercises: Encourage the client to move their feet back and forth or perform ankle circles. If the client \nfeels dizzy or weak, help the lie client back down. \nCirculation: Promotes venous return to the heart. Immediate action prevents injury if the client is \nintolerant of the position. \n16 \nFinal Decision: Based on the client's tolerance, either proceed to transfer/ambulation or assist back into \nbed. “You did great. Would you like to sit here for another minute, or are you ready to lie back down?” \nClient-Centered Care: Respects the client’s comfort and physical limits. \nPOST-PROCEDURE \n17 \nComfort & Feedback: If back in bed, provide for safety and comfort. Help the client move to the center of \nthe bed. Position the client in good body alignment or perform next procedure according to careplan \n\"All done! HerHow do you feel?\"",
+    "TASK SHEET: Assisting a Client to Dangle (Sitting on the Side of the Bed) \nClient-Centered Care: Restores comfort and ensures the client is safe after the exertion of the position \nchange. \n18 \nSafety Check: Ensure the client is stable. If staying in a chair or on the bed, ensure the call light is within \nreach. \nInjury Prevention: Standard safety wrap-up. \n19 \nEnvironmental Maintenance: Return any equipment used to its proper place. \nOrderliness: Keeps the unit clean and safe. \n20 \nFinal Hygiene: Perform hand hygiene after contact. \nInfection Control: Prevents the spread of germs. \n21 \nDocumentation: Record the duration of dangling, the client’s pulse/respiration (if taken), and their \ntolerance of the procedure. \nAccountability: Provides clinical data for the nursing team to evaluate mobilization progress. \n \nSUPPLEMENTARY GUIDE: Dangling Tips & Common Errors \n \n1. Common Errors: What to Avoid \n●​ The \"Fast Pivot\": Moving the client too quickly from a lying to a sitting position. Rapid changes in \nposition can cause a sudden drop in blood pressure (Orthostatic Hypotension), leading to syncope \n(fainting). \n●​ Leaving the Client Unattended: Never walk away from a dangling client, even to grab slippers or a \nrobe. A client who feels stable one moment may become dizzy the next. \n●​ Ignoring Non-Verbal Cues: Relying only on the client saying \"I'm fine.\" Watch for pale skin (pallor), \nsudden sweating (diaphoresis), or a vacant stare, which indicate the client is not tolerating the \nposition. \n●​ Allowing Feet to Swing: Letting the client’s feet hang without support. If the feet don't reach the \nfloor, use a footstool. Swinging feet can cause a loss of balance and decrease the sense of \nsecurity. \n \n2. Real-Life Caregiving Tips \n●​ The \"Count of Three\" Technique: Always use a synchronized count when pivoting. This ensures \nboth you and the client move in unison, reducing the risk of jerky movements that cause dizziness. \n●​ Deep Breathing: Encourage the client to take slow, deep breaths during the transition. This helps \nstabilize blood pressure and oxygenates the blood. \n●​ Pillow Support: If the client feels slightly unsteady but not dizzy, you can place a pillow behind them \nor at their sides to provide a sense of \"boundary\" and security while they sit. \n●​ Monitor the \"Golden 60 Seconds\": Most fainting or dizziness occurs within the first minute of sitting \nup. Stay extra vigilant during this window. \n \n3. Safety & Monitoring: Orthostatic Hypotension \nIf the client reports dizziness, lightheadedness, or \"seeing spots\": \n1.​ Immediate Action: Do not wait. Help them lie back down immediately. \n2.​ Elevate Legs: Once they are lying down, slightly elevate their legs to help blood return to the brain.",
+    "3.​ Check Vital Signs: Measure their pulse and blood pressure. A significant drop (usually 20 mmHg \nsystolic or 10 mmHg diastolic) confirms orthostatic hypotension. \n4.​ Report: Notify the nurse or supervisor, as this may require a medical review of their medications or \nhydration status. \n \n4. Ergonomic Considerations for the Caregiver \n●​ Pivot, Don't Lift: Use the client’s legs as a counterweight. As the legs swing down, the momentum \nhelps the torso come up. \n●​ Wide Stance: Stand with your knees slightly bent and feet apart. If the client starts to fall, you are in \na stable position to support their weight and gently lower them to a safe surface."
+  ]
+}

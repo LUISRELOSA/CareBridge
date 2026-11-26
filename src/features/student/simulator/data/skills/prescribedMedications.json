@@ -1,0 +1,158 @@
+{
+  "id": "prescribedMedications",
+  "stationId": 4,
+  "title": "Assisting with Prescribed Medications",
+  "source": "Assisting with Prescribed Medications.pdf",
+  "overview": "Objective/Explanation: To safely assist the client with the administration of medications via oral,\nophthalmic (eyes), otic (ears), and rectal routes. This ensures therapeutic levels of medication are\nmaintained while strictly adhering to safety protocols to prevent medication errors.\nRole Classification: Interdependent\nMedication administration is always based on a physician’s prescription and a nurse’s supervision. The\ncaregiver assists within their delegated scope. Do not administer without supervision. Assists only\nduring self-administration.",
+  "sections": [
+    {
+      "title": "PRE-PROCEDURE",
+      "steps": [
+        {
+          "id": "prescribedMedications-1-1",
+          "number": "1",
+          "text": "Verify Care Plan & MAR: Review the Client Care Plan and the Medication Administration Record (MAR).\nCheck for allergies and the 10 Rights medication. Use the mnemonic DR. TIMECARD to easily memorize.\nRight Dose, Route, Time, Individual (Patient), Medication(Drug), Evaluation (Reason), Client Education\n(Knowledge and Understanding), Assessment, Refuse, and Documentation.\nRATIONALE: Patient Safety: Prevents medical errors. The MAR is the legal authority for administration.",
+          "label": "Verify Care Plan & MAR"
+        },
+        {
+          "id": "prescribedMedications-1-2",
+          "number": "2",
+          "text": "Hand Hygiene: Perform proper hand washing or use an alcohol-based hand rub.\nRATIONALE: Infection Control: Prevents the transfer of pathogens to the medication or the client’s\nmucosal surfaces.",
+          "label": "Hand Hygiene"
+        },
+        {
+          "id": "prescribedMedications-1-3",
+          "number": "3",
+          "text": "Prepare Materials: Gather the following:​\n☐ Medication​\n​\n​\n☐ Medication Administration Record (Mar)\n☐ Medication Cup​\n​\n☐ Gloves\n☐ Water/Juice​ ​\n​\n☐ Pen\n☐ Tissues​\n​\n​\n☐ Paper Towels\n☐ Make up remover​\n​\n☐ Mirror\nFor Specific Routes: .\n☐ Eye Dropper ​ ​\n​\n☐ Ear Dropper ​ ​\n☐  Water-Soluble Lubricant (Rectal)\nRATIONALE: Efficiency: Ensures a smooth process without leaving the client unattended.",
+          "label": "Prepare Materials"
+        },
+        {
+          "id": "prescribedMedications-1-4",
+          "number": "4",
+          "text": "Introduce Self: “Hi [Client Name], I am [Your Name], your caregiver for today.”\nRATIONALE: Rapport: Establishes trust, which is crucial for compliance with medication regimens.",
+          "label": "Introduce Self"
+        },
+        {
+          "id": "prescribedMedications-1-5",
+          "number": "5",
+          "text": "Confirm Client: Confirm identity using two identifiers (Name and Birthdate). Cross-check with the MAR.\nRATIONALE: Patient Safety: Ensures the \"Right Patient\" is receiving the intended medication.",
+          "label": "Confirm Client"
+        },
+        {
+          "id": "prescribedMedications-1-6",
+          "number": "6",
+          "text": "Explain the Procedure: “I’m here to help you take your medications. This includes your [Name of Drug] for\nyour [Reason for Drug].”\nRATIONALE: Education: The client has the right to know what they are taking and why.",
+          "label": "Explain the Procedure"
+        },
+        {
+          "id": "prescribedMedications-1-7",
+          "number": "7",
+          "text": "Consent: “Is it okay to proceed with your medications now?”\nRATIONALE: Right to Refuse: Respects the client’s autonomy and fulfills legal requirements for consent.",
+          "label": "Consent"
+        },
+        {
+          "id": "prescribedMedications-1-8",
+          "number": "8",
+          "text": "Area Preparation: Provide privacy. (C) Perform the 3 Checks: (1) When removing from storage, (2) When\npreparing the dose, (3) Before giving to the client.\nRATIONALE: Safety & Accuracy: Triple-checking is the primary defense against medication errors.",
+          "label": "Area Preparation"
+        }
+      ]
+    },
+    {
+      "title": "PROCEDURE BY ROUTE",
+      "steps": [
+        {
+          "id": "prescribedMedications-2-1",
+          "number": "9",
+          "text": "Label Verification:Check the label on each container, blister pack, or any type of packaging and review the\n“Rights” for each certain medication. Compare label with MAR and care plan.\nReduces the risk of medication error and client injury.",
+          "label": "Label Verification"
+        },
+        {
+          "id": "prescribedMedications-2-2",
+          "number": "10",
+          "text": "Client Hygiene: Assist the client with performing their own hand hygiene.\nPrevents self-contamination of meds or mucosal surfaces (eyes/ears).",
+          "label": "Client Hygiene"
+        },
+        {
+          "id": "prescribedMedications-2-3",
+          "number": "11",
+          "text": "Empowerment: Let the client open the packaging. Ask permission to provide assistance if the client cannot\ndo so. Place the container within the client’s reach or hand it to the client.\nHave the client read the name of medication to you. “Can you read the name of this medication for me?”\nPromotes independence and ensures the client knows what they are taking.",
+          "label": "Empowerment"
+        },
+        {
+          "id": "prescribedMedications-2-4",
+          "number": "12",
+          "text": "Oral (PO):\nA.​ Assist the client to an upright (High-Fowler's) position. Offer a sip of water to moisten the mouth\nB.​ Offer a medication cup for dispensing the correct amount of pills or help the client pour the correct\namount of liquid. Provide support as necessary.\nC.​ For multiple pills, check the care plan if there is a specific order in which medication must be taken.\na.​ For tablets and capsules, offer a full glass of water. Observe the client swallow\ncompletely.\nb.​ For sublingual medication and provide instructions. (under the tongue, do not chew, let it\ndissolve, do not offer food while dissolving).\nc.​ For liquids, check the care plan if water is allowed.\nd.​ For an effervescent tablet, dissolve first completely in the recommended amount of water.\nRATIONALE: Aspiration Prevention: Upright positioning ensures the pill enters the esophagus, not the\ntrachea. Observation prevents \"hoarding\" of meds.",
+          "label": "Oral (PO)"
+        },
+        {
+          "id": "prescribedMedications-2-5",
+          "number": "13",
+          "text": "Ophthalmic (Eyes):\nA.​ Ensure medication applied in the correct eye.\na.​ OD (Oculus Dexter): Right Eye\nb.​ OS (Oculus Sinister): Left Eye\nc.​ OU (Oculus Uterque): Both Eyes\nB.​ Hold a mirror to help the client self-administer the medication.\nC.​ Remove the client’s eye glasses if worn. Clean eyelids (inner to outer).\nD.​ Tilt head back. Guide the client’s hand to pull the lower lid down to form a pocket.\nE.​ Ensure the tip does not touch the eye surface. Instruct the client to look upward\na.​ For Eye drops: Instruct the client to release drops into the lower lid\nb.​ For Eye ointment: Instruct the client to squeeze a small ribbon of ointment into the lower\nlid from the inner canthus to outer canthus.\nF.​ Instruct the client to close the eye to allow the medication to dissolve and be distributed.\nG.​ Apply pressure to the nasolacrimal duct for 30 seconds.\nRATIONALE: Efficacy: Prevents the medication from draining into the tear duct and becoming systemic;\nprevents trauma to the cornea.",
+          "label": "Ophthalmic (Eyes)"
+        },
+        {
+          "id": "prescribedMedications-2-6",
+          "number": "14",
+          "text": "Otic (Ears):\nA.​ Ensure medication applied in the correct ear.\na.​ AD (Auris Dexter): Right Ear\nb.​ AS (Auris Sinister): Left Ear\nc.​ AU (Auris Uterque): Both Ears\nB.​ Assist the client in side-lying, opposite the ear that is to receive the drops.\nC.​ Hold a mirror to help the client self-administer the medication.\nD.​ Gently pull the ear with your nondominant hand, while the other assists the client’s hand and\nensure does not go to the ear canal.\na.​ Adult: Pull pinna Up and Back.\nb.​ Child: Pull pinna Down and Back.\nE.​ Instruct the client to slowly squeeze the container and administer the required drops. Gently\nmassage the outside of the ear (the tragus).\nF.​ Temporarily place a cotton ball in the ear and have the client stay on side for at least 5 minutes.\nG.​ Repeat the procedure to the other if required.\nRATIONALE: Anatomy: Pulling the pinna correctly straightens the ear canal for the drops to reach the\neardrum.",
+          "label": "Otic (Ears)"
+        },
+        {
+          "id": "prescribedMedications-2-7",
+          "number": "15",
+          "text": "Rectal:\n(C) Position client in Left Sims (left side, right knee flexed), and help client expose anal area.\nLubricate the pointed end with water soluble jelly. Give a glove to the client and see that it is put on.\nA.​ Suppository\na.​ Hand the suppository to the client and instruct to insert past the internal sphincter (approx.\n1 inch).\nb.​ Don gloves and guide the client's hand if necessary. Observe as the client inserts the\nsuppository.\nc.​ Position appropriate waste bin. Offer tissue to wipe the anus and discard. Have the client\nremove the gloves and discard.\nd.​ Have clients remain prone/side-lying for 15-20 mins.\nB.​ Enema\nEnsure you have proper training and are allowed to perform the procedure and only if is within your\nscope of practice. Follow facility policy.\na.​ Insert tip into the client’s rectum, up to recommended length (Follow manufacturer’s\ninstructions).\nb.​ Gently squeeze the contents of the enema. Ask the client to take a slow, deep breath\nduring this part of the procedure.\nc.​ Monitor client’s level of comfort. Stop immediately if cramping occurs and  consult your\nsupervisor.\nd.​ Remove enema tip, wipe the client's rectum with tissue and discard appropriately.\ne.​ If enema is for bowel evacuation, assist the client onto the toilet, commode or bedpan\naccording to client’s ;level of mobility. Provide toilet tissue.\nRATIONALE: Absorption: Sims position follows the natural curve of the colon. Proper insertion ensures the\nmedication stays in place for absorption.",
+          "label": "Rectal"
+        },
+        {
+          "id": "prescribedMedications-2-8",
+          "number": "16",
+          "text": "Maneuver Support: If the client cannot maneuver for the medication, you may assist with clear permission\nfrom the client and according to facility policy. Close medication containers and store in their proper location.\nAssist the client with hand hygiene.\nRationale: Promotes cleanliness and prevents unauthorized medication access.",
+          "label": "Maneuver Support"
+        }
+      ]
+    },
+    {
+      "title": "POST-PROCEDURE",
+      "steps": [
+        {
+          "id": "prescribedMedications-3-1",
+          "number": "17",
+          "text": "Comfort & Feedback: After waiting for the required time for the medication, place the client in a position of\ncomfort. Observe for immediate adverse reactions (itching, swelling, difficulty breathing).\nRATIONALE: Evaluation: Immediate assessment for anaphylaxis or allergic response.",
+          "label": "Comfort & Feedback"
+        },
+        {
+          "id": "prescribedMedications-3-2",
+          "number": "18",
+          "text": "Environmental Care: Return medications to secure storage. Dispose of gloves and used tissues.\nRATIONALE: Safety: Prevents unauthorized access to medications.",
+          "label": "Environmental Care"
+        },
+        {
+          "id": "prescribedMedications-3-3",
+          "number": "19",
+          "text": "Safety Check: Lower bed, lock wheels, call bell in reach.\nRATIONALE: Injury Prevention: Standard wrap-up.",
+          "label": "Safety Check"
+        },
+        {
+          "id": "prescribedMedications-3-4",
+          "number": "20",
+          "text": "Final Hygiene: Wash hands thoroughly.\nRATIONALE: Standard Precautions: Removes any chemical or biological residue.",
+          "label": "Final Hygiene"
+        },
+        {
+          "id": "prescribedMedications-3-5",
+          "number": "21",
+          "text": "Documentation: Immediately have the client record on the MAR: Drug, Dose, Route, Time, and their initials\nor according to facility policy.. Immediately record on your care plan. Note if the client refused.\nRATIONALE: Legal Record: \"If it wasn't documented, it wasn't done.\" Documentation prevents\ndouble-dosing.",
+          "label": "Documentation"
+        }
+      ]
+    }
+  ],
+  "supplementary": "SUPPLEMENTARY GUIDE: Medication Administration Tips\nCommon Errors (What to Avoid)\n1.​ Over-Assisting (The \"Autonomy Trap\"): Administering the medication for the client when they\nare capable of self-administration.\n○​ Result: Reduces the client's independence and potentially exceeds the legal scope of a\ncaregiver depending on local regulations. Always encourage \"Self-Help\" first.\n2.​ The \"Crushing\" Mistake: Crushing tablets or opening capsules to make them easier to swallow\nwithout checking the MAR.\n○​ Result: Dangerous for SR (Sustained Release), ER (Extended Release), or EC (Enteric\nCoated) medications, as it can cause a \"dose dump\" (releasing all medication at once).\n3.​ Touching Medication with Bare Hands: Dropping a pill into your palm before giving it to the\nclient.\n○​ Result: Compromises asepsis. Always use the cap of the bottle or a medication cup to\ntransfer the pill.\n4.​ Neglecting the \"30-Second Pressure\": Failing to apply pressure to the inner corner of the eye\n(nasolacrimal duct) after eye drops.\n○​ Result: The medication drains into the tear duct and enters the bloodstream, potentially\ncausing systemic side effects (e.g., heart rate changes from certain glaucoma drops).\n5.​ Wrong Ear Positioning: Pulling the adult ear \"Down and Back\" (the child technique).\n○​ Result: The ear canal remains curved, preventing the drops from reaching the eardrum\neffectively.\nCaregiving Tips\n●​ The \"Water First\" Rule: Always offer a sip of water before the oral medication. A dry mouth\nmakes swallowing pills much more difficult and increases the risk of choking.\n●​ The \"Mirror\" Technique: For eye and ear drops, position the client in front of a mirror. This allows\nthem to see what they are doing, increasing their confidence and accuracy in self-administration.\n●​ Liquid Measurement: When pouring liquid medication, hold the cup at eye level on a flat surface.\nRead the measurement at the bottom of the meniscus (the curve of the liquid).\n●​ Dealing with Refusal: If a client refuses, do not argue. Ask why (e.g., \"Does it make you feel\nsick?\"). Document the refusal and the stated reason immediately, and notify your supervisor.\n●​ Sublingual Patience: Ensure the client knows NOT to drink water until a sublingual tablet has\ncompletely dissolved. Drinking washes the medication into the stomach, where it may be destroyed\nby stomach acid before it can work.\nDocumentation \"Red Flags\"\nImmediately report and document if:\n●​ The \"10 R of Medication\" is breached: If you realize a dose was missed or given at the wrong\ntime.\n●​ Swallowing Difficulty: If the client \"pockets\" medication in their cheek or coughs excessively after\ntaking a pill.\n●​ Visual Changes: If the client reports blurred vision or pain after eye medication.\n●​ Skin Reactions: New rashes or itching (potential allergy).",
+  "sourcePages": [
+    "TASK SHEET: Assisting with Prescribed Medications \nObjective/Explanation: To safely assist the client with the administration of medications via oral, \nophthalmic (eyes), otic (ears), and rectal routes. This ensures therapeutic levels of medication are \nmaintained while strictly adhering to safety protocols to prevent medication errors. \nRole Classification: Interdependent \nMedication administration is always based on a physician’s prescription and a nurse’s supervision. The \ncaregiver assists within their delegated scope. Do not administer without supervision. Assists only \nduring self-administration. \nPRE-PROCEDURE \n1 \nVerify Care Plan & MAR: Review the Client Care Plan and the Medication Administration Record (MAR). \nCheck for allergies and the 10 Rights medication. Use the mnemonic DR. TIMECARD to easily memorize. \nRight Dose, Route, Time, Individual (Patient), Medication(Drug), Evaluation (Reason), Client Education \n(Knowledge and Understanding), Assessment, Refuse, and Documentation. \nRATIONALE: Patient Safety: Prevents medical errors. The MAR is the legal authority for administration. \n2 \nHand Hygiene: Perform proper hand washing or use an alcohol-based hand rub. \nRATIONALE: Infection Control: Prevents the transfer of pathogens to the medication or the client’s \nmucosal surfaces. \n3 \nPrepare Materials: Gather the following:​\n☐ Medication​\n​\n​\n☐ Medication Administration Record (Mar) \n☐ Medication Cup​\n​\n☐ Gloves \n☐ Water/Juice​ ​\n​\n☐ Pen \n☐ Tissues​\n​\n​\n☐ Paper Towels \n☐ Make up remover​\n​\n☐ Mirror \nFor Specific Routes: . \n☐ Eye Dropper ​ ​\n​\n☐ Ear Dropper ​ ​\n ☐  Water-Soluble Lubricant (Rectal) \nRATIONALE: Efficiency: Ensures a smooth process without leaving the client unattended. \n4 \nIntroduce Self: “Hi [Client Name], I am [Your Name], your caregiver for today.” \nRATIONALE: Rapport: Establishes trust, which is crucial for compliance with medication regimens. \n5 \nConfirm Client: Confirm identity using two identifiers (Name and Birthdate). Cross-check with the MAR. \nRATIONALE: Patient Safety: Ensures the \"Right Patient\" is receiving the intended medication. \n6 \nExplain the Procedure: “I’m here to help you take your medications. This includes your [Name of Drug] for \nyour [Reason for Drug].” \nRATIONALE: Education: The client has the right to know what they are taking and why. \n7 \nConsent: “Is it okay to proceed with your medications now?” \nRATIONALE: Right to Refuse: Respects the client’s autonomy and fulfills legal requirements for consent. \n8 \nArea Preparation: Provide privacy. (C) Perform the 3 Checks: (1) When removing from storage, (2) When \npreparing the dose, (3) Before giving to the client.",
+    "TASK SHEET: Assisting with Prescribed Medications \nRATIONALE: Safety & Accuracy: Triple-checking is the primary defense against medication errors. \nPROCEDURE BY ROUTE \n9 \nLabel Verification:Check the label on each container, blister pack, or any type of packaging and review the \n“Rights” for each certain medication. Compare label with MAR and care plan. \nReduces the risk of medication error and client injury. \n10 \nClient Hygiene: Assist the client with performing their own hand hygiene. \nPrevents self-contamination of meds or mucosal surfaces (eyes/ears). \n11 \nEmpowerment: Let the client open the packaging. Ask permission to provide assistance if the client cannot \ndo so. Place the container within the client’s reach or hand it to the client. \nHave the client read the name of medication to you. “Can you read the name of this medication for me?” \nPromotes independence and ensures the client knows what they are taking. \n12 \nOral (PO):  \nA.​ Assist the client to an upright (High-Fowler's) position. Offer a sip of water to moisten the mouth \nB.​ Offer a medication cup for dispensing the correct amount of pills or help the client pour the correct \namount of liquid. Provide support as necessary. \nC.​ For multiple pills, check the care plan if there is a specific order in which medication must be taken.  \na.​ For tablets and capsules, offer a full glass of water. Observe the client swallow \ncompletely. \nb.​ For sublingual medication and provide instructions. (under the tongue, do not chew, let it \ndissolve, do not offer food while dissolving). \nc.​ For liquids, check the care plan if water is allowed. \nd.​ For an effervescent tablet, dissolve first completely in the recommended amount of water. \nRATIONALE: Aspiration Prevention: Upright positioning ensures the pill enters the esophagus, not the \ntrachea. Observation prevents \"hoarding\" of meds. \n13 \nOphthalmic (Eyes):  \nA.​ Ensure medication applied in the correct eye. \na.​ OD (Oculus Dexter): Right Eye \nb.​ OS (Oculus Sinister): Left Eye \nc.​ OU (Oculus Uterque): Both Eyes \nB.​ Hold a mirror to help the client self-administer the medication. \nC.​ Remove the client’s eye glasses if worn. Clean eyelids (inner to outer).  \nD.​ Tilt head back. Guide the client’s hand to pull the lower lid down to form a pocket.  \nE.​ Ensure the tip does not touch the eye surface. Instruct the client to look upward \na.​ For Eye drops: Instruct the client to release drops into the lower lid \nb.​ For Eye ointment: Instruct the client to squeeze a small ribbon of ointment into the lower \nlid from the inner canthus to outer canthus.  \nF.​ Instruct the client to close the eye to allow the medication to dissolve and be distributed.  \nG.​ Apply pressure to the nasolacrimal duct for 30 seconds. \nRATIONALE: Efficacy: Prevents the medication from draining into the tear duct and becoming systemic; \nprevents trauma to the cornea. \n14 \nOtic (Ears):  \nA.​ Ensure medication applied in the correct ear.",
+    "TASK SHEET: Assisting with Prescribed Medications \na.​ AD (Auris Dexter): Right Ear \nb.​ AS (Auris Sinister): Left Ear \nc.​ AU (Auris Uterque): Both Ears \nB.​ Assist the client in side-lying, opposite the ear that is to receive the drops.  \nC.​ Hold a mirror to help the client self-administer the medication. \nD.​ Gently pull the ear with your nondominant hand, while the other assists the client’s hand and \nensure does not go to the ear canal. \na.​ Adult: Pull pinna Up and Back.  \nb.​ Child: Pull pinna Down and Back.  \nE.​ Instruct the client to slowly squeeze the container and administer the required drops. Gently \nmassage the outside of the ear (the tragus). \nF.​ Temporarily place a cotton ball in the ear and have the client stay on side for at least 5 minutes. \nG.​ Repeat the procedure to the other if required. \nRATIONALE: Anatomy: Pulling the pinna correctly straightens the ear canal for the drops to reach the \neardrum. \n15 \nRectal:  \n(C) Position client in Left Sims (left side, right knee flexed), and help client expose anal area. \nLubricate the pointed end with water soluble jelly. Give a glove to the client and see that it is put on. \nA.​ Suppository \na.​ Hand the suppository to the client and instruct to insert past the internal sphincter (approx. \n1 inch).  \nb.​ Don gloves and guide the client's hand if necessary. Observe as the client inserts the \nsuppository. \nc.​ Position appropriate waste bin. Offer tissue to wipe the anus and discard. Have the client \nremove the gloves and discard. \nd.​ Have clients remain prone/side-lying for 15-20 mins. \nB.​ Enema \nEnsure you have proper training and are allowed to perform the procedure and only if is within your \nscope of practice. Follow facility policy.  \na.​ Insert tip into the client’s rectum, up to recommended length (Follow manufacturer’s \ninstructions). \nb.​ Gently squeeze the contents of the enema. Ask the client to take a slow, deep breath \nduring this part of the procedure. \nc.​ Monitor client’s level of comfort. Stop immediately if cramping occurs and  consult your \nsupervisor. \nd.​ Remove enema tip, wipe the client's rectum with tissue and discard appropriately. \ne.​ If enema is for bowel evacuation, assist the client onto the toilet, commode or bedpan \naccording to client’s ;level of mobility. Provide toilet tissue. \nRATIONALE: Absorption: Sims position follows the natural curve of the colon. Proper insertion ensures the \nmedication stays in place for absorption. \n16 \nManeuver Support: If the client cannot maneuver for the medication, you may assist with clear permission \nfrom the client and according to facility policy. Close medication containers and store in their proper location. \nAssist the client with hand hygiene. \nRationale: Promotes cleanliness and prevents unauthorized medication access. \nPOST-PROCEDURE",
+    "TASK SHEET: Assisting with Prescribed Medications \n17 \nComfort & Feedback: After waiting for the required time for the medication, place the client in a position of \ncomfort. Observe for immediate adverse reactions (itching, swelling, difficulty breathing). \nRATIONALE: Evaluation: Immediate assessment for anaphylaxis or allergic response. \n18 \nEnvironmental Care: Return medications to secure storage. Dispose of gloves and used tissues. \nRATIONALE: Safety: Prevents unauthorized access to medications. \n19 \nSafety Check: Lower bed, lock wheels, call bell in reach. \nRATIONALE: Injury Prevention: Standard wrap-up. \n20 \nFinal Hygiene: Wash hands thoroughly. \nRATIONALE: Standard Precautions: Removes any chemical or biological residue. \n21 \nDocumentation: Immediately have the client record on the MAR: Drug, Dose, Route, Time, and their initials \nor according to facility policy.. Immediately record on your care plan. Note if the client refused. \nRATIONALE: Legal Record: \"If it wasn't documented, it wasn't done.\" Documentation prevents \ndouble-dosing. \n \nSUPPLEMENTARY GUIDE: Medication Administration Tips \n \nCommon Errors (What to Avoid) \n1.​ Over-Assisting (The \"Autonomy Trap\"): Administering the medication for the client when they \nare capable of self-administration. \n○​ Result: Reduces the client's independence and potentially exceeds the legal scope of a \ncaregiver depending on local regulations. Always encourage \"Self-Help\" first. \n2.​ The \"Crushing\" Mistake: Crushing tablets or opening capsules to make them easier to swallow \nwithout checking the MAR. \n○​ Result: Dangerous for SR (Sustained Release), ER (Extended Release), or EC (Enteric \nCoated) medications, as it can cause a \"dose dump\" (releasing all medication at once). \n3.​ Touching Medication with Bare Hands: Dropping a pill into your palm before giving it to the \nclient. \n○​ Result: Compromises asepsis. Always use the cap of the bottle or a medication cup to \ntransfer the pill. \n4.​ Neglecting the \"30-Second Pressure\": Failing to apply pressure to the inner corner of the eye \n(nasolacrimal duct) after eye drops. \n○​ Result: The medication drains into the tear duct and enters the bloodstream, potentially \ncausing systemic side effects (e.g., heart rate changes from certain glaucoma drops). \n5.​ Wrong Ear Positioning: Pulling the adult ear \"Down and Back\" (the child technique). \n○​ Result: The ear canal remains curved, preventing the drops from reaching the eardrum \neffectively. \n \nCaregiving Tips \n●​ The \"Water First\" Rule: Always offer a sip of water before the oral medication. A dry mouth \nmakes swallowing pills much more difficult and increases the risk of choking. \n●​ The \"Mirror\" Technique: For eye and ear drops, position the client in front of a mirror. This allows \nthem to see what they are doing, increasing their confidence and accuracy in self-administration.",
+    "●​ Liquid Measurement: When pouring liquid medication, hold the cup at eye level on a flat surface. \nRead the measurement at the bottom of the meniscus (the curve of the liquid). \n●​ Dealing with Refusal: If a client refuses, do not argue. Ask why (e.g., \"Does it make you feel \nsick?\"). Document the refusal and the stated reason immediately, and notify your supervisor. \n●​ Sublingual Patience: Ensure the client knows NOT to drink water until a sublingual tablet has \ncompletely dissolved. Drinking washes the medication into the stomach, where it may be destroyed \nby stomach acid before it can work. \n \nDocumentation \"Red Flags\" \nImmediately report and document if: \n●​ The \"10 R of Medication\" is breached: If you realize a dose was missed or given at the wrong \ntime. \n●​ Swallowing Difficulty: If the client \"pockets\" medication in their cheek or coughs excessively after \ntaking a pill. \n●​ Visual Changes: If the client reports blurred vision or pain after eye medication. \n●​ Skin Reactions: New rashes or itching (potential allergy)."
+  ]
+}

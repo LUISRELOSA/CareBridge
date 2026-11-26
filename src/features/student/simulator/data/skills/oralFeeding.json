@@ -1,0 +1,153 @@
+{
+  "id": "oralFeeding",
+  "stationId": 1,
+  "title": "Assisting a Client with Oral Feeding",
+  "source": "Oral Feeding.pdf",
+  "overview": "Objective/Explanation:\nTo provide nutritional support while ensuring safety from aspiration. For ambulatory clients, the goal is to\npromote social interaction and normalization by assisting them to a dining table, while for bed-bound clients, the\ngoal is to maintain physiological safety and intake through proper positioning.\nRole Classification: Independent (to Interdependent)\nFeeding is generally an Independent task for caregivers. However, if the client has a diagnosed swallowing\ndisorder (Dysphagia), it becomes Interdependent, requiring collaboration with a Speech-Language Pathologist or\nDietitian for specific consistency requirements.",
+  "sections": [
+    {
+      "title": "PRE-PROCEDURE",
+      "steps": [
+        {
+          "id": "oralFeeding-1-1",
+          "number": "1",
+          "text": "Verify Care Plan: Review the plan for the prescribed diet (e.g., Soft, Liquid, Low Sodium), any fluid\nrestrictions, ambulation status, and specific feeding precautions (e.g., Aspiration Precautions/Thickened\nLiquids).\nAccountability & Safety: Ensures the caregiver adheres to the physician's specific orders regarding\nnutritional intake and prevents complications like choking or allergic reactions.",
+          "label": "Verify Care Plan"
+        },
+        {
+          "id": "oralFeeding-1-2",
+          "number": "2",
+          "text": "Hand Hygiene: Wash hands thoroughly and don gloves if the client is on contact precautions.\nInfection Control: Reduces the transmission of microorganisms between the caregiver and the client,\nspecifically preventing the transfer of pathogens to the client's food.",
+          "label": "Hand Hygiene"
+        },
+        {
+          "id": "oralFeeding-1-3",
+          "number": "3",
+          "text": "Prepare Materials: Check the tray against the dietary order. Depending on the facility, you might have to\ncook the food yourself. Follow facility policy. Gather the following:\n☐ Non-slip Food tray ​\n​\n​\n☐ Clothing protector (table clothe/towel)\n☐ Food hand shield ​\n​\n​\n☐ Cooked Food and Drinking Water\n☐ Table Mat​\n​\n​\n​\n☐ Apron\n☐ Hand Sanitizer/Wet wipes​\n​\n☐ Oral care supplies\n☐ Set of non breakable utensils (plate, spoon, fork, water cup, straw)\nPut on a food shield, assemble quantifiable food items in the tray and bring them to the clients room or use\na food cart. Follow facility policy.\nEfficiency & Hygiene: Having all items ready prevents leaving the client mid-procedure. The use of food\nshields and aprons complies with food safety protocols and facility policy.",
+          "label": "Prepare Materials"
+        },
+        {
+          "id": "oralFeeding-1-4",
+          "number": "4",
+          "text": "Introduce Self: “Good morning [Client Name], I am [Your Name], your caregiver for today.”\nRapport: Establishes a therapeutic relationship and psychological readiness for the meal.",
+          "label": "Introduce Self"
+        },
+        {
+          "id": "oralFeeding-1-5",
+          "number": "5",
+          "text": "Confirm Client: Verify identity using 2 identifiers. “Can please you state your name?.”\nPatient Safety: Prevents \"wrong patient\" errors, ensuring the correct diet is delivered to the correct\nindividual.",
+          "label": "Confirm Client"
+        },
+        {
+          "id": "oralFeeding-1-6",
+          "number": "6",
+          "text": "Explain the Procedure: State the procedure, the reason, and the plan. “Hi [State Client Name], I will be\nhelping you eat your meal. This is to provide for your nutritional needs. Your diet today is [Diet Type]\nbecause it is necessary for your [Condition].”\nCooperation: Reducing client anxiety promotes muscle relaxation, which makes the move safer and easier.",
+          "label": "Explain the Procedure"
+        },
+        {
+          "id": "oralFeeding-1-7",
+          "number": "7",
+          "text": "Consent: “I might be touching some parts of your body, like your arm or mouth area, during the procedure.\nIs that okay with you?”\nAutonomy: Respects the client’s right to participate in or refuse care, fulfilling legal and ethical\nrequirements for informed consent.",
+          "label": "Consent"
+        },
+        {
+          "id": "oralFeeding-1-8",
+          "number": "8",
+          "text": "Prepare Client & Environment: .Help the client wash their hands (hand sanitizer/wet wipes or to the\nsink with soap and water if ambulatory). Offer a bedpan/urinal before eating. Perform hand hygiene. Clear\nthe table or over-bed table and minimize distractions (turn off TV).\nHygiene & Focus: Elimination before meals increases comfort. Hand hygiene reduces ingestion of germs.\nEliminating distractions reduces the risk of choking.",
+          "label": "Prepare Client & Environment"
+        }
+      ]
+    },
+    {
+      "title": "PROCEDURE",
+      "steps": [
+        {
+          "id": "oralFeeding-2-1",
+          "number": "9",
+          "text": "*Positioning: Raise the head of the bed to high-Fowler’s (90 degrees) or assist the client to a chair (if\nambulatory). Support the head with a pillow if needed.\nAspiration Prevention: Upright positioning uses gravity to help food move into the esophagus rather than\nthe airway.",
+          "label": "*Positioning"
+        },
+        {
+          "id": "oralFeeding-2-2",
+          "number": "10",
+          "text": "Tray Setup: Place the tray on the  table or over-bed table where the client can see it. Describe the food.\n“Today we have mashed potatoes, grilled chicken, and apple juice.”\nSensory Stimulation: Sight and description of food trigger the cephalic phase of digestion (saliva\nproduction).",
+          "label": "Tray Setup"
+        },
+        {
+          "id": "oralFeeding-2-3",
+          "number": "11",
+          "text": "Temperature Check: Test the temperature of hot food by placing a small drop on your wrist. Never blow\non the client's food.\nSafety & Asepsis: Prevents burns to the client’s mouth. Blowing on food spreads respiratory droplets onto\nthe meal.",
+          "label": "Temperature Check"
+        },
+        {
+          "id": "oralFeeding-2-4",
+          "number": "12",
+          "text": "Feeding Technique: Assess the need for assistance. Promote autonomy if necessary. Instruct or offer\nsmall bites (1/2 to 1 teaspoon). Allow the client to choose what to eat next. “Would you like a sip of water or\na bite of the chicken?”\nDignity & Autonomy: Small bites prevent choking. Giving choices provides the client with a sense of\ncontrol over their life.",
+          "label": "Feeding Technique"
+        },
+        {
+          "id": "oralFeeding-2-5",
+          "number": "13",
+          "text": "Observe Swallowing: Watch for the Adam's apple to move up and down. Wait for the mouth to be empty\nbefore offering more. Check for \"pocketing\" of food in the cheeks.\nClinical Monitoring: Ensures the client has cleared the bolus safely before the next bite, preventing\naspiration.",
+          "label": "Observe Swallowing"
+        },
+        {
+          "id": "oralFeeding-2-6",
+          "number": "14",
+          "text": "Fluid Intake: Offer fluids between bites of solid food. Use a straw only if the client has good suction and no\naspiration risk.\nHydration: Fluids assist in bolus formation and swallowing.",
+          "label": "Fluid Intake"
+        },
+        {
+          "id": "oralFeeding-2-7",
+          "number": "15",
+          "text": "Oral Hygiene: Help the client wash their hands (hand sanitizer/wet wipes or to the sink with soap and water\nif ambulatory). Assist the client in brushing their teeth or wiping their mouth after the meal.\nHygiene: Removes food particles that could cause tooth decay or be aspirated later.",
+          "label": "Oral Hygiene"
+        }
+      ]
+    },
+    {
+      "title": "POST-PROCEDURE",
+      "steps": [
+        {
+          "id": "oralFeeding-3-1",
+          "number": "16",
+          "text": "Comfort & Feedback: “How was the meal? You have to stay upright for at least 30 minutes?” Adjust the\nhead of the bed to the client’s preferred/prescribed elevation.\nEvaluation: Ensures the procedure achieved the goal of comfort and identifies any immediate needs.\nPrevents gastroesophageal reflux and \"silent aspiration\" of stomach contents.",
+          "label": "Comfort & Feedback"
+        },
+        {
+          "id": "oralFeeding-3-2",
+          "number": "17",
+          "text": "Safety Check: Assist the client back to a position of comfort.\nInjury Prevention: Standard safety protocol to prevent falls and allow the client to request assistance.",
+          "label": "Safety Check"
+        },
+        {
+          "id": "oralFeeding-3-3",
+          "number": "19",
+          "text": "Environmental Maintenance: Remove the tray. Clean the over-bed table. Dispose of soiled\nnapkins/gloves.\nSanitation: Maintains a clean, pest-free, and healthy environment.",
+          "label": "Environmental Maintenance"
+        },
+        {
+          "id": "oralFeeding-3-4",
+          "number": "20",
+          "text": "Final Hygiene: Wash hands thoroughly.\nStandard Precautions: Adheres to WHO Moments of Hand Hygiene after patient contact.",
+          "label": "Final Hygiene"
+        },
+        {
+          "id": "oralFeeding-3-5",
+          "number": "21",
+          "text": "Documentation: Record the percentage of meal consumed (e.g., 75% or consumed half cup of rice), total\nfluid intake (in mL), any coughing/choking episodes, and the client's tolerance.\nLegal & Clinical Record: Provides a permanent record of nutritional status. \"If it wasn't documented, it\nwasn't done.\"",
+          "label": "Documentation"
+        }
+      ]
+    }
+  ],
+  "supplementary": "SUPPLEMENTARY GUIDE: Feeding Tips & Common Errors\nCommon Errors (What to Avoid)\n1.​ The \"Leaving to Prepare\" Error: Failing to properly verify the client's identity before leaving to\nprepare the tray.\n○​ Correction: Always perform the 2-identifier check before you go to the kitchen to ensure\nyou prepare the correct prescribed diet for the specific client.\n2.​ Improper Use of PPE/Shields: Forgetting to put on the food hand shield or apron during\npreparation.\n○​ Result: Contaminates the food items and violates facility hygiene policy for food handlers.\n3.​ Blowing on Food: Attempting to cool hot food by blowing on it.\n○​ Result: This is a major infection control breach as it spreads respiratory droplets directly\nonto the client's nutrition. Use the wrist-drop test method only.\n4.​ The \"Silent\" Feeding: Feeding the client in total silence or while distracted.\n○​ Result: Reduces sensory stimulation and ignores the \"Dignity & Autonomy\" requirement.\nYou must describe the food to stimulate the cephalic phase of digestion.\n5.​ Premature Reclining: Lowering the head of the bed immediately after the last bite.\n○​ Result: High risk for gastroesophageal reflux and \"silent aspiration.\" The 30-minute upright\nrule is a non-negotiable safety standard.\n6.​ Neglecting Ambulation Safety: Helping an ambulatory client to the table without checking for\nnon-skid footwear or offering a restroom break first.\n○​ Result: Increases fall risk and physical discomfort during the meal.\nCaregiving Tips\n●​ The \"Clock Method\": For visually impaired clients, describe the location of food on the plate using\nclock face positions (e.g., \"The chicken is at 6 o'clock, the rice is at 10 o'clock\").\n●​ Consistency Check: Always verify the food  items. If the care plan says \"Thickened Liquids,\"\nensure the water cup contains the correct nectar or honey-like consistency before bringing the tray\nto the room.\n●​ The \"Social Normalization\" Tip: For ambulatory clients, ensure the dining chair is positioned so\nthey are at eye level with others. This promotes the \"social interaction\" goal stated in your\nobjective.\n●​ Hand Hygiene Integration: Remember that hand hygiene is required twice—once before you\nprepare the tray (Standard Prep) and again after you assist the client with their own hand hygiene\nor elimination (Patient Contact).\n●​ Assessing \"Pocketing\": If a client has had a stroke, they may store food in the \"weak\" side of\ntheir cheek. Periodically ask the client to open their mouth or use a penlight to ensure the mouth is\nclear before the next bite.\n●​ Environmental Control: Turning off the TV isn't just about focus; it's about safety. A sudden loud\nnoise on TV can cause a \"startle reflex,\" leading to accidental inhalation (aspiration) of food.\nSafety Check: Aspiration Indicators\nDuring the procedure, stop feeding immediately and notify the supervisor if you observe:\n●​ Frequent coughing or clearing of the throat.\n●​ A \"wet\" or gurgling sounding voice after swallowing.\n●​ Watering eyes or red face during eating.\n●​ Multiple swallows required for one small bite.\nReferences\n●​ Kozier & Erb’s. (2021). Fundamentals of Nursing. Pearson.\nPERFORMANCE CRITERIA CHECKLIST\nAssisting a Client with Oral Feeding\nInstructions: Check (✔) \"YES\" or \"NO\" to indicate if the trainee demonstrated the\nfollowing criteria during the role-play.\nCritical steps marked with (*) are mandatory safety/clinical requirements; failure in any of these steps results in an automatic \"Not\nSatisfactory\" mark for the task.\nCRITERIA\nDid you…\nYES\nNO\n1. Verified Care Plan for diet type, fluid restrictions, and ambulation status.\n2. Performed hand hygiene before handling food/materials\n3. Prepared complete materials: Tray, clothing protector, food hand shield, table mat,\napron, sanitizer, and non-breakable utensils.*\n4. Put on Food Hand Shield and apron before assembling quantifiable food items.\n5. .Introduced self and established professional role.\n6. Confirmed identity (2 identifiers) and explained the procedure*\n7. Obtained consent from the client\n8. Explained the nutritional content and diet requirement to the client clearly.\n9. Helped client wash hands and offered bedpan/urinal before the meal.\n10. Prepared environment: Cleared table, minimized distractions (TV off).\n11. Positioned client in high-Fowler’s (90°) or assisted ambulatory client to a sturdy chair.*\n12. Described the food tray to stimulate the cephalic phase of digestion.\n13. Tested food temperature on the wrist; did not blow on food.*\n14. Assessed need for assistance and promoted autonomy/independence.\n15. Offered small bites (1/2–1 tsp) and allowed client to choose food sequence.*\n16. Monitored swallowing (Adam’s apple movement) and checked for pocketing.*\n17. Offered fluids between bites; used straw only if safe for client.\n18. Provided hand hygiene and oral care immediately after the meal.\n19. Ensured client remained upright for at least 30 minutes post-feeding.*\n20. Assessed client comfort and provided feedback/evaluation of the meal.\n21. Removed tray and performed environmental maintenance (cleaning/disinfection).\n22. Performed final hand hygiene after all tasks were completed.\n23. Documented % of meal, fluid mL, coughing episodes, and tolerance accurately.*\n_______________________________\nTrainee’s Signature\n____________________________\nTrainer’s Signature",
+  "sourcePages": [
+    "TASK SHEET: Assisting a Client with Oral Feeding \nObjective/Explanation: \nTo provide nutritional support while ensuring safety from aspiration. For ambulatory clients, the goal is to \npromote social interaction and normalization by assisting them to a dining table, while for bed-bound clients, the \ngoal is to maintain physiological safety and intake through proper positioning. \nRole Classification: Independent (to Interdependent)  \nFeeding is generally an Independent task for caregivers. However, if the client has a diagnosed swallowing \ndisorder (Dysphagia), it becomes Interdependent, requiring collaboration with a Speech-Language Pathologist or \nDietitian for specific consistency requirements. \nPRE-PROCEDURE \n1 \nVerify Care Plan: Review the plan for the prescribed diet (e.g., Soft, Liquid, Low Sodium), any fluid \nrestrictions, ambulation status, and specific feeding precautions (e.g., Aspiration Precautions/Thickened \nLiquids). \nAccountability & Safety: Ensures the caregiver adheres to the physician's specific orders regarding \nnutritional intake and prevents complications like choking or allergic reactions. \n2 \nHand Hygiene: Wash hands thoroughly and don gloves if the client is on contact precautions. \nInfection Control: Reduces the transmission of microorganisms between the caregiver and the client, \nspecifically preventing the transfer of pathogens to the client's food. \n3 \nPrepare Materials: Check the tray against the dietary order. Depending on the facility, you might have to \ncook the food yourself. Follow facility policy. Gather the following: \n☐ Non-slip Food tray ​\n​\n​\n☐ Clothing protector (table clothe/towel) \n☐ Food hand shield ​\n​\n​\n☐ Cooked Food and Drinking Water \n☐ Table Mat​\n​\n​\n​\n☐ Apron \n☐ Hand Sanitizer/Wet wipes​\n​\n☐ Oral care supplies \n☐ Set of non breakable utensils (plate, spoon, fork, water cup, straw) \nPut on a food shield, assemble quantifiable food items in the tray and bring them to the clients room or use \na food cart. Follow facility policy. \nEfficiency & Hygiene: Having all items ready prevents leaving the client mid-procedure. The use of food \nshields and aprons complies with food safety protocols and facility policy. \n4 \nIntroduce Self: “Good morning [Client Name], I am [Your Name], your caregiver for today.” \nRapport: Establishes a therapeutic relationship and psychological readiness for the meal. \n5 \nConfirm Client: Verify identity using 2 identifiers. “Can please you state your name?.” \nPatient Safety: Prevents \"wrong patient\" errors, ensuring the correct diet is delivered to the correct \nindividual. \n6 \nExplain the Procedure: State the procedure, the reason, and the plan. “Hi [State Client Name], I will be \nhelping you eat your meal. This is to provide for your nutritional needs. Your diet today is [Diet Type] \nbecause it is necessary for your [Condition].” \nCooperation: Reducing client anxiety promotes muscle relaxation, which makes the move safer and easier. \n7 \nConsent: “I might be touching some parts of your body, like your arm or mouth area, during the procedure. \nIs that okay with you?”",
+    "TASK SHEET: Assisting a Client with Oral Feeding \nAutonomy: Respects the client’s right to participate in or refuse care, fulfilling legal and ethical \nrequirements for informed consent. \n8 \nPrepare Client & Environment: .Help the client wash their hands (hand sanitizer/wet wipes or to the \nsink with soap and water if ambulatory). Offer a bedpan/urinal before eating. Perform hand hygiene. Clear \nthe table or over-bed table and minimize distractions (turn off TV). \nHygiene & Focus: Elimination before meals increases comfort. Hand hygiene reduces ingestion of germs. \nEliminating distractions reduces the risk of choking. \nPROCEDURE \n9 \n*Positioning: Raise the head of the bed to high-Fowler’s (90 degrees) or assist the client to a chair (if \nambulatory). Support the head with a pillow if needed. \nAspiration Prevention: Upright positioning uses gravity to help food move into the esophagus rather than \nthe airway. \n10 \nTray Setup: Place the tray on the  table or over-bed table where the client can see it. Describe the food. \n“Today we have mashed potatoes, grilled chicken, and apple juice.” \nSensory Stimulation: Sight and description of food trigger the cephalic phase of digestion (saliva \nproduction). \n11 \nTemperature Check: Test the temperature of hot food by placing a small drop on your wrist. Never blow \non the client's food. \nSafety & Asepsis: Prevents burns to the client’s mouth. Blowing on food spreads respiratory droplets onto \nthe meal. \n12 \nFeeding Technique: Assess the need for assistance. Promote autonomy if necessary. Instruct or offer \nsmall bites (1/2 to 1 teaspoon). Allow the client to choose what to eat next. “Would you like a sip of water or \na bite of the chicken?” \nDignity & Autonomy: Small bites prevent choking. Giving choices provides the client with a sense of \ncontrol over their life. \n13 \nObserve Swallowing: Watch for the Adam's apple to move up and down. Wait for the mouth to be empty \nbefore offering more. Check for \"pocketing\" of food in the cheeks. \nClinical Monitoring: Ensures the client has cleared the bolus safely before the next bite, preventing \naspiration. \n14 \nFluid Intake: Offer fluids between bites of solid food. Use a straw only if the client has good suction and no \naspiration risk. \nHydration: Fluids assist in bolus formation and swallowing. \n15 \nOral Hygiene: Help the client wash their hands (hand sanitizer/wet wipes or to the sink with soap and water \nif ambulatory). Assist the client in brushing their teeth or wiping their mouth after the meal. \nHygiene: Removes food particles that could cause tooth decay or be aspirated later. \nPOST-PROCEDURE \n16 \nComfort & Feedback: “How was the meal? You have to stay upright for at least 30 minutes?” Adjust the \nhead of the bed to the client’s preferred/prescribed elevation.",
+    "TASK SHEET: Assisting a Client with Oral Feeding \nEvaluation: Ensures the procedure achieved the goal of comfort and identifies any immediate needs. \nPrevents gastroesophageal reflux and \"silent aspiration\" of stomach contents. \n17 \nSafety Check: Assist the client back to a position of comfort. \nInjury Prevention: Standard safety protocol to prevent falls and allow the client to request assistance. \n19 \nEnvironmental Maintenance: Remove the tray. Clean the over-bed table. Dispose of soiled \nnapkins/gloves. \nSanitation: Maintains a clean, pest-free, and healthy environment. \n20 \nFinal Hygiene: Wash hands thoroughly. \nStandard Precautions: Adheres to WHO Moments of Hand Hygiene after patient contact. \n21 \nDocumentation: Record the percentage of meal consumed (e.g., 75% or consumed half cup of rice), total \nfluid intake (in mL), any coughing/choking episodes, and the client's tolerance. \nLegal & Clinical Record: Provides a permanent record of nutritional status. \"If it wasn't documented, it \nwasn't done.\" \n \nSUPPLEMENTARY GUIDE: Feeding Tips & Common Errors \nCommon Errors (What to Avoid) \n1.​ The \"Leaving to Prepare\" Error: Failing to properly verify the client's identity before leaving to \nprepare the tray. \n○​ Correction: Always perform the 2-identifier check before you go to the kitchen to ensure \nyou prepare the correct prescribed diet for the specific client. \n2.​ Improper Use of PPE/Shields: Forgetting to put on the food hand shield or apron during \npreparation. \n○​ Result: Contaminates the food items and violates facility hygiene policy for food handlers. \n3.​ Blowing on Food: Attempting to cool hot food by blowing on it. \n○​ Result: This is a major infection control breach as it spreads respiratory droplets directly \nonto the client's nutrition. Use the wrist-drop test method only. \n4.​ The \"Silent\" Feeding: Feeding the client in total silence or while distracted. \n○​ Result: Reduces sensory stimulation and ignores the \"Dignity & Autonomy\" requirement. \nYou must describe the food to stimulate the cephalic phase of digestion. \n5.​ Premature Reclining: Lowering the head of the bed immediately after the last bite. \n○​ Result: High risk for gastroesophageal reflux and \"silent aspiration.\" The 30-minute upright \nrule is a non-negotiable safety standard. \n6.​ Neglecting Ambulation Safety: Helping an ambulatory client to the table without checking for \nnon-skid footwear or offering a restroom break first. \n○​ Result: Increases fall risk and physical discomfort during the meal. \n \nCaregiving Tips \n●​ The \"Clock Method\": For visually impaired clients, describe the location of food on the plate using \nclock face positions (e.g., \"The chicken is at 6 o'clock, the rice is at 10 o'clock\").",
+    "●​ Consistency Check: Always verify the food  items. If the care plan says \"Thickened Liquids,\" \nensure the water cup contains the correct nectar or honey-like consistency before bringing the tray \nto the room. \n●​ The \"Social Normalization\" Tip: For ambulatory clients, ensure the dining chair is positioned so \nthey are at eye level with others. This promotes the \"social interaction\" goal stated in your \nobjective. \n●​ Hand Hygiene Integration: Remember that hand hygiene is required twice—once before you \nprepare the tray (Standard Prep) and again after you assist the client with their own hand hygiene \nor elimination (Patient Contact). \n●​ Assessing \"Pocketing\": If a client has had a stroke, they may store food in the \"weak\" side of \ntheir cheek. Periodically ask the client to open their mouth or use a penlight to ensure the mouth is \nclear before the next bite. \n●​ Environmental Control: Turning off the TV isn't just about focus; it's about safety. A sudden loud \nnoise on TV can cause a \"startle reflex,\" leading to accidental inhalation (aspiration) of food. \n \nSafety Check: Aspiration Indicators \nDuring the procedure, stop feeding immediately and notify the supervisor if you observe: \n●​ Frequent coughing or clearing of the throat. \n●​ A \"wet\" or gurgling sounding voice after swallowing. \n●​ Watering eyes or red face during eating. \n●​ Multiple swallows required for one small bite. \nReferences \n●​ Kozier & Erb’s. (2021). Fundamentals of Nursing. Pearson.",
+    "PERFORMANCE CRITERIA CHECKLIST  \nAssisting a Client with Oral Feeding \n \nInstructions: Check (✔) \"YES\" or \"NO\" to indicate if the trainee demonstrated the \nfollowing criteria during the role-play. \n \nCritical steps marked with (*) are mandatory safety/clinical requirements; failure in any of these steps results in an automatic \"Not \nSatisfactory\" mark for the task. \nCRITERIA \nDid you… \nYES \nNO \n1. Verified Care Plan for diet type, fluid restrictions, and ambulation status. \n \n \n2. Performed hand hygiene before handling food/materials \n \n \n3. Prepared complete materials: Tray, clothing protector, food hand shield, table mat, \napron, sanitizer, and non-breakable utensils.* \n \n \n4. Put on Food Hand Shield and apron before assembling quantifiable food items. \n \n \n5. .Introduced self and established professional role. \n \n \n6. Confirmed identity (2 identifiers) and explained the procedure* \n \n \n7. Obtained consent from the client \n \n \n8. Explained the nutritional content and diet requirement to the client clearly. \n \n \n9. Helped client wash hands and offered bedpan/urinal before the meal. \n \n \n10. Prepared environment: Cleared table, minimized distractions (TV off). \n \n \n11. Positioned client in high-Fowler’s (90°) or assisted ambulatory client to a sturdy chair.*  \n \n12. Described the food tray to stimulate the cephalic phase of digestion. \n \n \n13. Tested food temperature on the wrist; did not blow on food.* \n \n \n14. Assessed need for assistance and promoted autonomy/independence. \n \n \n15. Offered small bites (1/2–1 tsp) and allowed client to choose food sequence.* \n \n \n16. Monitored swallowing (Adam’s apple movement) and checked for pocketing.* \n \n \n17. Offered fluids between bites; used straw only if safe for client. \n \n \n18. Provided hand hygiene and oral care immediately after the meal. \n \n \n19. Ensured client remained upright for at least 30 minutes post-feeding.*",
+    "20. Assessed client comfort and provided feedback/evaluation of the meal. \n \n \n21. Removed tray and performed environmental maintenance (cleaning/disinfection). \n \n \n22. Performed final hand hygiene after all tasks were completed. \n \n \n23. Documented % of meal, fluid mL, coughing episodes, and tolerance accurately.* \n \n \n \n \n \n \n_______________________________ \nTrainee’s Signature \n \n \n \n____________________________ \nTrainer’s Signature"
+  ]
+}

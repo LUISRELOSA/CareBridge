@@ -1,0 +1,151 @@
+{
+  "id": "clientCommode",
+  "stationId": 3,
+  "title": "Assisting a Client to the Commode",
+  "source": "Assisting a Client to the Commode.pdf",
+  "overview": "Objective/Explanation: To assist a client with limited mobility to use a bedside commode for elimination.\nThis promotes the client's independence, maintains normal elimination patterns, and reduces the risk of\nskin breakdown associated with incontinence.\nRole Classification: Independent\nAssisting the commode is an independent caregiving task. If the client is highly unstable, it\nbecomes Interdependent with a second caregiver.",
+  "sections": [
+    {
+      "title": "PRE-PROCEDURE",
+      "steps": [
+        {
+          "id": "clientCommode-1-1",
+          "number": "1",
+          "text": "Verify Care Plan: Review the Client Care Plan to confirm the client’s mobility status,\nweight-bearing ability, and any specific assistance required for transfers.\nRATIONALE: Accountability & Safety: Ensures the caregiver is prepared for the level of\nphysical exertion needed and identifies if additional staff or a mechanical lift is required.",
+          "label": "Verify Care Plan"
+        },
+        {
+          "id": "clientCommode-1-2",
+          "number": "2",
+          "text": "Hand Hygiene: Perform proper hand washing or use an alcohol-based hand rub.\nRATIONALE: Infection Control: Reduces the transmission of microorganisms between the caregiver\nand the client, specifically fecal-oral pathogens.",
+          "label": "Hand Hygiene"
+        },
+        {
+          "id": "clientCommode-1-3",
+          "number": "3",
+          "text": "Prepare Materials: Gather the following:\n☐ Bedside commode ☐ Drape or bath blanket\n☐ Toilet tissue ☐ Disposable gloves,\n☐ Gait/transfer ☐ Hand hygiene supplies (wipes or basin with water). RATIONALE: Efficiency:\nHaving all items ready prevents leaving the client unattended while seated on the commode, which is\na significant fall risk.",
+          "label": "Prepare Materials"
+        },
+        {
+          "id": "clientCommode-1-4",
+          "number": "4",
+          "text": "Introduce Self: “Hi [Client Name], I am [Your Name], your caregiver for today.”\nRATIONALE: Rapport: Establishes a therapeutic relationship and prepares the client for a private\nand potentially sensitive care task.",
+          "label": "Introduce Self"
+        },
+        {
+          "id": "clientCommode-1-5",
+          "number": "5",
+          "text": "Confirm Client: Confirm the client’s identity using two identifiers. “Can you please state your full\nname and birthdate for me?”\nRATIONALE: Patient Safety: Prevents \"wrong patient\" errors, ensuring the assistance is provided to\nthe correct individual.",
+          "label": "Confirm Client"
+        },
+        {
+          "id": "clientCommode-1-6",
+          "number": "6",
+          "text": "Explain the Procedure: State the procedure and the plan. “I will be helping you move from your bed\nto the bedside commode so you can use the toilet. We will take it slow and make sure you feel steady\nat all times.”\nRATIONALE: Cooperation: Reducing client anxiety promotes muscle relaxation, which makes\nthe transfer safer and more coordinated.",
+          "label": "Explain the Procedure"
+        },
+        {
+          "id": "clientCommode-1-7",
+          "number": "7",
+          "text": "Consent: “I will be using a safety belt around your waist to help you stand. Is that okay with you?”\nRATIONALE: Autonomy: Respects the client’s right to participate in or refuse care, fulfilling legal\nand ethical requirements for informed consent.",
+          "label": "Consent"
+        },
+        {
+          "id": "clientCommode-1-8",
+          "number": "8",
+          "text": "Area Preparation: Provide privacy (close curtains). *Position the commode close to the bed on\nthe client's strong side. Lock the bed wheels and the commode wheels (if applicable).\nRATIONALE: Safety & Privacy: Protects client dignity. Placing the commode on the strong side\nallows the client to use their powerful limbs to lead the transfer.",
+          "label": "Area Preparation"
+        }
+      ]
+    },
+    {
+      "title": "PROCEDURE",
+      "steps": [
+        {
+          "id": "clientCommode-2-1",
+          "number": "9",
+          "text": "Dangling & Footwear: Assist the client to a sitting position on the edge of the bed. Ensure they are\nwearing non-skid footwear. Ask if they feel dizzy. Help the client put on robe and non-skid foot wear.\nRATIONALE: Fall Prevention: Non-skid footwear provides traction. Dangling allows blood pressure\nto stabilize to prevent fainting (orthostatic hypotension).",
+          "label": "Dangling & Footwear"
+        },
+        {
+          "id": "clientCommode-2-2",
+          "number": "10",
+          "text": "Apply Gait Belt: Secure the gait belt around the client's waist using the \"two-finger\" rule.\nRATIONALE: Security: Provides a firm grasp point for the caregiver to stabilize the client without\npulling on their limbs or clothing.",
+          "label": "Apply Gait Belt"
+        },
+        {
+          "id": "clientCommode-2-3",
+          "number": "11",
+          "text": "The Transfer: Facing the client, grasp the gait belt at the sides. On count of three, assist the client\nto stand. Have the client pivot (not step) toward the commode until the back of their legs touch the\nseat. RATIONALE: Ergonomics: Using a pivot movement reduces the risk of tripping and\nminimizes back strain for the caregiver.",
+          "label": "The Transfer"
+        },
+        {
+          "id": "clientCommode-2-4",
+          "number": "12",
+          "text": "Lowering: Lower the client onto the commode. Ensure they are centered and stable. Cover the client\nwith a drape or bath blanket. Provide toilet tissue and the call bell. “I will be just outside the curtain. Pull\nthe bell when you are finished.”\nClose the door upon leaving.\n(Stay with the client if necessary, be respectful and provide privacy as much as possible) RATIONALE:\nDignity: Providing the call bell and a bit of distance allows the client privacy during a private moment\nwhile remaining nearby for safety.",
+          "label": "Lowering"
+        },
+        {
+          "id": "clientCommode-2-5",
+          "number": "13",
+          "text": "Perineal Hygiene: Once finished, knock before entering. Put on gloves and assist the client with\nwiping if they are unable. Clean from front to back. Remove gloves and perform hand hygiene.\nRATIONALE: Infection Control: Wiping front to back (especially for females) prevents the spread of\nbacteria from the anal area to the urinary tract.",
+          "label": "Perineal Hygiene"
+        },
+        {
+          "id": "clientCommode-2-6",
+          "number": "14",
+          "text": "Assess Output: Check the urine/stool for color, amount and character.\nEvaluation: These are important observations and should be part of reporting. Follow facility policy.",
+          "label": "Assess Output"
+        },
+        {
+          "id": "clientCommode-2-7",
+          "number": "15",
+          "text": "Return to Bed: Reverse the transfer process to return the client to the bed. Remove the gait belt,\nrobe and assist the client with hand hygiene.\nRATIONALE: Safety & Hygiene: Ensures the client is secure and clean before the task is concluded.",
+          "label": "Return to Bed"
+        }
+      ]
+    },
+    {
+      "title": "POST-PROCEDURE",
+      "steps": [
+        {
+          "id": "clientCommode-3-1",
+          "number": "16",
+          "text": "Comfort and feedback: Adjust the bed height and head elevation to the client's preference. “Are you\nfeeling comfortable in your clean bed?”\nEvaluation: Confirms the client is satisfied and safe.",
+          "label": "Comfort and feedback"
+        },
+        {
+          "id": "clientCommode-3-2",
+          "number": "17",
+          "text": "Environmental Care: Put on clean gloves. Empty, clean, and disinfect the commode bucket. Store\nthe commode properly.\nRATIONALE: Sanitation: Prevents odors and the growth of microorganisms in the care environment.",
+          "label": "Environmental Care"
+        },
+        {
+          "id": "clientCommode-3-3",
+          "number": "18",
+          "text": "Safety Check: Ensure bed is at lowest height, wheels are locked, and call bell is in\nreach. RATIONALE: Injury Prevention: Standard safety wrap-up to prevent falls.",
+          "label": "Safety Check"
+        },
+        {
+          "id": "clientCommode-3-4",
+          "number": "19",
+          "text": "Final Hygiene: Remove gloves and wash hands thoroughly.\nRATIONALE: Standard Precautions: Adheres to infection control standards after handling body waste.",
+          "label": "Final Hygiene"
+        },
+        {
+          "id": "clientCommode-3-5",
+          "number": "20",
+          "text": "Documentation: Record the time, the amount and characteristics of urine/stool, the level of\nassistance, and the client's tolerance.\nRATIONALE: Legal Record: Provides data on the client’s elimination patterns and functional\nmobility progress.",
+          "label": "Documentation"
+        }
+      ]
+    }
+  ],
+  "supplementary": "SUPPLEMENTARY GUIDE: Commode Assistance Tips\nCommon Errors (What to Avoid)\n1. Placing the Commode on the Weak Side: Setting up the commode on the client's affected or\nweaker side.\n○ Result: The client cannot bear weight effectively during the pivot, leading to a collapse or\nthe caregiver taking on the client's full body weight.\n2. The \"Twisting\" Move: Allowing the client to take multiple small steps or twisting your own torso\nduring the transfer.\n○ Result: Increases the risk of the client tripping and causes significant lower back strain for\nthe caregiver. Always use a smooth pivot.\n3. Leaving the Client Without a Call Bell: Assuming the client will just shout when they are done. ○\nResult: If the client feels rushed or unsteady, they may try to stand up alone, leading to a fall.\n4. Inadequate Footwear: Allowing the client to transfer in just regular socks or bare feet. ○ Result:\nThe floor near a commode can sometimes be damp; non-skid footwear is the only way to\nensure traction during the stand and pivot.\n5. Neglecting Hand Hygiene for the Client: Forgetting to help the client wash their hands after\nusing the commode.\n○ Result: Compromises the client's hygiene and increases the risk of fecal-oral\ncontamination.\nCaregiving Tips\n● The \"Toe-to-Toe\" Stance: Position your feet so they \"block\" or stabilize the client's feet during the\nstand. This prevents their feet from sliding forward as they lift off the bed.\n● Lead with the Strong Leg: Always instruct the client, \"Step/Pivot with your good leg first.\" This\nensures their most reliable limb is the one bearing the weight during the turn.\n● The \"Feel the Seat\" Rule: Before the client sits, always ask, \"Can you feel the back of the\ncommode against your legs?\" This ensures they are centered and won't miss the seat. ● Privacy\nwith Proximity: While the client is on the commode, step just outside the curtain or door. This\nprovides the client with dignity while allowing you to hear if they stumble or call out. ● Odor Control:\nPlace a small amount of water or a specialized deodorizer in the bottom of the commode bucket\nbefore use to make cleaning easier and maintain a pleasant environment.\nDocumentation \"Red Flags\"\nWhen emptying the commode, look for and report:\n● Urine: Cloudiness, foul odor, or \"coca-cola\" color (potential dehydration or infection). ●\nStool: Black/tarry consistency (potential internal bleeding) or hard, marble-like pellets\n(constipation).\n● Pain: Any complaints of pain during urination or defecation.",
+  "sourcePages": [
+    "TASK SHEET: Assisting a Client to the Commode \nObjective/Explanation: To assist a client with limited mobility to use a bedside commode for elimination. \nThis promotes the client's independence, maintains normal elimination patterns, and reduces the risk of \nskin breakdown associated with incontinence.  \nRole Classification: Independent  \nAssisting the commode is an independent caregiving task. If the client is highly unstable, it \nbecomes Interdependent with a second caregiver. \nPRE-PROCEDURE \n1  \nVerify Care Plan: Review the Client Care Plan to confirm the client’s mobility status, \nweight-bearing ability, and any specific assistance required for transfers.  \nRATIONALE: Accountability & Safety: Ensures the caregiver is prepared for the level of \nphysical exertion needed and identifies if additional staff or a mechanical lift is required. \n2  \nHand Hygiene: Perform proper hand washing or use an alcohol-based hand rub.  \nRATIONALE: Infection Control: Reduces the transmission of microorganisms between the caregiver \nand the client, specifically fecal-oral pathogens. \n3  \nPrepare Materials: Gather the following:  \n☐ Bedside commode ☐ Drape or bath blanket  \n☐ Toilet tissue ☐ Disposable gloves,  \n☐ Gait/transfer ☐ Hand hygiene supplies (wipes or basin with water). RATIONALE: Efficiency: \nHaving all items ready prevents leaving the client unattended while seated on the commode, which is \na significant fall risk. \n4  \nIntroduce Self: “Hi [Client Name], I am [Your Name], your caregiver for today.”  \nRATIONALE: Rapport: Establishes a therapeutic relationship and prepares the client for a private \nand potentially sensitive care task. \n5  \nConfirm Client: Confirm the client’s identity using two identifiers. “Can you please state your full \nname and birthdate for me?”  \nRATIONALE: Patient Safety: Prevents \"wrong patient\" errors, ensuring the assistance is provided to \nthe correct individual. \n6  \nExplain the Procedure: State the procedure and the plan. “I will be helping you move from your bed \nto the bedside commode so you can use the toilet. We will take it slow and make sure you feel steady \nat all times.”  \nRATIONALE: Cooperation: Reducing client anxiety promotes muscle relaxation, which makes \nthe transfer safer and more coordinated. \n7  \nConsent: “I will be using a safety belt around your waist to help you stand. Is that okay with you?” \nRATIONALE: Autonomy: Respects the client’s right to participate in or refuse care, fulfilling legal \nand ethical requirements for informed consent.",
+    "8  \nArea Preparation: Provide privacy (close curtains). *Position the commode close to the bed on \nthe client's strong side. Lock the bed wheels and the commode wheels (if applicable). \n \n \nTASK SHEET: Assisting a Client to the Commode \n \nRATIONALE: Safety & Privacy: Protects client dignity. Placing the commode on the strong side \nallows the client to use their powerful limbs to lead the transfer. \nPROCEDURE \n9  \nDangling & Footwear: Assist the client to a sitting position on the edge of the bed. Ensure they are \nwearing non-skid footwear. Ask if they feel dizzy. Help the client put on robe and non-skid foot wear. \nRATIONALE: Fall Prevention: Non-skid footwear provides traction. Dangling allows blood pressure \nto stabilize to prevent fainting (orthostatic hypotension). \n10  \nApply Gait Belt: Secure the gait belt around the client's waist using the \"two-finger\" rule. \nRATIONALE: Security: Provides a firm grasp point for the caregiver to stabilize the client without \npulling on their limbs or clothing. \n11  \nThe Transfer: Facing the client, grasp the gait belt at the sides. On count of three, assist the client \nto stand. Have the client pivot (not step) toward the commode until the back of their legs touch the \nseat. RATIONALE: Ergonomics: Using a pivot movement reduces the risk of tripping and \nminimizes back strain for the caregiver. \n12  \nLowering: Lower the client onto the commode. Ensure they are centered and stable. Cover the client \nwith a drape or bath blanket. Provide toilet tissue and the call bell. “I will be just outside the curtain. Pull \nthe bell when you are finished.”  \nClose the door upon leaving.  \n(Stay with the client if necessary, be respectful and provide privacy as much as possible) RATIONALE: \nDignity: Providing the call bell and a bit of distance allows the client privacy during a private moment \nwhile remaining nearby for safety. \n13  \nPerineal Hygiene: Once finished, knock before entering. Put on gloves and assist the client with \nwiping if they are unable. Clean from front to back. Remove gloves and perform hand hygiene. \nRATIONALE: Infection Control: Wiping front to back (especially for females) prevents the spread of \nbacteria from the anal area to the urinary tract. \n14  \nAssess Output: Check the urine/stool for color, amount and character.  \nEvaluation: These are important observations and should be part of reporting. Follow facility policy. \n15  \nReturn to Bed: Reverse the transfer process to return the client to the bed. Remove the gait belt, \nrobe and assist the client with hand hygiene.  \nRATIONALE: Safety & Hygiene: Ensures the client is secure and clean before the task is concluded. \nPOST-PROCEDURE",
+    "16  \nComfort and feedback: Adjust the bed height and head elevation to the client's preference. “Are you \nfeeling comfortable in your clean bed?”  \nEvaluation: Confirms the client is satisfied and safe. \n17  \nEnvironmental Care: Put on clean gloves. Empty, clean, and disinfect the commode bucket. Store \nthe commode properly.  \nRATIONALE: Sanitation: Prevents odors and the growth of microorganisms in the care environment. \n \n \nTASK SHEET: Assisting a Client to the Commode \n18  \nSafety Check: Ensure bed is at lowest height, wheels are locked, and call bell is in \nreach. RATIONALE: Injury Prevention: Standard safety wrap-up to prevent falls. \n19  \nFinal Hygiene: Remove gloves and wash hands thoroughly.  \nRATIONALE: Standard Precautions: Adheres to infection control standards after handling body waste. \n20  \nDocumentation: Record the time, the amount and characteristics of urine/stool, the level of \nassistance, and the client's tolerance.  \nRATIONALE: Legal Record: Provides data on the client’s elimination patterns and functional \nmobility progress. \n \n \nSUPPLEMENTARY GUIDE: Commode Assistance Tips  \nCommon Errors (What to Avoid)  \n1. Placing the Commode on the Weak Side: Setting up the commode on the client's affected or \nweaker side.  \n○ Result: The client cannot bear weight effectively during the pivot, leading to a collapse or \nthe caregiver taking on the client's full body weight.  \n2. The \"Twisting\" Move: Allowing the client to take multiple small steps or twisting your own torso \nduring the transfer.  \n○ Result: Increases the risk of the client tripping and causes significant lower back strain for \nthe caregiver. Always use a smooth pivot.  \n3. Leaving the Client Without a Call Bell: Assuming the client will just shout when they are done. ○ \nResult: If the client feels rushed or unsteady, they may try to stand up alone, leading to a fall.  \n4. Inadequate Footwear: Allowing the client to transfer in just regular socks or bare feet. ○ Result: \nThe floor near a commode can sometimes be damp; non-skid footwear is the only way to \nensure traction during the stand and pivot.  \n5. Neglecting Hand Hygiene for the Client: Forgetting to help the client wash their hands after \nusing the commode.  \n○ Result: Compromises the client's hygiene and increases the risk of fecal-oral \ncontamination.",
+    "Caregiving Tips  \n● The \"Toe-to-Toe\" Stance: Position your feet so they \"block\" or stabilize the client's feet during the \nstand. This prevents their feet from sliding forward as they lift off the bed.  \n● Lead with the Strong Leg: Always instruct the client, \"Step/Pivot with your good leg first.\" This \nensures their most reliable limb is the one bearing the weight during the turn.  \n● The \"Feel the Seat\" Rule: Before the client sits, always ask, \"Can you feel the back of the \ncommode against your legs?\" This ensures they are centered and won't miss the seat. ● Privacy \nwith Proximity: While the client is on the commode, step just outside the curtain or door. This \nprovides the client with dignity while allowing you to hear if they stumble or call out. ● Odor Control: \nPlace a small amount of water or a specialized deodorizer in the bottom of the commode bucket \nbefore use to make cleaning easier and maintain a pleasant environment. \nDocumentation \"Red Flags\"  \nWhen emptying the commode, look for and report:  \n● Urine: Cloudiness, foul odor, or \"coca-cola\" color (potential dehydration or infection). ● \nStool: Black/tarry consistency (potential internal bleeding) or hard, marble-like pellets \n(constipation).  \n● Pain: Any complaints of pain during urination or defecation."
+  ]
+}

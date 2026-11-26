@@ -1,0 +1,145 @@
+{
+  "id": "tubBathOrShower",
+  "stationId": 3,
+  "title": "Assisting a Client with a Tub Bath or Shower",
+  "source": "Assisting a Client with a Tub Bath or Shower.pdf",
+  "overview": "Objective/Explanation: To provide personal hygiene, promote skin integrity, and stimulate circulation. The goal\nis to provide a thorough cleaning while ensuring the client's safety from falls and burns, and maintaining their\npsychological comfort and dignity.\nRole Classification: Independent\nAssisting with a bath is an independent caregiving function. If the client has severe skin breakdown or complex\nmobility issues, it may become Interdependent with a nurse or physical therapist.",
+  "sections": [
+    {
+      "title": "PRE-PROCEDURE",
+      "steps": [
+        {
+          "id": "tubBathOrShower-1-1",
+          "number": "1",
+          "text": "Verify Care Plan: Review the Client Care Plan to confirm the type of bath, any mobility restrictions (e.g.,\nweight-bearing status), and the use of assistive devices (e.g., shower chair).\nRATIONALE: Accountability & Safety: Ensures the caregiver follows physician orders and prepares for\nthe physical assistance required to prevent falls.",
+          "label": "Verify Care Plan"
+        },
+        {
+          "id": "tubBathOrShower-1-2",
+          "number": "2",
+          "text": "Hand Hygiene: Perform proper hand washing or use an alcohol-based hand rub.\nRATIONALE: Infection Control: Reduces the transmission of microorganisms between the caregiver\nand the client, especially before touching clean linens or personal care items.",
+          "label": "Hand Hygiene"
+        },
+        {
+          "id": "tubBathOrShower-1-3",
+          "number": "3",
+          "text": "Prepare Materials: Gather the following:​\n☐ Bath towels (2–3)​\n​\n​\n☐ Soap\n☐ Washcloth​\n​\n​\n​\n☐ Bath Thermometer (for tub bath, if available)\n☐ Straight Chair​​\n​\n​\n☐ Bath or Shower Chair (optional)\n☐ Transfer Board (if necessary)​\n​\n☐ Fresh Garments\n☐ Bath robe and non skip footwear​\n☐ Grooming kit\n☐ Non Skid bath mat​\n​\n​\n☐ Floor Mat\n☐ Gloves​\n​\n​\n​\n☐ Shampoo\nSome facilities may have a common bath tub room. You may need to reserve prior to the procedure.\nFollow facility policy.\nPlace the bath items in the bathroom or shower room before bringing the client.\nRATIONALE: Efficiency: Having all items ready prevents leaving the client unattended in a wet,\nhazardous environment.",
+          "label": "Prepare Materials"
+        },
+        {
+          "id": "tubBathOrShower-1-4",
+          "number": "4",
+          "text": "Introduce Self: “Hi [Client Name], I am [Your Name], your caregiver for today.”\nRATIONALE: Rapport: Establishes a therapeutic relationship and prepares the client for a highly\npersonal care task.",
+          "label": "Introduce Self"
+        },
+        {
+          "id": "tubBathOrShower-1-5",
+          "number": "5",
+          "text": "Confirm Client: Confirm the client’s identity using two identifiers. “Can you please state your full name\nand birthdate for me?”\nRATIONALE: Patient Safety: Prevents \"wrong patient\" errors, ensuring the procedure is performed on\nthe correct individual.",
+          "label": "Confirm Client"
+        },
+        {
+          "id": "tubBathOrShower-1-6",
+          "number": "6",
+          "text": "Explain the Procedure: State the procedure and the plan. “It’s time for your shower today. I will help you\nget to the bathroom, ensure the water is the right temperature, and help you wash areas you can’t reach.”\nRATIONALE: Cooperation: Reducing client anxiety promotes relaxation and safety during the transfer to\nthe bathroom.",
+          "label": "Explain the Procedure"
+        },
+        {
+          "id": "tubBathOrShower-1-7",
+          "number": "7",
+          "text": "Consent: “I will need to assist you with washing and may need to see your skin to check for any redness.\nIs that okay with you?”\nRATIONALE: Autonomy: Respects the client’s right to participate or refuse, and prepares them for the\nphysical contact involved in bathing.",
+          "label": "Consent"
+        },
+        {
+          "id": "tubBathOrShower-1-8",
+          "number": "8",
+          "text": "Area Preparation: Ensure the bathroom is warm, close curtains/doors for privacy, and place a non-slip\nmat inside and outside the tub/shower ensuring the drain is not blocked. Position shower chair and\ntransfer board if necessary. Ensure the shower chair is stable. Clean the tub or shower. Follow facility\npolicy. For a common shower room, you may need to place an “Occupied” sign.\nRATIONALE: Safety & Privacy: Prevents falls on wet surfaces and protects the client’s dignity. Warmth\nprevents chilling and muscle cramping.",
+          "label": "Area Preparation"
+        }
+      ]
+    },
+    {
+      "title": "PROCEDURE",
+      "steps": [
+        {
+          "id": "tubBathOrShower-2-1",
+          "number": "9",
+          "text": "Transport & Undressing: Help the client sit on the side of the bed. Help them undress while keeping\nthem covered with a bath blanket or towel as much as possible and put on a bath robe and non-skid foot\nwear.  Help Assist the client to the bathroom using appropriate ambulation techniques. RATIONALE:\nDignity: Minimizing exposure preserves the client's self-esteem and maintains body warmth.",
+          "label": "Transport & Undressing"
+        },
+        {
+          "id": "tubBathOrShower-2-2",
+          "number": "10",
+          "text": "*Water Temperature Check: Turn on the water and test the temperature on your inner wrist. Ask the\nclient to test it with their hand. “How does the water feel? Is it too hot or too cold?”\nRATIONALE: Safety: Prevents accidental burns or thermal shock. The client’s perception is the final\ncheck for comfort.",
+          "label": "*Water Temperature Check"
+        },
+        {
+          "id": "tubBathOrShower-2-3",
+          "number": "11",
+          "text": "The Bath/Shower: Assist the client into the tub/shower chair. Encourage the client to wash as much of\nthemselves as possible. Assist with the back, feet, and any difficult-to-reach areas.\nRATIONALE: Independence & Hygiene: Promoting autonomy maintains the client's functional abilities;\nassisting with hard-to-reach areas ensures thorough cleaning.",
+          "label": "The Bath/Shower"
+        },
+        {
+          "id": "tubBathOrShower-2-4",
+          "number": "12",
+          "text": "Washing Sequence: Instruct the client to wash from cleanest to dirtiest areas (Face → Arms/Trunk →\nLegs → Perineal area). Rinse thoroughly.\nRATIONALE: Asepsis: Prevents the spread of bacteria from contaminated areas to cleaner ones.",
+          "label": "Washing Sequence"
+        },
+        {
+          "id": "tubBathOrShower-2-5",
+          "number": "13",
+          "text": "Hair Care: Shampoo and rinse the hair while protecting the client's eyes with a washcloth.\nRATIONALE: Comfort: Prevents soap irritation to the eyes and ensures total hygiene.",
+          "label": "Hair Care"
+        },
+        {
+          "id": "tubBathOrShower-2-6",
+          "number": "14",
+          "text": "Drying & Skin Inspection: Help the client out of the tub/shower. Pat the skin dry thoroughly, especially in\nskin folds. Perform a quick skin assessment for redness or breakdown.\nRATIONALE: Skin Integrity: Patting prevents skin tears; moisture in folds can lead to fungal infections.\nAssessment allows for early detection of pressure sores.",
+          "label": "Drying & Skin Inspection"
+        }
+      ]
+    },
+    {
+      "title": "POST-PROCEDURE",
+      "steps": [
+        {
+          "id": "tubBathOrShower-3-1",
+          "number": "15",
+          "text": "Dressing & Comfort: Assist the client in applying lotion (if preferred) and dressing in clean clothes.\nReturn them to their bed or chair.\nRATIONALE: Health Promotion: Lotion prevents dry skin; clean clothes promote comfort and hygiene.",
+          "label": "Dressing & Comfort"
+        },
+        {
+          "id": "tubBathOrShower-3-2",
+          "number": "16",
+          "text": "Safety Check: Ensure the client is secure, the bed is low, and the call bell is in reach. Dispose of soiled\ntowels in the laundry hamper.\nRATIONALE: Injury Prevention: Standard wrap-up to prevent falls and maintain a tidy environment.",
+          "label": "Safety Check"
+        },
+        {
+          "id": "tubBathOrShower-3-3",
+          "number": "17",
+          "text": "Environmental Maintenance: Clean the tub/shower area according to facility policy to remove soap\nscum and water. Put the unoccupied sign if necessary. Return supplies to their proper place.\nRATIONALE: Sanitation: Prevents the growth of microorganisms and ensures the bathroom is safe for\nthe next user.",
+          "label": "Environmental Maintenance"
+        },
+        {
+          "id": "tubBathOrShower-3-4",
+          "number": "18",
+          "text": "Final Hygiene: Remove gloves (if used) and wash hands thoroughly.\nRATIONALE: Standard Precautions: Final step in breaking the chain of infection.",
+          "label": "Final Hygiene"
+        },
+        {
+          "id": "tubBathOrShower-3-5",
+          "number": "19",
+          "text": "Documentation: Record the type of bath, the client's tolerance, any skin abnormalities (redness/rashes),\nand the level of assistance provided.\nRATIONALE: Legal Record: Documents compliance with hygiene care and identifies skin health trends.",
+          "label": "Documentation"
+        }
+      ]
+    }
+  ],
+  "supplementary": "SUPPLEMENTARY GUIDE: Bathing & Showering Tips\nCommon Errors (What to Avoid)\n1.​ The \"Leaving Unattended\" Error: Leaving the client alone in the shower or tub to grab a\nforgotten towel or soap.\n○​ Result: This is a major safety violation. Falls or drowning can occur in seconds. Never\nleave a client unattended in the bathroom.\n2.​ Relying Only on the Scanner for Water Temp: Using a thermometer but failing to test the water\nyourself or asking the client.\n○​ Result: Equipment can fail. The inner wrist test is the clinical backup to prevent scalding or\nthermal shock.\n3.​ Rubbing the Skin Dry: Using vigorous rubbing motions with a towel to dry the client.\n○​ Result: Elderly skin is \"parchment-like\" and thin. Rubbing can cause skin tears. Always\npat dry.\n4.​ Neglecting Skin Folds: Failing to dry thoroughly under the breasts, in the groin, or between the\ntoes.\n○​ Result: Moisture trapped in these areas leads to maceration and fungal infections\n(Candidiasis).\n5.​ The \"Total Care\" Trap: Washing the client completely without letting them try to do it themselves.\n○​ Result: Decreases the client's self-worth and leads to muscle atrophy. If they can wash\ntheir own face, let them.\n6.​ Chilling the Client: Keeping the bathroom door open or failing to have towels ready immediately.\n○​ Result: Evaporative cooling happens quickly. A chilled client may experience muscle\nspasms or a drop in body temperature.\nCaregiving Tips\n●​ The \"Towel Cape\": As soon as the client stands to leave the shower, immediately wrap a large\ntowel around their shoulders like a cape. This prevents chilling and provides a sense of security.\n●​ Non-Skid Footwear: Even in the shower, if the client has specialized non-slip shower shoes,\nensure they wear them. For the walk to and from the bathroom, non-skid slippers are mandatory.\n●​ Soap Management: Apply soap to the washcloth rather than the skin. This prevents the floor from\nbecoming excessively slippery and makes rinsing much easier.\n●​ The \"Dignity Drape\": While the client is sitting on the shower chair, keep a small towel over their\nlap/genital area while you wash their back or hair. Only uncover the area being washed.\n●​ Check for \"Red Flags\": While bathing, look for the \"3 Bs\": Blisters, Bruises, and Breakdown\n(redness that doesn't go away). Report these immediately during documentation.\nEmergency Protocol: The Bathroom Slip\nIf a client begins to fall in the shower:\n1.​ Do Not Grab Arms: Do not try to jerk them up by the arms; you may dislocate a shoulder.\n2.​ Control the Descent: If you can't regain balance, slide them down your leg to the floor (as in the\nControlled Fall technique).\n3.​ Protect the Head: Prioritize keeping their head from hitting the tub edge or tiles.\n4.​ Turn Off Water: If they are on the floor, ensure the water is turned off to prevent drowning or\nfurther temperature issues.",
+  "sourcePages": [
+    "TASK SHEET: Assisting a Client with a Tub Bath or Shower \nObjective/Explanation: To provide personal hygiene, promote skin integrity, and stimulate circulation. The goal \nis to provide a thorough cleaning while ensuring the client's safety from falls and burns, and maintaining their \npsychological comfort and dignity. \nRole Classification: Independent \nAssisting with a bath is an independent caregiving function. If the client has severe skin breakdown or complex \nmobility issues, it may become Interdependent with a nurse or physical therapist. \nPRE-PROCEDURE \n1 \nVerify Care Plan: Review the Client Care Plan to confirm the type of bath, any mobility restrictions (e.g., \nweight-bearing status), and the use of assistive devices (e.g., shower chair). \nRATIONALE: Accountability & Safety: Ensures the caregiver follows physician orders and prepares for \nthe physical assistance required to prevent falls. \n2 \nHand Hygiene: Perform proper hand washing or use an alcohol-based hand rub. \nRATIONALE: Infection Control: Reduces the transmission of microorganisms between the caregiver \nand the client, especially before touching clean linens or personal care items. \n3 \nPrepare Materials: Gather the following:​\n☐ Bath towels (2–3)​\n​\n​\n☐ Soap \n☐ Washcloth​\n​\n​\n​\n☐ Bath Thermometer (for tub bath, if available) \n☐ Straight Chair​​\n​\n​\n☐ Bath or Shower Chair (optional) \n☐ Transfer Board (if necessary)​\n​\n☐ Fresh Garments \n☐ Bath robe and non skip footwear​\n☐ Grooming kit \n☐ Non Skid bath mat​\n​\n​\n☐ Floor Mat \n☐ Gloves​\n​\n​\n​\n☐ Shampoo \nSome facilities may have a common bath tub room. You may need to reserve prior to the procedure. \nFollow facility policy. \nPlace the bath items in the bathroom or shower room before bringing the client. \nRATIONALE: Efficiency: Having all items ready prevents leaving the client unattended in a wet, \nhazardous environment. \n4 \nIntroduce Self: “Hi [Client Name], I am [Your Name], your caregiver for today.” \nRATIONALE: Rapport: Establishes a therapeutic relationship and prepares the client for a highly \npersonal care task. \n5 \nConfirm Client: Confirm the client’s identity using two identifiers. “Can you please state your full name \nand birthdate for me?” \nRATIONALE: Patient Safety: Prevents \"wrong patient\" errors, ensuring the procedure is performed on \nthe correct individual. \n6 \nExplain the Procedure: State the procedure and the plan. “It’s time for your shower today. I will help you \nget to the bathroom, ensure the water is the right temperature, and help you wash areas you can’t reach.” \nRATIONALE: Cooperation: Reducing client anxiety promotes relaxation and safety during the transfer to \nthe bathroom.",
+    "TASK SHEET: Assisting a Client with a Tub Bath or Shower \n7 \nConsent: “I will need to assist you with washing and may need to see your skin to check for any redness. \nIs that okay with you?” \nRATIONALE: Autonomy: Respects the client’s right to participate or refuse, and prepares them for the \nphysical contact involved in bathing. \n8 \nArea Preparation: Ensure the bathroom is warm, close curtains/doors for privacy, and place a non-slip \nmat inside and outside the tub/shower ensuring the drain is not blocked. Position shower chair and \ntransfer board if necessary. Ensure the shower chair is stable. Clean the tub or shower. Follow facility \npolicy. For a common shower room, you may need to place an “Occupied” sign. \nRATIONALE: Safety & Privacy: Prevents falls on wet surfaces and protects the client’s dignity. Warmth \nprevents chilling and muscle cramping. \nPROCEDURE \n9 \nTransport & Undressing: Help the client sit on the side of the bed. Help them undress while keeping \nthem covered with a bath blanket or towel as much as possible and put on a bath robe and non-skid foot \nwear.  Help Assist the client to the bathroom using appropriate ambulation techniques. RATIONALE: \nDignity: Minimizing exposure preserves the client's self-esteem and maintains body warmth. \n10 \n*Water Temperature Check: Turn on the water and test the temperature on your inner wrist. Ask the \nclient to test it with their hand. “How does the water feel? Is it too hot or too cold?” \nRATIONALE: Safety: Prevents accidental burns or thermal shock. The client’s perception is the final \ncheck for comfort. \n11 \nThe Bath/Shower: Assist the client into the tub/shower chair. Encourage the client to wash as much of \nthemselves as possible. Assist with the back, feet, and any difficult-to-reach areas. \nRATIONALE: Independence & Hygiene: Promoting autonomy maintains the client's functional abilities; \nassisting with hard-to-reach areas ensures thorough cleaning. \n12 \nWashing Sequence: Instruct the client to wash from cleanest to dirtiest areas (Face → Arms/Trunk → \nLegs → Perineal area). Rinse thoroughly. \nRATIONALE: Asepsis: Prevents the spread of bacteria from contaminated areas to cleaner ones. \n13 \nHair Care: Shampoo and rinse the hair while protecting the client's eyes with a washcloth. \nRATIONALE: Comfort: Prevents soap irritation to the eyes and ensures total hygiene. \n14 \nDrying & Skin Inspection: Help the client out of the tub/shower. Pat the skin dry thoroughly, especially in \nskin folds. Perform a quick skin assessment for redness or breakdown. \nRATIONALE: Skin Integrity: Patting prevents skin tears; moisture in folds can lead to fungal infections. \nAssessment allows for early detection of pressure sores. \nPOST-PROCEDURE \n15 \nDressing & Comfort: Assist the client in applying lotion (if preferred) and dressing in clean clothes. \nReturn them to their bed or chair. \nRATIONALE: Health Promotion: Lotion prevents dry skin; clean clothes promote comfort and hygiene. \n16 \nSafety Check: Ensure the client is secure, the bed is low, and the call bell is in reach. Dispose of soiled \ntowels in the laundry hamper.",
+    "TASK SHEET: Assisting a Client with a Tub Bath or Shower \nRATIONALE: Injury Prevention: Standard wrap-up to prevent falls and maintain a tidy environment. \n17 \nEnvironmental Maintenance: Clean the tub/shower area according to facility policy to remove soap \nscum and water. Put the unoccupied sign if necessary. Return supplies to their proper place. \nRATIONALE: Sanitation: Prevents the growth of microorganisms and ensures the bathroom is safe for \nthe next user. \n18 \nFinal Hygiene: Remove gloves (if used) and wash hands thoroughly. \nRATIONALE: Standard Precautions: Final step in breaking the chain of infection. \n19 \nDocumentation: Record the type of bath, the client's tolerance, any skin abnormalities (redness/rashes), \nand the level of assistance provided. \nRATIONALE: Legal Record: Documents compliance with hygiene care and identifies skin health trends. \n \nSUPPLEMENTARY GUIDE: Bathing & Showering Tips \n \nCommon Errors (What to Avoid) \n1.​ The \"Leaving Unattended\" Error: Leaving the client alone in the shower or tub to grab a \nforgotten towel or soap. \n○​ Result: This is a major safety violation. Falls or drowning can occur in seconds. Never \nleave a client unattended in the bathroom. \n2.​ Relying Only on the Scanner for Water Temp: Using a thermometer but failing to test the water \nyourself or asking the client. \n○​ Result: Equipment can fail. The inner wrist test is the clinical backup to prevent scalding or \nthermal shock. \n3.​ Rubbing the Skin Dry: Using vigorous rubbing motions with a towel to dry the client. \n○​ Result: Elderly skin is \"parchment-like\" and thin. Rubbing can cause skin tears. Always \npat dry. \n4.​ Neglecting Skin Folds: Failing to dry thoroughly under the breasts, in the groin, or between the \ntoes. \n○​ Result: Moisture trapped in these areas leads to maceration and fungal infections \n(Candidiasis). \n5.​ The \"Total Care\" Trap: Washing the client completely without letting them try to do it themselves. \n○​ Result: Decreases the client's self-worth and leads to muscle atrophy. If they can wash \ntheir own face, let them. \n6.​ Chilling the Client: Keeping the bathroom door open or failing to have towels ready immediately. \n○​ Result: Evaporative cooling happens quickly. A chilled client may experience muscle \nspasms or a drop in body temperature. \n \nCaregiving Tips \n●​ The \"Towel Cape\": As soon as the client stands to leave the shower, immediately wrap a large \ntowel around their shoulders like a cape. This prevents chilling and provides a sense of security. \n●​ Non-Skid Footwear: Even in the shower, if the client has specialized non-slip shower shoes, \nensure they wear them. For the walk to and from the bathroom, non-skid slippers are mandatory.",
+    "●​ Soap Management: Apply soap to the washcloth rather than the skin. This prevents the floor from \nbecoming excessively slippery and makes rinsing much easier. \n●​ The \"Dignity Drape\": While the client is sitting on the shower chair, keep a small towel over their \nlap/genital area while you wash their back or hair. Only uncover the area being washed. \n●​ Check for \"Red Flags\": While bathing, look for the \"3 Bs\": Blisters, Bruises, and Breakdown \n(redness that doesn't go away). Report these immediately during documentation. \n \nEmergency Protocol: The Bathroom Slip \nIf a client begins to fall in the shower: \n1.​ Do Not Grab Arms: Do not try to jerk them up by the arms; you may dislocate a shoulder. \n2.​ Control the Descent: If you can't regain balance, slide them down your leg to the floor (as in the \nControlled Fall technique). \n3.​ Protect the Head: Prioritize keeping their head from hitting the tub edge or tiles. \n4.​ Turn Off Water: If they are on the floor, ensure the water is turned off to prevent drowning or \nfurther temperature issues."
+  ]
+}

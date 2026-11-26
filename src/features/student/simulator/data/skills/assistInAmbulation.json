@@ -1,0 +1,151 @@
+{
+  "id": "assistInAmbulation",
+  "stationId": 2,
+  "title": "Assist in Ambulation",
+  "source": "Assist in Ambulation.pdf",
+  "overview": "Objective/Explanation:\nTo assist a client in walking to maintain or restore muscle tone, joint mobility, and respiratory function.\nAmbulation promotes independence and psychological well-being while preventing complications of immobility\nsuch as deep vein thrombosis (DVT) and pressure sores.\nRole Classification: Independent (to Interdependent)\nCaregivers independently assist with ambulation for stable clients. However, it becomes Interdependent if the\nclient is post-operative or has a high fall risk, requiring initial supervision by a Physical Therapist or Nurse.",
+  "sections": [
+    {
+      "title": "PRE-PROCEDURE",
+      "steps": [
+        {
+          "id": "assistInAmbulation-1-1",
+          "number": "1",
+          "text": "Verify Care Plan: Review the plan for the client's activity level, weight-bearing status, history of falls, and\nthe need for assistive devices (e.g., cane, walker, gait belt).\nClinical Continuity & Safety: Ensures the caregiver follows physician-ordered mobility limits and\nprepares necessary safety equipment.",
+          "label": "Verify Care Plan"
+        },
+        {
+          "id": "assistInAmbulation-1-2",
+          "number": "2",
+          "text": "Hand Hygiene: Perform proper hand washing or use an alcohol-based hand rub.\nInfection Control: Reduces the transmission of microorganisms between the caregiver and the client\nduring close physical contact.",
+          "label": "Hand Hygiene"
+        },
+        {
+          "id": "assistInAmbulation-1-3",
+          "number": "3",
+          "text": "Prepare Materials: Gather a gait/transfer belt and ensure the client has non-skid footwear (shoes or\nsocks).\nEfficiency & Fall Prevention: Having items ready prevents leaving the client mid-procedure. Non-skid\nfootwear provides traction, while a gait belt provides a secure point of control for the caregiver.",
+          "label": "Prepare Materials"
+        },
+        {
+          "id": "assistInAmbulation-1-4",
+          "number": "4",
+          "text": "Introduce Self: “Hi [Client Name], I am [Your Name], your caregiver for today.”\nRapport: Builds trust and prepares the client mentally for physical activity.",
+          "label": "Introduce Self"
+        },
+        {
+          "id": "assistInAmbulation-1-5",
+          "number": "5",
+          "text": "Confirm Client: Confirm the client’s identity using two identifiers. “Can you please state your full name\nand birthdate for me?”\nPatient Safety: Prevents \"wrong patient\" errors, ensuring mobility exercises are performed with the\ncorrect individual.",
+          "label": "Confirm Client"
+        },
+        {
+          "id": "assistInAmbulation-1-6",
+          "number": "6",
+          "text": "Explain the Procedure: State the procedure, the reason, and the plan. “I will be helping you take a short\nwalk. This is to keep your muscles strong and help your circulation. We will start by sitting on the edge of\nthe bed first.”\nCooperation: Reducing client anxiety promotes muscle relaxation, which makes the move safer and\neasier.",
+          "label": "Explain the Procedure"
+        },
+        {
+          "id": "assistInAmbulation-1-7",
+          "number": "7",
+          "text": "Consent: “I will be placing a safety belt around your waist and holding onto it to keep you steady. Is that\nokay with you?”\nAutonomy: Respects the client’s right to participate in or refuse care, fulfilling legal and ethical\nrequirements for informed consent.",
+          "label": "Consent"
+        },
+        {
+          "id": "assistInAmbulation-1-8",
+          "number": "8",
+          "text": "Area Preparation: Provide privacy, lock bed wheels, and clear the walking path of any obstacles (rugs,\ncords, or clutter). Raise the bed to a height that allows the client's feet to touch the floor comfortably.\nSafety & Ergonomics: Minimizes environmental hazards that cause tripping. Locking wheels prevents\nthe bed from shifting during the weight transfer from sitting to standing.",
+          "label": "Area Preparation"
+        }
+      ]
+    },
+    {
+      "title": "PROCEDURE",
+      "steps": [
+        {
+          "id": "assistInAmbulation-2-1",
+          "number": "9",
+          "text": "Dangling: Assist the client to sit on the edge of the bed. “Let’s sit here for a minute. Do you feel dizzy or\nlightheaded?”\nSafety: Allows the client's blood pressure to stabilize; prevents orthostatic hypotension and potential\nfainting during standing.",
+          "label": "Dangling"
+        },
+        {
+          "id": "assistInAmbulation-2-2",
+          "number": "10",
+          "text": "Apply Gait Belt: Wrap the belt around the client's waist over their clothing. Buckle it securely, leaving\nenough room for two fingers to fit between the belt and the client.\nSecurity: Ensures the belt is tight enough to provide support but loose enough to avoid restricting\nbreathing.",
+          "label": "Apply Gait Belt"
+        },
+        {
+          "id": "assistInAmbulation-2-3",
+          "number": "11",
+          "text": "The Stand: Stand facing the client with a wide base of support. Grasp the gait belt at the sides. On the\ncount of three, assist the client to stand using your legs, not your back.\nErgonomics: Using leg muscles protects the caregiver's spine while providing a stable lift for the client.",
+          "label": "The Stand"
+        },
+        {
+          "id": "assistInAmbulation-2-4",
+          "number": "12",
+          "text": "Positioning for Walk: Stand on the client's weaker side and slightly behind them. Grasp the gait belt at\nthe back with an underhand grip.\nClinical Support: Being on the weaker side allows you to provide immediate support if the client's\naffected limb gives way.",
+          "label": "Positioning for Walk"
+        },
+        {
+          "id": "assistInAmbulation-2-5",
+          "number": "13",
+          "text": "Ambulation: “Let’s take small, slow steps. Lead with your stronger leg.” Match your pace to the client's\npace.\nPacing: Ensures the client does not feel rushed, which reduces anxiety and the risk of stumbling.",
+          "label": "Ambulation"
+        },
+        {
+          "id": "assistInAmbulation-2-6",
+          "number": "14",
+          "text": "Monitoring: Observe signs of fatigue, shortness of breath, or pallor. “Are you doing okay? Would you like\nto sit down and rest?”\nAssessment: Identifies physical intolerance early to prevent a collapse or medical emergency.",
+          "label": "Monitoring"
+        },
+        {
+          "id": "assistInAmbulation-2-7",
+          "number": "15",
+          "text": "Return to Bed/Chair: Assist the client back to a seated or supine position. Remove the gait belt and\nfootwear.\nSafety: Ensures the client is secure before the caregiver leaves the bedside.",
+          "label": "Return to Bed/Chair"
+        }
+      ]
+    },
+    {
+      "title": "POST-PROCEDURE",
+      "steps": [
+        {
+          "id": "assistInAmbulation-3-1",
+          "number": "16",
+          "text": "Comfort & Feedback: “How do you feel after our walk? Was it too much for you?”\nEvaluation: Gathers data on the client’s physical tolerance for future planning.",
+          "label": "Comfort & Feedback"
+        },
+        {
+          "id": "assistInAmbulation-3-2",
+          "number": "17",
+          "text": "Safety Check: Ensure the bed is at the lowest height, wheels are locked, and the call bell is within reach.\nInjury Prevention: Standard protocol to ensure the client can call for help.",
+          "label": "Safety Check"
+        },
+        {
+          "id": "assistInAmbulation-3-3",
+          "number": "18",
+          "text": "Environmental Maintenance: Store the gait belt. Return cleared materials to their respective place.\nSanitation: Prevents cross-contamination and maintains professional order.",
+          "label": "Environmental Maintenance"
+        },
+        {
+          "id": "assistInAmbulation-3-4",
+          "number": "19",
+          "text": "Final Hygiene: Wash hands thoroughly.\nStandard Precautions: Adheres to WHO Moments of Hand Hygiene after patient contact.",
+          "label": "Final Hygiene"
+        },
+        {
+          "id": "assistInAmbulation-3-5",
+          "number": "20",
+          "text": "Documentation: Record the distance walked, level of assistance required (e.g., \"Assisted with gait belt\"),\nthe client's tolerance, and any balance issues noted.\nLegal & Clinical Record: Provides a permanent record of progress toward mobility goals.",
+          "label": "Documentation"
+        }
+      ]
+    }
+  ],
+  "supplementary": "SUPPLEMENTARY GUIDE: Ambulation Tips & Common Errors\nCommon Errors (What to Avoid)\n1.​ Skipping the \"Dangling\" Phase: Moving the client from a lying position to a standing position too\nquickly.\n○​ Result: Causes orthostatic hypotension (sudden drop in blood pressure), leading to fainting\nand falls.\n2.​ Lifting by the Armpits (Axilla): Grasping the client under the arms to help them stand or walk.\n○​ Result: Can cause nerve damage (brachial plexus injury) or shoulder dislocation. Always\nuse a gait belt.\n3.​ Holding the Client’s Arm/Hand: Attempting to stabilize the client by holding their hand or hooking\ntheir arm.\n○​ Result: Provides zero leverage if the client actually falls. The caregiver will likely be pulled\ndown with them.\n4.​ Walking on the Strong Side: Positioning yourself on the client's unaffected side.\n○​ Result: If the weak leg buckles, you are too far away to provide structural support.\n5.​ Looking at the Feet: Both the caregiver and client looking down at the floor while walking.\n○​ Result: Distorts posture and reduces environmental awareness. Encourage the client to\nlook straight ahead.\nCaregiving Tips\n●​ The \"Two-Finger\" Gait Belt Rule: The belt must be snug enough that it doesn't slide up the\nribcage if you have to pull on it, but loose enough for two fingers to fit. A loose belt is a safety\nhazard.\n●​ Underhand Grip (Supinated): Always grasp the back of the gait belt with your palm facing up.\nThis provides a much stronger and more secure grip than a palm-down (pronated) grip if the client\nstumbles.\n●​ Matching Stride: Move your inside foot (the one closest to the client) forward when the client\nmoves their outside foot. This creates a wide, synchronized base of support.\n●​ The \"Strong Step\" Instruction: Remind the client to \"Lead with the strong, follow with the weak.\"\nThis ensures they always have a stable \"anchor\" leg during the weight shift.\nEmergency Protocol: The Controlled Fall\nIf the client begins to faint or fall and you cannot regain their balance, do not try to stop the fall.\nFollow these steps to prevent injury:\n1.​ Wide Base: Separate your feet immediately to create a stable base.\n2.​ Extend the Leg: Extend one leg forward and let the client slide down your leg toward the floor.\n3.​ Protect the Head: Cradle the client's head as they slide to ensure it does not hit the floor or\nfurniture.\n4.​ Lower Slowly: Ease yourself down with the client to the floor.\n5.​ Stay Put: Do not attempt to get the client back up alone. Stay with them and call for help.",
+  "sourcePages": [
+    "TASK SHEET: Assist in Ambulation \nObjective/Explanation: \nTo assist a client in walking to maintain or restore muscle tone, joint mobility, and respiratory function. \nAmbulation promotes independence and psychological well-being while preventing complications of immobility \nsuch as deep vein thrombosis (DVT) and pressure sores. \nRole Classification: Independent (to Interdependent)  \nCaregivers independently assist with ambulation for stable clients. However, it becomes Interdependent if the \nclient is post-operative or has a high fall risk, requiring initial supervision by a Physical Therapist or Nurse. \nPRE-PROCEDURE \n1 \nVerify Care Plan: Review the plan for the client's activity level, weight-bearing status, history of falls, and \nthe need for assistive devices (e.g., cane, walker, gait belt). \nClinical Continuity & Safety: Ensures the caregiver follows physician-ordered mobility limits and \nprepares necessary safety equipment. \n2 \nHand Hygiene: Perform proper hand washing or use an alcohol-based hand rub. \nInfection Control: Reduces the transmission of microorganisms between the caregiver and the client \nduring close physical contact. \n3 \nPrepare Materials: Gather a gait/transfer belt and ensure the client has non-skid footwear (shoes or \nsocks). \nEfficiency & Fall Prevention: Having items ready prevents leaving the client mid-procedure. Non-skid \nfootwear provides traction, while a gait belt provides a secure point of control for the caregiver. \n4 \nIntroduce Self: “Hi [Client Name], I am [Your Name], your caregiver for today.” \nRapport: Builds trust and prepares the client mentally for physical activity. \n5 \nConfirm Client: Confirm the client’s identity using two identifiers. “Can you please state your full name \nand birthdate for me?” \nPatient Safety: Prevents \"wrong patient\" errors, ensuring mobility exercises are performed with the \ncorrect individual. \n6 \nExplain the Procedure: State the procedure, the reason, and the plan. “I will be helping you take a short \nwalk. This is to keep your muscles strong and help your circulation. We will start by sitting on the edge of \nthe bed first.” \nCooperation: Reducing client anxiety promotes muscle relaxation, which makes the move safer and \neasier. \n7 \nConsent: “I will be placing a safety belt around your waist and holding onto it to keep you steady. Is that \nokay with you?” \nAutonomy: Respects the client’s right to participate in or refuse care, fulfilling legal and ethical \nrequirements for informed consent. \n8 \nArea Preparation: Provide privacy, lock bed wheels, and clear the walking path of any obstacles (rugs, \ncords, or clutter). Raise the bed to a height that allows the client's feet to touch the floor comfortably.",
+    "TASK SHEET: Assist in Ambulation \nSafety & Ergonomics: Minimizes environmental hazards that cause tripping. Locking wheels prevents \nthe bed from shifting during the weight transfer from sitting to standing. \nPROCEDURE \n9 \nDangling: Assist the client to sit on the edge of the bed. “Let’s sit here for a minute. Do you feel dizzy or \nlightheaded?” \nSafety: Allows the client's blood pressure to stabilize; prevents orthostatic hypotension and potential \nfainting during standing. \n10 \nApply Gait Belt: Wrap the belt around the client's waist over their clothing. Buckle it securely, leaving \nenough room for two fingers to fit between the belt and the client. \nSecurity: Ensures the belt is tight enough to provide support but loose enough to avoid restricting \nbreathing. \n11 \nThe Stand: Stand facing the client with a wide base of support. Grasp the gait belt at the sides. On the \ncount of three, assist the client to stand using your legs, not your back. \nErgonomics: Using leg muscles protects the caregiver's spine while providing a stable lift for the client. \n12 \nPositioning for Walk: Stand on the client's weaker side and slightly behind them. Grasp the gait belt at \nthe back with an underhand grip. \nClinical Support: Being on the weaker side allows you to provide immediate support if the client's \naffected limb gives way. \n13 \nAmbulation: “Let’s take small, slow steps. Lead with your stronger leg.” Match your pace to the client's \npace. \nPacing: Ensures the client does not feel rushed, which reduces anxiety and the risk of stumbling. \n14 \nMonitoring: Observe signs of fatigue, shortness of breath, or pallor. “Are you doing okay? Would you like \nto sit down and rest?” \nAssessment: Identifies physical intolerance early to prevent a collapse or medical emergency. \n15 \nReturn to Bed/Chair: Assist the client back to a seated or supine position. Remove the gait belt and \nfootwear. \nSafety: Ensures the client is secure before the caregiver leaves the bedside. \nPOST-PROCEDURE \n16 \nComfort & Feedback: “How do you feel after our walk? Was it too much for you?” \nEvaluation: Gathers data on the client’s physical tolerance for future planning. \n17 \nSafety Check: Ensure the bed is at the lowest height, wheels are locked, and the call bell is within reach. \nInjury Prevention: Standard protocol to ensure the client can call for help. \n18 \nEnvironmental Maintenance: Store the gait belt. Return cleared materials to their respective place. \nSanitation: Prevents cross-contamination and maintains professional order. \n19 \nFinal Hygiene: Wash hands thoroughly.",
+    "TASK SHEET: Assist in Ambulation \nStandard Precautions: Adheres to WHO Moments of Hand Hygiene after patient contact. \n20 \nDocumentation: Record the distance walked, level of assistance required (e.g., \"Assisted with gait belt\"), \nthe client's tolerance, and any balance issues noted. \nLegal & Clinical Record: Provides a permanent record of progress toward mobility goals. \nSUPPLEMENTARY GUIDE: Ambulation Tips & Common Errors \nCommon Errors (What to Avoid) \n1.​ Skipping the \"Dangling\" Phase: Moving the client from a lying position to a standing position too \nquickly. \n○​ Result: Causes orthostatic hypotension (sudden drop in blood pressure), leading to fainting \nand falls. \n2.​ Lifting by the Armpits (Axilla): Grasping the client under the arms to help them stand or walk. \n○​ Result: Can cause nerve damage (brachial plexus injury) or shoulder dislocation. Always \nuse a gait belt. \n3.​ Holding the Client’s Arm/Hand: Attempting to stabilize the client by holding their hand or hooking \ntheir arm. \n○​ Result: Provides zero leverage if the client actually falls. The caregiver will likely be pulled \ndown with them. \n4.​ Walking on the Strong Side: Positioning yourself on the client's unaffected side. \n○​ Result: If the weak leg buckles, you are too far away to provide structural support. \n5.​ Looking at the Feet: Both the caregiver and client looking down at the floor while walking. \n○​ Result: Distorts posture and reduces environmental awareness. Encourage the client to \nlook straight ahead. \nCaregiving Tips \n●​ The \"Two-Finger\" Gait Belt Rule: The belt must be snug enough that it doesn't slide up the \nribcage if you have to pull on it, but loose enough for two fingers to fit. A loose belt is a safety \nhazard. \n●​ Underhand Grip (Supinated): Always grasp the back of the gait belt with your palm facing up. \nThis provides a much stronger and more secure grip than a palm-down (pronated) grip if the client \nstumbles. \n●​ Matching Stride: Move your inside foot (the one closest to the client) forward when the client \nmoves their outside foot. This creates a wide, synchronized base of support. \n●​ The \"Strong Step\" Instruction: Remind the client to \"Lead with the strong, follow with the weak.\" \nThis ensures they always have a stable \"anchor\" leg during the weight shift. \nEmergency Protocol: The Controlled Fall \nIf the client begins to faint or fall and you cannot regain their balance, do not try to stop the fall. \nFollow these steps to prevent injury:",
+    "1.​ Wide Base: Separate your feet immediately to create a stable base. \n2.​ Extend the Leg: Extend one leg forward and let the client slide down your leg toward the floor. \n3.​ Protect the Head: Cradle the client's head as they slide to ensure it does not hit the floor or \nfurniture. \n4.​ Lower Slowly: Ease yourself down with the client to the floor. \n5.​ Stay Put: Do not attempt to get the client back up alone. Stay with them and call for help."
+  ]
+}

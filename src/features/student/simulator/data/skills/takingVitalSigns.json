@@ -1,0 +1,132 @@
+{
+  "id": "takingVitalSigns",
+  "stationId": 2,
+  "title": "Vital Signs Monitoring (T-P-R-BP)",
+  "source": "Taking Vital Signs.pdf",
+  "overview": "Objective/Explanation:\nTo accurately measure and record Body Temperature (via various methods), Pulse Rate, Respiratory Rate, and\nBlood Pressure. These baseline measurements provide critical data regarding the client’s cardiovascular,\nrespiratory, and metabolic health.\nRole Classification: Independent\nCaregivers independently measure vital signs. Interpretation and clinical decisions based on those results are\nInterdependent.",
+  "sections": [
+    {
+      "title": "PRE-PROCEDURE",
+      "steps": [
+        {
+          "id": "takingVitalSigns-1-1",
+          "number": "1",
+          "text": "Verify Care Plan: Review the Client Care Plan to confirm baseline values, frequency of monitoring, and\nany site contraindications (e.g., avoid BP on arms with shunts, mastectomy, or IV lines).\nRATIONALE: Accountability & Safety: Ensures the caregiver adheres to the physician's specific orders\nand operates within their scope of practice. Checking baseline values ensures consistent care adapted to\nthe client's current health status.",
+          "label": "Verify Care Plan"
+        },
+        {
+          "id": "takingVitalSigns-1-2",
+          "number": "2",
+          "text": "Hand Hygiene: Perform proper hand washing or use an alcohol-based hand rub.\nRATIONALE: Infection Control: Reduces the transmission of microorganisms between the caregiver and\nthe client, adhering to WHO Moment 1 (Before touching a patient).",
+          "label": "Hand Hygiene"
+        },
+        {
+          "id": "takingVitalSigns-1-3",
+          "number": "3",
+          "text": "Prepare Materials: Gather and disinfect the following:\n☐ Sphygmomanometer (BP cuff)​ ​\n☐ Stethoscope\n☐ Alcohol swabs.​\n​\n​\n☐ Thermometer (Digital/Oral/Scanner),\n☐ Watch with a second hand, and\nRATIONALE: Efficiency & Asepsis: Having all items ready prevents leaving the client\nmid-procedure. Disinfecting equipment prevents the transfer of pathogens between clients via\nshared medical tools.",
+          "label": "Prepare Materials"
+        },
+        {
+          "id": "takingVitalSigns-1-4",
+          "number": "4",
+          "text": "Introduce Self: “Hi [Client Name], I am [Your Name], your caregiver for today.”\nRATIONALE: Rapport: Establishes a therapeutic relationship and ensures the client knows who is\nproviding care, fostering a foundation of trust.",
+          "label": "Introduce Self"
+        },
+        {
+          "id": "takingVitalSigns-1-5",
+          "number": "5",
+          "text": "Confirm Client: Confirm the client’s identity using two identifiers. “Can you please state your full name\nand birthdate for me?”\nRATIONALE: Patient Safety: Prevents \"wrong patient\" errors, ensuring that vital data is recorded for the\ncorrect individual.",
+          "label": "Confirm Client"
+        },
+        {
+          "id": "takingVitalSigns-1-6",
+          "number": "6",
+          "text": "Explain the Procedure: State the procedure and the reason. “I will be checking your temperature, pulse,\nbreathing, and blood pressure. This is to monitor your health status and ensure your heart and lungs are\nfunctioning properly.”\nRATIONALE: Cooperation: Reducing client anxiety promotes muscle relaxation, which is essential for\nobtaining accurate Pulse and Blood Pressure readings.",
+          "label": "Explain the Procedure"
+        },
+        {
+          "id": "takingVitalSigns-1-7",
+          "number": "7",
+          "text": "Consent: “I will be touching your wrist and arm, and placing the thermometer during the procedure. Is that\nokay with you?”\nRATIONALE: Autonomy: Respects the client’s right to participate in or refuse care, fulfilling legal and\nethical requirements for informed consent.",
+          "label": "Consent"
+        },
+        {
+          "id": "takingVitalSigns-1-8",
+          "number": "8",
+          "text": "Area Preparation: Provide privacy (close curtains). * Ensure the client has rested for 30 minutes\n(no smoking, exercise, or hot/cold intake). Ensure the arm is supported at heart level.\nRATIONALE: Accuracy & Privacy: Protects client dignity. Physiological rest and proper\npositioning are mandatory to prevent false elevations in vital sign readings.",
+          "label": "Area Preparation"
+        }
+      ]
+    },
+    {
+      "title": "PROCEDURE",
+      "steps": [
+        {
+          "id": "takingVitalSigns-2-1",
+          "number": "9",
+          "text": "Temperature (Variation):\n• Axillary: Pat armpit dry; place probe in center.\n• Oral: Place probe in posterior sublingual pocket.\n• Scanner: Aim at center of forehead (follow manufacturer distance).\nRATIONALE: Clinical Precision: Correct placement ensures measurement of core body temperature\nrather than ambient air.",
+          "label": "Temperature (Variation)"
+        },
+        {
+          "id": "takingVitalSigns-2-2",
+          "number": "10",
+          "text": "Pulse Rate: Place two fingers on the radial artery (thumb side). Count for 60 seconds. Note rhythm\n(regular/irregular) and strength.\nRATIONALE: Precision: A full minute count is the gold standard for detecting cardiac irregularities.",
+          "label": "Pulse Rate"
+        },
+        {
+          "id": "takingVitalSigns-2-3",
+          "number": "11",
+          "text": "Respiratory Rate: While still holding the wrist (as if taking pulse), count breaths for 60 seconds without\ninforming the client.\nRATIONALE: Accuracy: Prevents the client from consciously altering their breathing pattern.",
+          "label": "Respiratory Rate"
+        },
+        {
+          "id": "takingVitalSigns-2-4",
+          "number": "12",
+          "text": "Blood Pressure: Apply cuff 1 inch above antecubital space. Palpate brachial artery. Inflate 30 mmHg\nabove radial pulse disappearance. Deflate at 2-3 mmHg/sec.\nRATIONALE: Precision: Proper cuff size and deflation speeds ensure accurate systolic and diastolic\ncapture.",
+          "label": "Blood Pressure"
+        }
+      ]
+    },
+    {
+      "title": "POST-PROCEDURE",
+      "steps": [
+        {
+          "id": "takingVitalSigns-3-1",
+          "number": "13",
+          "text": "Comfort & Feedback: “Your readings are [Results]. How are you feeling?” Realign the client comfortably.\nRATIONALE: Evaluation: Confirms client satisfaction and identifies immediate needs.",
+          "label": "Comfort & Feedback"
+        },
+        {
+          "id": "takingVitalSigns-3-2",
+          "number": "14",
+          "text": "Safety Check: Ensure bed is at lowest height, wheels are locked, and call bell is in reach.\nRATIONALE: Injury Prevention: Standard safety wrap-up to prevent falls.",
+          "label": "Safety Check"
+        },
+        {
+          "id": "takingVitalSigns-3-3",
+          "number": "15",
+          "text": "Environmental Maintenance: Disinfect all used equipment (Stethoscope/Thermometer/BP Cuff).\nRATIONALE: Infection Control: Ensures equipment is safe for the next use and maintains a sanitary\nenvironment.",
+          "label": "Environmental Maintenance"
+        },
+        {
+          "id": "takingVitalSigns-3-4",
+          "number": "16",
+          "text": "Final Hygiene: Wash hands thoroughly.\nRATIONALE: Standard Precautions: Adheres to WHO Moment 4 (After touching a patient).",
+          "label": "Final Hygiene"
+        },
+        {
+          "id": "takingVitalSigns-3-5",
+          "number": "17",
+          "text": "Documentation: Record T-P-R-BP in the Care Plan. *Report any \"Red Flag\" values to the\nnurse/supervisor immediately.\nRATIONALE: Legal & Clinical Record: Provides a permanent record. \"If it wasn't documented, it wasn't\ndone.\"",
+          "label": "Documentation"
+        }
+      ]
+    }
+  ],
+  "supplementary": "SUPPLEMENTARY GUIDE: Vital Signs Tips & Common Errors\nThis supplement is designed to be used alongside the Vital Signs Monitoring Task Sheet to ensure\nclinical accuracy and professional competency during assessment.\nCommon Errors (What to Avoid)\n1.​ The \"Talking\" Error: Allowing the client to talk during the blood pressure measurement or pulse\ncount.\n○​ Result: Talking can increase the systolic blood pressure by 10–15 mmHg and alter the\nrespiratory rate.\n2.​ Improper Cuff Sizing: Using a \"one-size-fits-all\" approach for the BP cuff.\n○​ Result: A cuff that is too small will give a falsely high reading; a cuff that is too large will\ngive a falsely low reading.\n3.​ Informing the Client of Respiration Count: Saying, \"Now I am going to count your breathing.\"\n○​ Result: Clients will instinctively change their breathing pattern (becoming faster, slower, or\ndeeper), making the data clinically useless.\n4.​ Blowing on the Infrared Sensor: Attempting to clean the temperature gun sensor by blowing on\nit.\n○​ Result: Moisture from your breath can damage the sensor and cause inaccurate (falsely\nlow) temperature readings.\n5.​ Thumb-Pulse Error: Using your thumb to feel the client's radial pulse.\n○​ Result: The thumb has its own strong pulse; you may end up counting your own heart rate\ninstead of the client's.\n6.​ Ignoring the \"30-Minute Rule\": Taking vitals immediately after a client has just finished a hot cup\nof coffee or returned from a walk.\n○​ Result: Falsely elevated temperature and blood pressure readings.\nCaregiving Tips\n●​ The \"Two-Finger\" BP Cuff Rule: You should be able to slide two fingers under the BP cuff. If it’s\nlooser, it will give an inaccurate reading; if it’s tighter, it will cause discomfort and bruising.\n●​ The \"Stealth\" Respiration Count: After you finish counting the radial pulse for 60 seconds, do not\nmove your hand. Keep your fingers on the wrist but look at the chest. This maintains the illusion\nthat you are still checking the pulse.\n●​ Auscultatory Gap Awareness: If you inflate the cuff without palpating the radial pulse\ndisappearance first, you might miss the true systolic pressure due to a \"silent gap\" in the sounds.\nAlways palpate first, then auscultate.\n●​ Scanner Accuracy: When using an infrared scanner, ensure you move any hair or bangs and\nwipe away sweat. Moisture on the forehead can lower the skin temperature reading significantly.\n●​ Sublingual Placement: For oral temperatures, ensure the probe is placed deep in the \"heat\npocket\" at the back of the tongue. Placing it at the front of the mouth results in a lower reading.\nRed Flags: When to Report Immediately\nNotify the Nurse or Supervisor if you observe the following:\n●​ Systolic BP: Over 140 mmHg or Under 90 mmHg.\n●​ Pulse: Below 60 bpm (Bradycardia) or Over 100 bpm (Tachycardia) at rest.\n●​ Respirations: Below 12 breaths/min or Over 20 breaths/min.\n●​ Temperature: Over 37.8°C (Pyrexia/Fever).",
+  "sourcePages": [
+    "TASK SHEET: Vital Signs Monitoring (T-P-R-BP) \nObjective/Explanation: \nTo accurately measure and record Body Temperature (via various methods), Pulse Rate, Respiratory Rate, and \nBlood Pressure. These baseline measurements provide critical data regarding the client’s cardiovascular, \nrespiratory, and metabolic health. \nRole Classification: Independent  \nCaregivers independently measure vital signs. Interpretation and clinical decisions based on those results are \nInterdependent. \nPRE-PROCEDURE \n1 \nVerify Care Plan: Review the Client Care Plan to confirm baseline values, frequency of monitoring, and \nany site contraindications (e.g., avoid BP on arms with shunts, mastectomy, or IV lines). \nRATIONALE: Accountability & Safety: Ensures the caregiver adheres to the physician's specific orders \nand operates within their scope of practice. Checking baseline values ensures consistent care adapted to \nthe client's current health status. \n2 \nHand Hygiene: Perform proper hand washing or use an alcohol-based hand rub. \nRATIONALE: Infection Control: Reduces the transmission of microorganisms between the caregiver and \nthe client, adhering to WHO Moment 1 (Before touching a patient). \n3 \nPrepare Materials: Gather and disinfect the following:  \n☐ Sphygmomanometer (BP cuff)​ ​\n☐ Stethoscope \n☐ Alcohol swabs.​\n​\n​\n☐ Thermometer (Digital/Oral/Scanner),  \n☐ Watch with a second hand, and  \nRATIONALE: Efficiency & Asepsis: Having all items ready prevents leaving the client \nmid-procedure. Disinfecting equipment prevents the transfer of pathogens between clients via \nshared medical tools. \n4 \nIntroduce Self: “Hi [Client Name], I am [Your Name], your caregiver for today.” \nRATIONALE: Rapport: Establishes a therapeutic relationship and ensures the client knows who is \nproviding care, fostering a foundation of trust. \n5 \nConfirm Client: Confirm the client’s identity using two identifiers. “Can you please state your full name \nand birthdate for me?” \nRATIONALE: Patient Safety: Prevents \"wrong patient\" errors, ensuring that vital data is recorded for the \ncorrect individual. \n6 \nExplain the Procedure: State the procedure and the reason. “I will be checking your temperature, pulse, \nbreathing, and blood pressure. This is to monitor your health status and ensure your heart and lungs are \nfunctioning properly.” \nRATIONALE: Cooperation: Reducing client anxiety promotes muscle relaxation, which is essential for \nobtaining accurate Pulse and Blood Pressure readings. \n7 \nConsent: “I will be touching your wrist and arm, and placing the thermometer during the procedure. Is that \nokay with you?” \nRATIONALE: Autonomy: Respects the client’s right to participate in or refuse care, fulfilling legal and \nethical requirements for informed consent.",
+    "TASK SHEET: Vital Signs Monitoring (T-P-R-BP) \n8 \nArea Preparation: Provide privacy (close curtains). * Ensure the client has rested for 30 minutes \n(no smoking, exercise, or hot/cold intake). Ensure the arm is supported at heart level. \nRATIONALE: Accuracy & Privacy: Protects client dignity. Physiological rest and proper \npositioning are mandatory to prevent false elevations in vital sign readings. \nPROCEDURE \n9 \nTemperature (Variation): \n• Axillary: Pat armpit dry; place probe in center. \n• Oral: Place probe in posterior sublingual pocket. \n• Scanner: Aim at center of forehead (follow manufacturer distance). \nRATIONALE: Clinical Precision: Correct placement ensures measurement of core body temperature \nrather than ambient air. \n10 \nPulse Rate: Place two fingers on the radial artery (thumb side). Count for 60 seconds. Note rhythm \n(regular/irregular) and strength. \nRATIONALE: Precision: A full minute count is the gold standard for detecting cardiac irregularities. \n11 \nRespiratory Rate: While still holding the wrist (as if taking pulse), count breaths for 60 seconds without \ninforming the client. \nRATIONALE: Accuracy: Prevents the client from consciously altering their breathing pattern. \n12 \nBlood Pressure: Apply cuff 1 inch above antecubital space. Palpate brachial artery. Inflate 30 mmHg \nabove radial pulse disappearance. Deflate at 2-3 mmHg/sec. \nRATIONALE: Precision: Proper cuff size and deflation speeds ensure accurate systolic and diastolic \ncapture. \nPOST-PROCEDURE \n13 \nComfort & Feedback: “Your readings are [Results]. How are you feeling?” Realign the client comfortably. \nRATIONALE: Evaluation: Confirms client satisfaction and identifies immediate needs. \n14 \nSafety Check: Ensure bed is at lowest height, wheels are locked, and call bell is in reach. \nRATIONALE: Injury Prevention: Standard safety wrap-up to prevent falls. \n15 \nEnvironmental Maintenance: Disinfect all used equipment (Stethoscope/Thermometer/BP Cuff). \nRATIONALE: Infection Control: Ensures equipment is safe for the next use and maintains a sanitary \nenvironment. \n16 \nFinal Hygiene: Wash hands thoroughly. \nRATIONALE: Standard Precautions: Adheres to WHO Moment 4 (After touching a patient). \n17 \nDocumentation: Record T-P-R-BP in the Care Plan. *Report any \"Red Flag\" values to the \nnurse/supervisor immediately. \nRATIONALE: Legal & Clinical Record: Provides a permanent record. \"If it wasn't documented, it wasn't \ndone.\" \n \nSUPPLEMENTARY GUIDE: Vital Signs Tips & Common Errors",
+    "This supplement is designed to be used alongside the Vital Signs Monitoring Task Sheet to ensure \nclinical accuracy and professional competency during assessment. \n \nCommon Errors (What to Avoid) \n1.​ The \"Talking\" Error: Allowing the client to talk during the blood pressure measurement or pulse \ncount. \n○​ Result: Talking can increase the systolic blood pressure by 10–15 mmHg and alter the \nrespiratory rate. \n2.​ Improper Cuff Sizing: Using a \"one-size-fits-all\" approach for the BP cuff. \n○​ Result: A cuff that is too small will give a falsely high reading; a cuff that is too large will \ngive a falsely low reading. \n3.​ Informing the Client of Respiration Count: Saying, \"Now I am going to count your breathing.\" \n○​ Result: Clients will instinctively change their breathing pattern (becoming faster, slower, or \ndeeper), making the data clinically useless. \n4.​ Blowing on the Infrared Sensor: Attempting to clean the temperature gun sensor by blowing on \nit. \n○​ Result: Moisture from your breath can damage the sensor and cause inaccurate (falsely \nlow) temperature readings. \n5.​ Thumb-Pulse Error: Using your thumb to feel the client's radial pulse. \n○​ Result: The thumb has its own strong pulse; you may end up counting your own heart rate \ninstead of the client's. \n6.​ Ignoring the \"30-Minute Rule\": Taking vitals immediately after a client has just finished a hot cup \nof coffee or returned from a walk. \n○​ Result: Falsely elevated temperature and blood pressure readings. \n \nCaregiving Tips \n●​ The \"Two-Finger\" BP Cuff Rule: You should be able to slide two fingers under the BP cuff. If it’s \nlooser, it will give an inaccurate reading; if it’s tighter, it will cause discomfort and bruising. \n●​ The \"Stealth\" Respiration Count: After you finish counting the radial pulse for 60 seconds, do not \nmove your hand. Keep your fingers on the wrist but look at the chest. This maintains the illusion \nthat you are still checking the pulse. \n●​ Auscultatory Gap Awareness: If you inflate the cuff without palpating the radial pulse \ndisappearance first, you might miss the true systolic pressure due to a \"silent gap\" in the sounds. \nAlways palpate first, then auscultate. \n●​ Scanner Accuracy: When using an infrared scanner, ensure you move any hair or bangs and \nwipe away sweat. Moisture on the forehead can lower the skin temperature reading significantly. \n●​ Sublingual Placement: For oral temperatures, ensure the probe is placed deep in the \"heat \npocket\" at the back of the tongue. Placing it at the front of the mouth results in a lower reading. \n \nRed Flags: When to Report Immediately \nNotify the Nurse or Supervisor if you observe the following: \n●​ Systolic BP: Over 140 mmHg or Under 90 mmHg. \n●​ Pulse: Below 60 bpm (Bradycardia) or Over 100 bpm (Tachycardia) at rest. \n●​ Respirations: Below 12 breaths/min or Over 20 breaths/min. \n●​ Temperature: Over 37.8°C (Pyrexia/Fever)."
+  ]
+}

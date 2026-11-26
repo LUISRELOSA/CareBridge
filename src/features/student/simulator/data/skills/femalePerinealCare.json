@@ -1,0 +1,157 @@
+{
+  "id": "femalePerinealCare",
+  "stationId": 3,
+  "title": "Female Perineal Care",
+  "source": "Female Perineal Care.pdf",
+  "overview": "Objective/Explanation: To provide cleanliness to the female genital and anal area. This procedure is\nvital for preventing the migration of bacteria (such as E. coli) into the urethra, maintaining skin integrity in\na moisture-prone area, and ensuring the client's comfort and dignity.\nRole Classification: Independent\nPerineal care is a standard hygiene task performed by caregivers. If there are surgical wounds or severe\ninfections, it becomes Interdependent.",
+  "sections": [
+    {
+      "title": "PRE-PROCEDURE",
+      "steps": [
+        {
+          "id": "femalePerinealCare-1-1",
+          "number": "1",
+          "text": "Verify Care Plan: Confirm frequency of care, any history of UTIs, skin sensitivities, or the presence of an\nindwelling catheter.\nRATIONALE: Accountability & Safety: Ensures the caregiver is aware of any specific medical needs or red\nflags (e.g., frequent irritation) before starting.",
+          "label": "Verify Care Plan"
+        },
+        {
+          "id": "femalePerinealCare-1-2",
+          "number": "2",
+          "text": "Hand Hygiene: Perform proper hand washing or use an alcohol-based hand rub.\nRATIONALE: Infection Control: Reduces the risk of cross-contamination before touching sensitive mucosal\ntissues.",
+          "label": "Hand Hygiene"
+        },
+        {
+          "id": "femalePerinealCare-1-3",
+          "number": "3",
+          "text": "Prepare Materials: Gather the following:​\n☐ Apron ​\n​\n​\n​\n☐ A Basin Of Warm Water\n☐ Liquid Soap/Cleanser ​ ​\n​\n☐ Waterproof Pad (Chux).\n☐ 3–4 Washcloths,​\n​\n​\n☐ Drape or 2 Bath Towels\n☐ Disposable Gloves​\n​\n​\n☐ Paper Towels​\nBring supplies and materials to the client’s room..\nRATIONALE: Efficiency: Minimizes the time the client is exposed by having all cleaning materials within\nreach.",
+          "label": "Prepare Materials"
+        },
+        {
+          "id": "femalePerinealCare-1-4",
+          "number": "4",
+          "text": "Introduce Self: “Hi [Client Name], I am [Your Name], your caregiver for today.”\nRATIONALE: Rapport: Establishes trust, which is essential for a procedure that can be perceived as\nintrusive or embarrassing.",
+          "label": "Introduce Self"
+        },
+        {
+          "id": "femalePerinealCare-1-5",
+          "number": "5",
+          "text": "Confirm Client: Confirm the client’s identity using two identifiers.  “Can you please state your full name and\nbirthdate for me?”\nRATIONALE: Patient Safety: Ensures the right care is provided to the right client.",
+          "label": "Confirm Client"
+        },
+        {
+          "id": "femalePerinealCare-1-6",
+          "number": "6",
+          "text": "Explain the Procedure: “I’m going to help you with your private cleaning now to keep you fresh and prevent\nany infections.”\nRATIONALE: Cooperation: Helps the client understand the necessity of the task, reducing muscle tension\nand anxiety.",
+          "label": "Explain the Procedure"
+        },
+        {
+          "id": "femalePerinealCare-1-7",
+          "number": "7",
+          "text": "Consent: “I will need to touch your private area to clean it properly. Is that okay with you?”\nRATIONALE: Autonomy: Respects the client’s right to refuse and establishes boundaries for intimate care.",
+          "label": "Consent"
+        },
+        {
+          "id": "femalePerinealCare-1-8",
+          "number": "8",
+          "text": "Area Preparation: Provide privacy (close curtains). (C) Test water temperature (38°C–41°C). Raise bed to\nworking height; lower side rail on your side.\nRATIONALE: Safety & Dignity: Prevents thermal injury and protects the client from being seen by others.",
+          "label": "Area Preparation"
+        }
+      ]
+    },
+    {
+      "title": "PROCEDURE",
+      "steps": [
+        {
+          "id": "femalePerinealCare-2-1",
+          "number": "9",
+          "text": "Drape the Client: Lower the side rail near you. Cover the client with\na bath blanket. Position the bath blanket in the shape of a diamond,\nonce corner at the neck, one corner is at each side, and one corner\nis between the client’s leg. Fan fold top linens to the foot of the bed.\nPlace a waterproof pad under the client’s buttocks. Remove\ngarments from waist down.\nRATIONALE: Access & Protection: Proper positioning allows for\nthorough cleaning; the pad protects bed linens from moisture.",
+          "label": "Drape the Client"
+        },
+        {
+          "id": "femalePerinealCare-2-2",
+          "number": "10",
+          "text": "Positioning: Position the client on her back with knees flexed and\nlegs apart (Dorsal Recumbent). Wrap the corner on either side of the\nclient around the closest leg by bringing the corner under the leg and\nwrapping the remaining corner around the leg. Leave enough tip of\nthe corner to tuck under the hips.\nPrivacy: Privacy protects the client’s dignity during exposure.",
+          "label": "Positioning"
+        },
+        {
+          "id": "femalePerinealCare-2-3",
+          "number": "11",
+          "text": "Put on gloves. Fold the corner of the bath blanket between the client's leg onto the client’s abdomen. Wet\nwash cloth, squeeze out excess water and apply soap. Periwash does not require rinsing if used. (C) Use a\nclean section of the cloth for each stroke each time. Use the 77-77-111 technique for wiping direction. Use\nyour nondominant hand to separate the client’s labia as far apart as possible. Do not move that hand\nbetween wipes. Ensure the client is minimally exposed throughout the procedure, covered with a drape\ncorner in between washcloth change.\nAccess: This exposes the perineum for easier and reduces the chance of recontaminating the washed area",
+          "label": "Put on gloves. Fold the corner of the bath blanket between the client's leg onto the client’s abdomen. Wet"
+        },
+        {
+          "id": "femalePerinealCare-2-4",
+          "number": "12",
+          "text": "Clean the Labia Majora: Wash the far side (outer fold) from mons pubis down to labia majora to\nperineum and the anus. Use a new section for the near side, using the reverse 7 direction. Repeat steps as\nnecessary using the clean area of the wash cloth each time. Rinse the area with another wash cloth and pat\ndry.\nRATIONALE: Asepsis: Wiping away from the urethra toward the anus prevents fecal bacteria from entering\nthe urinary tract.",
+          "label": "Clean the Labia Majora"
+        },
+        {
+          "id": "femalePerinealCare-2-5",
+          "number": "12",
+          "text": "Clean the Labia Minora: Wash the far side (outer fold) from mons pubis down to labia minora to\nperineum and the anus. Use a new section for the near side, using the reverse 7 direction.\nRATIONALE: Precision: Cleaning the folds where moisture and secretions accumulate prevents odor and\nirritation.",
+          "label": "Clean the Labia Minora"
+        },
+        {
+          "id": "femalePerinealCare-2-6",
+          "number": "13",
+          "text": "Clean the Clitoris, vagina, perineum and anus: Wash from the mons pubis, clitoris, vaginal orifice,\nperineum and anus. Another stroke from vaginal orifice, perineum and anus. Another stroke from perineum\nand anus. And lastly, wipe anus.\nStraight stroke: Wipe from top to bottom prevents contamination of cleansed areas.",
+          "label": "Clean the Clitoris, vagina, perineum and anus"
+        },
+        {
+          "id": "femalePerinealCare-2-7",
+          "number": "14",
+          "text": "Rinse and Pat Dry: Rinse using the same front-to-back technique. (C) Pat the area dry thoroughly with a\nclean towel.\nRATIONALE: Skin Integrity: Moisture trapped in the labial folds can lead to skin maceration or yeast\ninfections.",
+          "label": "Rinse and Pat Dry"
+        },
+        {
+          "id": "femalePerinealCare-2-8",
+          "number": "15",
+          "text": "Anal Area: Assist the client to lower the legs and turn onto his side away from you. Wash the anal area from\nthe vagina toward the anus (front-to-back). Rinse and pat dry.\nRATIONALE: Infection Control: The anus is the most contaminated area; cleaning it last prevents\nspreading bacteria to the vagina or urethra.",
+          "label": "Anal Area"
+        }
+      ]
+    },
+    {
+      "title": "POST-PROCEDURE",
+      "steps": [
+        {
+          "id": "femalePerinealCare-3-1",
+          "number": "16",
+          "text": "Comfort & Feedback: Set aside used materials. Position the client on his back. Remove the waterproof\npad. Pull up the garment and top linens before removing the drape. Remove gloves and discard.  “We are\nfinished. Are you feeling okay?”\nRATIONALE: Evaluation: Confirms the client is comfortable and the task is complete.",
+          "label": "Comfort & Feedback"
+        },
+        {
+          "id": "femalePerinealCare-3-2",
+          "number": "17",
+          "text": "Environmental Sanitation: Dispose of soiled water and cloths. Clean the basin. Remove gloves.\nRATIONALE: Sanitation: Maintains a clean environment for the next procedure.",
+          "label": "Environmental Sanitation"
+        },
+        {
+          "id": "femalePerinealCare-3-3",
+          "number": "18",
+          "text": "Safety Check: Lower the bed, lock wheels, and place the call bell in reach.\nRATIONALE: Injury Prevention: Standard safety wrap-up to prevent falls.",
+          "label": "Safety Check"
+        },
+        {
+          "id": "femalePerinealCare-3-4",
+          "number": "19",
+          "text": "Final Hygiene: Wash hands thoroughly.\nRATIONALE: Standard Precautions: Removes any potential pathogens picked up during the\nprocedure.",
+          "label": "Final Hygiene"
+        },
+        {
+          "id": "femalePerinealCare-3-5",
+          "number": "20",
+          "text": "Documentation: Record the procedure, time, any redness, discharge, or odor, and the client's\ntolerance.\nRATIONALE: Legal Record: Documents the quality of care and any clinical findings.",
+          "label": "Documentation"
+        }
+      ]
+    }
+  ],
+  "supplementary": "SUPPLEMENTARY GUIDE: Female Perineal Care Tips\nCommon Errors (What to Avoid)\n1.​ The \"Back-to-Front\" Error: Wiping from the anal area toward the vagina or urethra.\n○​ Result: This is the #1 cause of healthcare-associated UTIs. It drags E. coli directly into the\nurinary tract. Always wipe toward the anus.\n2.​ The \"Scrubbing\" Motion: Using a back-and-forth scrubbing motion on the labia.\n○​ Result: This irritates sensitive mucosal tissue and risks spreading bacteria back into\ncleaned areas. Use single, one-way strokes only.\n3.​ Using the Same Cloth Surface: Wiping one side, then the other, without changing the cloth\nsection.\n○​ Result: Cross-contamination. You are simply moving bacteria from one side of the labia to\nthe other.\n4.​ Neglecting the Labial Folds: Failing to separate the labia minora to clean the area around the\nmeatus.\n○​ Result: Accumulation of vaginal secretions and moisture, leading to foul odors and\npotential skin maceration.\n5.​ Leaving the Area Damp: Failing to pat the skin folds dry.\n○​ Result: A moist, dark, warm environment is the perfect breeding ground for yeast infections\n(Candidiasis).\nCaregiving Tips\n●​ The \"Seven-Stroke\" Method: To ensure total coverage and asepsis, use 7 clean surfaces of a\nwashcloth (the \"mitt\" method):\n1.​ Far Labia Majora (Front-to-Back)\n2.​ Near Labia Majora (Front-to-Back)\n3.​ Far Labia Minora (Front-to-Back)\n4.​ Near Labia Minora (Front-to-Back)\n5.​ Center/Meatus (Front-to-Back)\n6.​ Far Groin/Thigh Crease\n7.​ Near Groin/Thigh Crease\n●​ The \"Privacy Drape\": Place a bath blanket over the client in a diamond shape. Fold the bottom\ncorner up only when cleaning, keeping the legs and chest covered. This significantly reduces client\nembarrassment.\n●​ Warmth is Key: Because you are using wet cloths, the client will feel cold quickly. Keep the \"work\nwindow\" short and ensure the water stays warm throughout the procedure.\n●​ Gentle Separation: Always use your non-dominant hand to gently separate the labia. Never pull or\napply pressure; be mindful of the client's comfort and any localized pain.\nRed Flags\nReport these immediately to the nurse or supervisor:\n●​ Odor: Any strong, \"fishy,\" or foul odor that remains after cleaning.\n●​ Discharge: Thick, white (cottage cheese-like), yellow, or greenish discharge.\n●​ Skin Changes: Bright red \"satellite\" rashes in the groin (common in yeast infections).\n●​ Subjective Complaints: The client reporting burning during urination or persistent itching.",
+  "sourcePages": [
+    "TASK SHEET: Female Perineal Care \nObjective/Explanation: To provide cleanliness to the female genital and anal area. This procedure is \nvital for preventing the migration of bacteria (such as E. coli) into the urethra, maintaining skin integrity in \na moisture-prone area, and ensuring the client's comfort and dignity. \nRole Classification: Independent  \nPerineal care is a standard hygiene task performed by caregivers. If there are surgical wounds or severe \ninfections, it becomes Interdependent. \nPRE-PROCEDURE \n1 \nVerify Care Plan: Confirm frequency of care, any history of UTIs, skin sensitivities, or the presence of an \nindwelling catheter. \nRATIONALE: Accountability & Safety: Ensures the caregiver is aware of any specific medical needs or red \nflags (e.g., frequent irritation) before starting. \n2 \nHand Hygiene: Perform proper hand washing or use an alcohol-based hand rub. \nRATIONALE: Infection Control: Reduces the risk of cross-contamination before touching sensitive mucosal \ntissues. \n3 \nPrepare Materials: Gather the following:​\n☐ Apron ​\n​\n​\n​\n☐ A Basin Of Warm Water \n☐ Liquid Soap/Cleanser ​ ​\n​\n☐ Waterproof Pad (Chux). \n☐ 3–4 Washcloths,​\n​\n​\n☐ Drape or 2 Bath Towels \n☐ Disposable Gloves​\n​\n​\n☐ Paper Towels​ \nBring supplies and materials to the client’s room.. \nRATIONALE: Efficiency: Minimizes the time the client is exposed by having all cleaning materials within \nreach. \n4 \nIntroduce Self: “Hi [Client Name], I am [Your Name], your caregiver for today.” \nRATIONALE: Rapport: Establishes trust, which is essential for a procedure that can be perceived as \nintrusive or embarrassing. \n5 \nConfirm Client: Confirm the client’s identity using two identifiers.  “Can you please state your full name and \nbirthdate for me?” \nRATIONALE: Patient Safety: Ensures the right care is provided to the right client. \n6 \nExplain the Procedure: “I’m going to help you with your private cleaning now to keep you fresh and prevent \nany infections.” \nRATIONALE: Cooperation: Helps the client understand the necessity of the task, reducing muscle tension \nand anxiety. \n7 \nConsent: “I will need to touch your private area to clean it properly. Is that okay with you?” \nRATIONALE: Autonomy: Respects the client’s right to refuse and establishes boundaries for intimate care. \n8 \nArea Preparation: Provide privacy (close curtains). (C) Test water temperature (38°C–41°C). Raise bed to \nworking height; lower side rail on your side.",
+    "TASK SHEET: Female Perineal Care \nRATIONALE: Safety & Dignity: Prevents thermal injury and protects the client from being seen by others. \nPROCEDURE \n9 \nDrape the Client: Lower the side rail near you. Cover the client with \na bath blanket. Position the bath blanket in the shape of a diamond, \nonce corner at the neck, one corner is at each side, and one corner \nis between the client’s leg. Fan fold top linens to the foot of the bed. \nPlace a waterproof pad under the client’s buttocks. Remove \ngarments from waist down.  \nRATIONALE: Access & Protection: Proper positioning allows for \nthorough cleaning; the pad protects bed linens from moisture. \n10 \nPositioning: Position the client on her back with knees flexed and \nlegs apart (Dorsal Recumbent). Wrap the corner on either side of the \nclient around the closest leg by bringing the corner under the leg and \nwrapping the remaining corner around the leg. Leave enough tip of \nthe corner to tuck under the hips. \n \nPrivacy: Privacy protects the client’s dignity during exposure. \n11 \nPut on gloves. Fold the corner of the bath blanket between the client's leg onto the client’s abdomen. Wet \nwash cloth, squeeze out excess water and apply soap. Periwash does not require rinsing if used. (C) Use a \nclean section of the cloth for each stroke each time. Use the 77-77-111 technique for wiping direction. Use \nyour nondominant hand to separate the client’s labia as far apart as possible. Do not move that hand \nbetween wipes. Ensure the client is minimally exposed throughout the procedure, covered with a drape \ncorner in between washcloth change. \nAccess: This exposes the perineum for easier and reduces the chance of recontaminating the washed area \n12 \nClean the Labia Majora: Wash the far side (outer fold) from mons pubis down to labia majora to \nperineum and the anus. Use a new section for the near side, using the reverse 7 direction. Repeat steps as \nnecessary using the clean area of the wash cloth each time. Rinse the area with another wash cloth and pat \ndry. \nRATIONALE: Asepsis: Wiping away from the urethra toward the anus prevents fecal bacteria from entering \nthe urinary tract. \n12 \nClean the Labia Minora: Wash the far side (outer fold) from mons pubis down to labia minora to \nperineum and the anus. Use a new section for the near side, using the reverse 7 direction. \nRATIONALE: Precision: Cleaning the folds where moisture and secretions accumulate prevents odor and \nirritation. \n13 \nClean the Clitoris, vagina, perineum and anus: Wash from the mons pubis, clitoris, vaginal orifice, \nperineum and anus. Another stroke from vaginal orifice, perineum and anus. Another stroke from perineum \nand anus. And lastly, wipe anus. \nStraight stroke: Wipe from top to bottom prevents contamination of cleansed areas. \n14 \nRinse and Pat Dry: Rinse using the same front-to-back technique. (C) Pat the area dry thoroughly with a \nclean towel.",
+    "TASK SHEET: Female Perineal Care \nRATIONALE: Skin Integrity: Moisture trapped in the labial folds can lead to skin maceration or yeast \ninfections. \n15 \nAnal Area: Assist the client to lower the legs and turn onto his side away from you. Wash the anal area from \nthe vagina toward the anus (front-to-back). Rinse and pat dry. \nRATIONALE: Infection Control: The anus is the most contaminated area; cleaning it last prevents \nspreading bacteria to the vagina or urethra. \nPOST-PROCEDURE \n16 Comfort & Feedback: Set aside used materials. Position the client on his back. Remove the waterproof \npad. Pull up the garment and top linens before removing the drape. Remove gloves and discard.  “We are \nfinished. Are you feeling okay?” \nRATIONALE: Evaluation: Confirms the client is comfortable and the task is complete. \n17 Environmental Sanitation: Dispose of soiled water and cloths. Clean the basin. Remove gloves. \nRATIONALE: Sanitation: Maintains a clean environment for the next procedure. \n18 Safety Check: Lower the bed, lock wheels, and place the call bell in reach. \nRATIONALE: Injury Prevention: Standard safety wrap-up to prevent falls. \n19 Final Hygiene: Wash hands thoroughly. \nRATIONALE: Standard Precautions: Removes any potential pathogens picked up during the \nprocedure. \n20 Documentation: Record the procedure, time, any redness, discharge, or odor, and the client's \ntolerance. \nRATIONALE: Legal Record: Documents the quality of care and any clinical findings. \n \nSUPPLEMENTARY GUIDE: Female Perineal Care Tips \n \nCommon Errors (What to Avoid) \n1.​ The \"Back-to-Front\" Error: Wiping from the anal area toward the vagina or urethra. \n○​ Result: This is the #1 cause of healthcare-associated UTIs. It drags E. coli directly into the \nurinary tract. Always wipe toward the anus. \n2.​ The \"Scrubbing\" Motion: Using a back-and-forth scrubbing motion on the labia. \n○​ Result: This irritates sensitive mucosal tissue and risks spreading bacteria back into \ncleaned areas. Use single, one-way strokes only. \n3.​ Using the Same Cloth Surface: Wiping one side, then the other, without changing the cloth \nsection. \n○​ Result: Cross-contamination. You are simply moving bacteria from one side of the labia to \nthe other. \n4.​ Neglecting the Labial Folds: Failing to separate the labia minora to clean the area around the \nmeatus.",
+    "○​ Result: Accumulation of vaginal secretions and moisture, leading to foul odors and \npotential skin maceration. \n5.​ Leaving the Area Damp: Failing to pat the skin folds dry. \n○​ Result: A moist, dark, warm environment is the perfect breeding ground for yeast infections \n(Candidiasis). \n \nCaregiving Tips \n●​ The \"Seven-Stroke\" Method: To ensure total coverage and asepsis, use 7 clean surfaces of a \nwashcloth (the \"mitt\" method): \n1.​ Far Labia Majora (Front-to-Back) \n2.​ Near Labia Majora (Front-to-Back) \n3.​ Far Labia Minora (Front-to-Back) \n4.​ Near Labia Minora (Front-to-Back) \n5.​ Center/Meatus (Front-to-Back) \n6.​ Far Groin/Thigh Crease \n7.​ Near Groin/Thigh Crease \n●​ The \"Privacy Drape\": Place a bath blanket over the client in a diamond shape. Fold the bottom \ncorner up only when cleaning, keeping the legs and chest covered. This significantly reduces client \nembarrassment. \n●​ Warmth is Key: Because you are using wet cloths, the client will feel cold quickly. Keep the \"work \nwindow\" short and ensure the water stays warm throughout the procedure. \n●​ Gentle Separation: Always use your non-dominant hand to gently separate the labia. Never pull or \napply pressure; be mindful of the client's comfort and any localized pain. \n \nRed Flags \nReport these immediately to the nurse or supervisor: \n●​ Odor: Any strong, \"fishy,\" or foul odor that remains after cleaning. \n●​ Discharge: Thick, white (cottage cheese-like), yellow, or greenish discharge. \n●​ Skin Changes: Bright red \"satellite\" rashes in the groin (common in yeast infections). \n●​ Subjective Complaints: The client reporting burning during urination or persistent itching."
+  ]
+}
