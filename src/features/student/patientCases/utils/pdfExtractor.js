@@ -88,6 +88,9 @@ export async function extractPDF(file) {
     console.log("Total pages:", totalPages);
     console.log("Extracted PDF text:", fullText);
 
+    console.log("PDF EXTRACTION DEBUG:");
+    console.log(fullText);
+
     return {
       fileName: file.name,
       totalPages,

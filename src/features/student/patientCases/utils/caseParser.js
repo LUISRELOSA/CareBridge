@@ -6,183 +6,231 @@ const sectionRules = [
   },
   {
     key: "responsibilities",
-    pattern: /^MAIN\s+CAREGIVER\s+ROLES\s+AND\s+RESPONSIBILITIES/i,
+    pattern: /^MAIN CAREGIVER ROLES AND RESPONSIBILITIES\s*:?$/i,
   },
   {
     key: "employerExpectations",
-    pattern: /^EMPLOYER\s+EXPECTATIONS/i,
+    pattern: /^EMPLOYER EXPECTATIONS\s*:?$/i,
   },
   {
     key: "medications",
-    pattern: /^(MEDICATIONS|PHYSICIAN['’]?S\s+ORDERS)/i,
+    pattern: /^(?:MEDICATIONS(?:\s*\/\s*PHYSICIAN['’]S ORDERS|\s*\(AS PRESCRIBED BY .+\))?|PHYSICIAN['’]S ORDERS)\s*:?$/i,
   },
   {
     key: "caregiverProfile",
-    pattern: /^CAREGIVER\s+PROFILE/i,
+    pattern: /^CAREGIVER PROFILE\s*:?$/i,
   },
   {
     key: "interventions",
-    pattern: /^APPROPRIATE\s+INTERVENTIONS/i,
+    pattern: /^APPROPRIATE INTERVENTIONS\b/i,
   },
 ];
 
 function cleanText(text) {
   return String(text || "")
-    .normalize("NFKC")
+    .normalize("NFC")
     .replace(/\r\n?/g, "\n")
-    .replace(/[\u200B-\u200D\uFEFF\u00AD]/g, "")
+    .replace(/[\u200B-\u200D\uFEFF]/g, "")
     .replace(/[\u00A0\u202F]/g, " ")
-    .replace(/[ \t]+/g, " ")
-    .replace(
-      /^.*Case Reviewer\s+Page\s+\d+\s+of\s+\d+\s*$/gim,
-      ""
+    .split("\n")
+    .map((line) =>
+      line.replace(/[ \t]+/g, " ").trim()
     )
-    .replace(/Age\s*\/\s*Gender/gi, "Age / Gender")
-    .replace(/Name\s+of\s+Client/gi, "Name of Client")
-    .replace(/Date\s+of\s+Birth/gi, "Date of Birth")
-    .replace(
-      /Attending\s+Physician/gi,
-      "Attending Physician"
-    )
-    .replace(/Health\s+Concern/gi, "Health Concern")
-    .replace(
-      /MAIN\s+CAREGIVER\s+ROLES\s+AND\s+RESPONSIBILITIES/gi,
-      "MAIN CAREGIVER ROLES AND RESPONSIBILITIES"
-    )
-    .replace(
-      /EMPLOYER\s+EXPECTATIONS/gi,
-      "EMPLOYER EXPECTATIONS"
-    )
-    .replace(
-      /CAREGIVER\s+PROFILE/gi,
-      "CAREGIVER PROFILE"
-    )
-    .replace(
-      /APPROPRIATE\s+INTERVENTIONS/gi,
-      "APPROPRIATE INTERVENTIONS"
-    )
-    .replace(
-      /^[ \t]*S[ \t]*C[ \t]*E[ \t]*N[ \t]*A[ \t]*R[ \t]*I[ \t]*O[ \t]*:?[ \t]*$/gim,
-      "SCENARIO"
-    )
-    .replace(/\n{3,}/g, "\n\n")
+    .filter((line) => {
+      // Remove repeated PDF page footers.
+      return !/^TESDA Caregiving.*Case Reviewer\s+Page\s+\d+\s+of\s+\d+$/i.test(
+        line
+      );
+    })
+    .join("\n")
     .trim();
 }
 
-function capture(text, patterns) {
-  for (const pattern of patterns) {
-    const match = text.match(pattern);
+function cleanValue(value) {
+  return String(value || "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
 
-    if (match?.[1]?.trim()) {
-      return match[1].trim();
+function capture(text, pattern) {
+  return cleanValue(
+    text.match(pattern)?.[1] || ""
+  );
+}
+
+function extractProfile(profileText) {
+  const lines = profileText
+    .split("\n")
+    .map((line) => line.trim())
+    .filter(Boolean);
+
+  const profile = {
+    name: "",
+    age: "",
+    gender: "",
+    birthdate: "",
+    allergies: "",
+    healthConcern: "",
+    physician: "",
+    originalProfile: profileText,
+  };
+
+  // ==============================
+  // CLIENT NAME, AGE AND GENDER
+  // ==============================
+
+  const nameRow = lines.find((line) =>
+    /^(Name of Client|Client Name|Patient Name)\b/i.test(line)
+  ) || "";
+
+  profile.name = capture(
+    nameRow,
+    /^(?:Name of Client|Client Name|Patient Name)\s*:?\s*(.+?)(?=\s+Age\s*\/\s*Gender\b|$)/i
+  );
+
+  profile.age = capture(
+    nameRow,
+    /Age\s*\/\s*Gender\s*:?\s*(\d{1,3})\s*(?:years?|yrs?)/i
+  );
+
+  profile.gender = capture(
+    nameRow,
+    /(?:years?|yrs?)\s*(?:old)?\s*\/\s*(Female|Male)\b/i
+  );
+
+  // ==============================
+  // BIRTHDATE AND ALLERGIES
+  // ==============================
+
+  const birthRow = lines.find((line) =>
+    /^(Birthdate|Date of Birth)\b/i.test(line)
+  ) || "";
+
+  profile.birthdate = capture(
+    birthRow,
+    /^(?:Birthdate|Date of Birth)\s*:?\s*(.+?)(?=\s+Allergies\b|$)/i
+  );
+
+  profile.allergies = capture(
+    birthRow,
+    /\bAllergies\s*:?\s*(.+)$/i
+  );
+
+  // ==============================
+  // HEALTH CONCERN AND PHYSICIAN
+  // ==============================
+
+  const healthIndex = lines.findIndex((line) =>
+    /^Health Concern\b/i.test(line)
+  );
+
+  if (healthIndex !== -1) {
+    const healthRow = lines[healthIndex];
+
+    const body = healthRow.replace(
+      /^Health Concern\s*:?\s*/i,
+      ""
+    );
+
+    // Recognize both complete and split labels:
+    // Physician Dr. Hector Lim
+    // Attending Dr. Rolando Vergara
+
+    const physicianMarker =
+      /\s+(?:Attending(?:\s+Physician)?|Physician)\s*:?\s*(?=Dr\.?\s)/i;
+
+    const marker = body.match(physicianMarker);
+
+    if (marker) {
+      profile.healthConcern = body
+        .slice(0, marker.index)
+        .trim();
+
+      profile.physician = body
+        .slice(marker.index + marker[0].length)
+        .trim();
+
+      // Reconstruct wrapped table values.
+      const continuation = lines.slice(healthIndex + 1);
+
+      for (const line of continuation) {
+        if (
+          /^(?:Field|Name of Client|Client Name|Patient Name|Birthdate|Date of Birth|Allergies|Health Concern|Age\s*\/\s*Gender)\b/i.test(
+            line
+          )
+        ) {
+          break;
+        }
+
+        // Example:
+        // (UTI) Physician
+        // post-stroke hemiplegia (right Physician
+        // Physician Psychiatrist)
+
+        const splitLabel = line.match(
+          /^(.*?)\bPhysician\b\s*:?\s*(.*)$/i
+        );
+
+        if (splitLabel) {
+          const left = cleanValue(splitLabel[1]);
+          const right = cleanValue(splitLabel[2]);
+
+          if (left) {
+            profile.healthConcern += " " + left;
+          }
+
+          if (right) {
+            profile.physician += " " + right;
+          }
+
+          continue;
+        }
+
+        // Unlabelled continuation lines are usually
+        // health-concern text in this reviewer.
+
+        if (line) {
+          profile.healthConcern += " " + line;
+        }
+      }
+    } else {
+      // Preserve available information without
+      // guessing the physician's identity.
+
+      profile.healthConcern = body;
     }
   }
 
-  return "";
-}
+  // ==============================
+  // FALLBACK RULES
+  // ==============================
 
-function extractProfile(text, title) {
-  const flat = text.replace(/\s+/g, " ").trim();
+  if (!profile.age) {
+    profile.age = capture(
+      nameRow,
+      /\b(\d{1,3})\s*years?\s*old\b/i
+    );
+  }
 
-  // Recognize alternative field labels.
-  const fieldPattern =
-    /\b(Name of Client|Client Name|Patient Name|Age\s*\/\s*Gender|Age|Gender|Sex|Date of Birth|Birthdate|Allergies|Health Concern|Attending Physician|Physician)\s*:?\s*/gi;
+  if (!profile.gender) {
+    profile.gender = capture(
+      nameRow,
+      /\b(Female|Male)\s*$/i
+    );
+  }
 
-  const matches = [...flat.matchAll(fieldPattern)];
+  // Do not invent or assume missing allergies.
 
-  const values = {};
-
-  matches.forEach((match, index) => {
-    const key = match[1].toLowerCase();
-
-    const start = match.index + match[0].length;
-
-    const end =
-      index + 1 < matches.length
-        ? matches[index + 1].index
-        : flat.length;
-
-    const value = flat.slice(start, end).trim();
-
-    if (value && !values[key]) {
-      values[key] = value;
+  for (const key of Object.keys(profile)) {
+    if (key !== "originalProfile") {
+      profile[key] = cleanValue(profile[key]);
     }
-  });
+  }
 
-  const ageGender =
-    values["age / gender"] || "";
-
-  const name =
-    values["name of client"] ||
-    values["client name"] ||
-    values["patient name"] ||
-    "";
-
-  const age = capture(
-    `${ageGender} ${values.age || ""}`,
-    [
-      /\b(\d{1,3})\s*(?:years?\s*old|years?|yrs?)\b/i,
-      /^\s*(\d{1,3})\b/,
-    ]
-  ) || capture(flat, [
-    /\b(\d{1,3})\s*years?\s*old\b/i,
-  ]);
-
-  const gender = capture(
-    `${ageGender} ${values.gender || ""} ${values.sex || ""}`,
-    [
-      /\b(Female|Male)\b/i,
-    ]
-  );
-
-  const birthdate =
-    values["date of birth"] ||
-    values.birthdate ||
-    "";
-
-  // Do not assume missing allergies mean "None".
-  const allergies =
-    values.allergies || "";
-
-  // Match physician names without requiring
-  // a specific amount of whitespace.
-  const physicianValue =
-    values["attending physician"] ||
-    values.physician ||
-    "";
-
-  const physician =
-    physicianValue ||
-    capture(flat, [
-      /\b(Dr\.?\s+[\p{L}.'’-]+(?:\s+[\p{L}.'’-]+){1,3})(?=\s*(?:Health Concern|Allergies|$))/iu,
-    ]);
-
-  return {
-    name,
-    age,
-    gender,
-    birthdate,
-    allergies,
-    healthConcern: title,
-    physician,
-    originalProfile: text.trim(),
-  };
+  return profile;
 }
 
-function parseSingleCase(block, fileName) {
-  const lines = block.trim().split("\n");
-
-  const heading = lines.shift()?.trim() || "";
-
-  const match = heading.match(
-    /^CASE\s+(\d+)\s*:\s*(.*)$/i
-  );
-
-  if (!match) return null;
-
-  const caseNumber = Number(match[1]);
-  const title = match[2].trim();
-
+function extractSections(lines) {
   const sections = {
     profile: [],
     scenario: [],
@@ -200,8 +248,7 @@ function parseSingleCase(block, fileName) {
 
     if (!line) continue;
 
-    // Support scenario headings followed by
-    // scenario text on the same line.
+    // Handle scenario text on the same line.
     const inlineScenario = line.match(
       /^SCENARIO\s*:\s*(.+)$/i
     );
@@ -209,18 +256,21 @@ function parseSingleCase(block, fileName) {
     if (inlineScenario) {
       activeSection = "scenario";
 
-      sections.scenario.push(inlineScenario[1]);
+      sections.scenario.push(
+        inlineScenario[1]
+      );
 
       continue;
     }
 
-    const matchedSection = sectionRules.find(
-      (rule) => rule.pattern.test(line)
+    const rule = sectionRules.find((rule) =>
+      rule.pattern.test(line)
     );
 
-    if (matchedSection) {
-      activeSection = matchedSection.key;
+    if (rule) {
+      activeSection = rule.key;
 
+      // Preserve the intervention heading.
       if (activeSection === "interventions") {
         sections.interventions.push(line);
       }
@@ -231,19 +281,10 @@ function parseSingleCase(block, fileName) {
     sections[activeSection].push(line);
   }
 
-  const profile = extractProfile(
-    sections.profile.join("\n"),
-    title
-  );
+  return sections;
+}
 
-  // Convert wrapped PDF paragraphs into
-  // easier-to-read text while retaining
-  // the original extracted document below.
-  const scenario = sections.scenario
-    .join(" ")
-    .replace(/\s+/g, " ")
-    .trim();
-
+function validateCase(patientCase) {
   const warnings = [];
 
   const requiredFields = [
@@ -252,43 +293,113 @@ function parseSingleCase(block, fileName) {
     ["gender", "Gender"],
     ["birthdate", "Birthdate"],
     ["allergies", "Allergies"],
+    ["healthConcern", "Health concern"],
     ["physician", "Attending physician"],
+    ["scenario", "Scenario"],
+    ["responsibilities", "Caregiver responsibilities"],
+    ["employerExpectations", "Employer expectations"],
+    ["medications", "Physician's orders"],
+    ["caregiverProfile", "Caregiver profile"],
+    ["interventions", "Reference interventions"],
   ];
 
   requiredFields.forEach(([key, label]) => {
-    if (!profile[key]?.trim()) {
+    if (!String(patientCase[key] || "").trim()) {
       warnings.push(`${label} requires review`);
     }
   });
 
-  if (!scenario) {
+  if (
+    patientCase.allergies &&
+    /\bDr\.?\s/i.test(patientCase.allergies)
+  ) {
     warnings.push(
-      "Scenario could not be extracted. Review original text."
+      "Allergies may contain unrelated physician information."
     );
   }
 
-  if (!sections.medications.length) {
+  if (
+    patientCase.physician &&
+    !/^Dr\.?\s+\S+\s+\S+/i.test(patientCase.physician)
+  ) {
     warnings.push(
-      "Physician's orders require review"
+      "Physician name may be incomplete."
     );
   }
 
-  if (!sections.interventions.length) {
+  if (
+    patientCase.healthConcern &&
+    patientCase.name &&
+    patientCase.healthConcern.includes(
+      patientCase.name
+    )
+  ) {
     warnings.push(
-      "Reference interventions require review"
+      "Health concern may contain the client's name."
     );
   }
 
-  return {
-    id: crypto.randomUUID(),
+  if (patientCase.age) {
+    const age = Number(patientCase.age);
+
+    if (
+      !Number.isInteger(age) ||
+      age < 0 ||
+      age > 130
+    ) {
+      warnings.push("Invalid age. Review source.");
+    }
+  }
+
+  return warnings;
+}
+
+function createId() {
+  if (globalThis.crypto?.randomUUID) {
+    return globalThis.crypto.randomUUID();
+  }
+
+  return `case-${Date.now()}-${Math.random()
+    .toString(36)
+    .slice(2)}`;
+}
+
+function parseSingleCase(block, fileName) {
+  const lines = block
+    .trim()
+    .split("\n");
+
+  const heading = lines.shift()?.trim() || "";
+
+  const match = heading.match(
+    /^CASE\s+(\d+)\s*:\s*(.+)$/i
+  );
+
+  if (!match) return null;
+
+  const caseNumber = Number(match[1]);
+
+  const title = cleanValue(match[2]);
+
+  const sections = extractSections(lines);
+
+  const profile = extractProfile(
+    sections.profile.join("\n")
+  );
+
+  const patientCase = {
+    id: createId(),
 
     caseNumber,
     title,
+
     sourceFile: fileName,
 
     ...profile,
 
-    scenario,
+    scenario: cleanValue(
+      sections.scenario.join(" ")
+    ),
 
     responsibilities:
       sections.responsibilities.join("\n"),
@@ -311,17 +422,23 @@ function parseSingleCase(block, fileName) {
     difficulty: "Unassigned",
     approved: false,
 
-    warnings,
-
     createdAt: new Date().toISOString(),
   };
+
+  patientCase.warnings =
+    validateCase(patientCase);
+
+  return patientCase;
 }
 
 export function parseCases(text, fileName) {
   const cleaned = cleanText(text);
 
+  // Separate numbered cases while preserving
+  // content that continues across PDF pages.
+
   const blocks = cleaned.split(
-    /(?=^\s*CASE\s+\d+\s*:)/gim
+    /(?=^CASE\s+\d+\s*:)/gim
   );
 
   const cases = blocks
@@ -335,19 +452,23 @@ export function parseCases(text, fileName) {
 
   if (!cases.length) {
     throw new Error(
-      "No patient cases detected. Expected numbered case headings."
+      'No patient cases found. Expected headings such as "CASE 1:".'
     );
   }
 
-  // Log field availability, not patient information.
+  // Report extraction status without logging
+  // the patient's actual personal information.
+
   console.table(
     cases.map((item) => ({
       case: item.caseNumber,
       name: Boolean(item.name),
       age: Boolean(item.age),
       gender: Boolean(item.gender),
+      birthdate: Boolean(item.birthdate),
       allergies: Boolean(item.allergies),
       physician: Boolean(item.physician),
+      healthConcern: Boolean(item.healthConcern),
       scenario: Boolean(item.scenario),
       warnings: item.warnings.length,
     }))
