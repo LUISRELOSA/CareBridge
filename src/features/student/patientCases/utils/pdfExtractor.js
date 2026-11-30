@@ -4,6 +4,54 @@ import pdfWorker from "pdfjs-dist/build/pdf.worker.min.mjs?url";
 
 pdfjs.GlobalWorkerOptions.workerSrc = pdfWorker;
 
+function normalizeText(text) {
+  return String(text || "")
+    .normalize("NFC")
+    .replace(/[\u200B-\u200D\uFEFF]/g, "")
+    .replace(/[\u00A0\u202F]/g, " ")
+    .trim();
+}
+
+function buildRows(items, pageNumber) {
+  const rows = [];
+
+  const sorted = [...items].sort(
+    (a, b) => b.y - a.y || a.x - b.x
+  );
+
+  for (const item of sorted) {
+    let row = rows.find(
+      (entry) => Math.abs(entry.y - item.y) <= 3
+    );
+
+    if (!row) {
+      row = {
+        page: pageNumber,
+        y: item.y,
+        items: [],
+      };
+
+      rows.push(row);
+    }
+
+    row.items.push(item);
+  }
+
+  return rows
+    .sort((a, b) => b.y - a.y)
+    .map((row) => {
+      row.items.sort((a, b) => a.x - b.x);
+
+      row.text = row.items
+        .map((item) => item.text)
+        .join(" ")
+        .replace(/[ \t]+/g, " ")
+        .trim();
+
+      return row;
+    });
+}
+
 export async function extractPDF(file) {
   if (!file.name.toLowerCase().endsWith(".pdf")) {
     throw new Error("Please upload a PDF file.");
@@ -11,71 +59,60 @@ export async function extractPDF(file) {
 
   const buffer = await file.arrayBuffer();
 
-  // Keep the loading task for proper cleanup.
   const loadingTask = pdfjs.getDocument({
     data: new Uint8Array(buffer),
   });
 
-  const pages = [];
-
   try {
     const pdf = await loadingTask.promise;
 
-    const totalPages = pdf.numPages;
+    const pages = [];
+    const allRows = [];
 
-    for (let number = 1; number <= totalPages; number++) {
-      const page = await pdf.getPage(number);
+    for (
+      let pageNumber = 1;
+      pageNumber <= pdf.numPages;
+      pageNumber++
+    ) {
+      const page = await pdf.getPage(pageNumber);
+
       const content = await page.getTextContent();
 
-      const rows = [];
-
-      for (const item of content.items) {
-        if (!("str" in item) || !item.str.trim()) continue;
-
-        const x = item.transform[4];
-        const y = item.transform[5];
-
-        let row = rows.find(
-          (row) => Math.abs(row.y - y) < 3
-        );
-
-        if (!row) {
-          row = {
-            y,
-            items: [],
-          };
-
-          rows.push(row);
-        }
-
-        row.items.push({
-          x,
-          text: item.str,
-        });
-      }
-
-      const text = rows
-        .sort((a, b) => b.y - a.y)
-        .map((row) =>
-          row.items
-            .sort((a, b) => a.x - b.x)
-            .map((item) => item.text)
-            .join(" ")
+      const items = content.items
+        .filter(
+          (item) =>
+            typeof item.str === "string" &&
+            item.str.trim()
         )
-        .join("\n");
+        .map((item) => ({
+          text: normalizeText(item.str),
+          x: item.transform[4],
+          y: item.transform[5],
+          width: item.width || 0,
+          height: item.height || 0,
+          page: pageNumber,
+        }));
+
+      const rows = buildRows(items, pageNumber);
 
       pages.push({
-        number,
-        text,
+        number: pageNumber,
+        items,
+        rows,
+        text: rows
+          .map((row) => row.text)
+          .join("\n"),
       });
+
+      allRows.push(...rows);
 
       if (typeof page.cleanup === "function") {
         page.cleanup();
       }
     }
 
-    const fullText = pages
-      .map((page) => page.text)
+    const fullText = allRows
+      .map((row) => row.text)
       .join("\n");
 
     if (!fullText.trim()) {
@@ -84,21 +121,14 @@ export async function extractPDF(file) {
       );
     }
 
-    console.log("PDF filename:", file.name);
-    console.log("Total pages:", totalPages);
-    console.log("Extracted PDF text:", fullText);
-
-    console.log("PDF EXTRACTION DEBUG:");
-    console.log(fullText);
-
     return {
       fileName: file.name,
-      totalPages,
+      totalPages: pdf.numPages,
       pages,
+      rows: allRows,
       text: fullText,
     };
   } finally {
-    // Cleanup must not discard successfully extracted text.
     try {
       await loadingTask.destroy();
     } catch (error) {

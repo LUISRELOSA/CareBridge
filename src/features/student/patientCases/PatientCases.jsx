@@ -98,9 +98,9 @@ export default function PatientCases() {
         const result = await extractPDF(file);
 
         const parsed = parseCases(
-          result.text,
-          file.name
-        );
+  result,
+  file.name
+);
 
         imported.push(
           ...parsed.map(classifyCase)
