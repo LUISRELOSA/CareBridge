@@ -1,7 +1,22 @@
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import SkillsPractice from "./features/student/simulator/SkillsPractice";
 import PatientCases from "./features/student/patientCases/PatientCases";
+import MockAssessment from "./features/student/mockAssessment/MockAssessment";
+import SelfAssessment from "./features/student/competencies/SelfAssessment";
+import {
+  ProgressSummary,
+  UnitSummary,
+} from "./features/student/competencies/SelfAssessment";
+
+import {
+  loadCompetencyStore,
+} from "./features/student/competencies/utils/competencyStorage";
+
+import {
+  getOverallProgress,
+} from "./features/student/competencies/utils/competencyProgress";
+
 
 const lessons = [
   {
@@ -56,8 +71,11 @@ const navItems = [
   { label: "Learning", icon: "▤" },
   { label: "Practice", icon: "✓" },
   { label: "Patient Cases", icon: "♧" },
+  { label: "Mock Assessment", icon: "▣" },
+  { label: "Self-Assessment", icon: "☑" },
   { label: "Assessment", icon: "▣" },
   { label: "My Progress", icon: "▥" },
+
 ];
 
 function App() {
@@ -91,6 +109,24 @@ function App() {
       );
     }, 0) / totalLessons
   );
+
+  const [competencyAnswers, setCompetencyAnswers] =
+    useState(() => loadCompetencyStore().answers);
+
+  useEffect(() => {
+    function refreshCompetencyProgress() {
+      setCompetencyAnswers(loadCompetencyStore().answers);
+    }
+
+    window.addEventListener("carebridge:competency-update", refreshCompetencyProgress);
+    window.addEventListener("storage", refreshCompetencyProgress);
+    refreshCompetencyProgress();
+
+    return () => {
+      window.removeEventListener("carebridge:competency-update", refreshCompetencyProgress);
+      window.removeEventListener("storage", refreshCompetencyProgress);
+    };
+  }, []);
 
   function saveProfile() {
     if (!profileInput.trim()) return;
@@ -511,6 +547,12 @@ function App() {
         <div hidden={activeNav !== "Patient Cases"}>
            <PatientCases />
         </div>
+        <div hidden={activeNav !== "Mock Assessment"}>
+           <MockAssessment />
+        </div>
+        <div hidden={activeNav !== "Self-Assessment"}>
+          <SelfAssessment onNavigate={navigateTo} />
+        </div>
 
         {/* ============================= */}
         {/* LEARNING PAGE */}
@@ -584,8 +626,21 @@ function App() {
                 </h2>
               </div>
             </div>
+            <section className="mt-6 space-y-4">
+              <h2 className="text-xl font-bold">TESDA Competency Readiness</h2>
+              <ProgressSummary progress={getOverallProgress(competencyAnswers)} />
+              <UnitSummary answers={competencyAnswers} />
+              <button
+                className="bg-blue-600 text-white rounded-lg px-4 py-2"
+                onClick={() => navigateTo("Self-Assessment")}
+              >
+                Continue Self-Assessment
+              </button>
+            </section>
           </div>
         )}
+
+
 
       </main>
 
